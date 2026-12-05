@@ -23,3 +23,19 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
   - The old brand's Meta Pixel is hard-coded in `layout/theme.liquid`.
   - Missing snippets (`icon-caret`, `icon-discount`) break the header dropdowns and cart discounts.
   - Decision: the new brand theme will use clean, purpose-built sections and keep only the theme's commerce plumbing (cart drawer, product form, variant picker).
+- **Product decision: filtered handheld shower head with a replacement-cartridge refill program.**
+  - Both independent judges ranked it #1 (47/80 and 55/80). It was the only product found by all 5 sweeps.
+  - Why it wins: an AOV of about $59–79 gives break-even ROAS headroom that the $30–40 products lack. Cartridges every 60–90 days create repeat purchases. The used-vs-new cartridge clip is a claims-safe visual hook.
+  - Runner-up: a semi-cured gel nail strip kit, rejected for MoCRA cosmetics duties and methacrylate allergy risk.
+  - The earlier "Lapwell" cordless cat fountain was dropped upstream: it weighs 0.8–1.5 kg and has a roughly 4,000 mAh lithium battery.
+  - Launch conditions set by the judges:
+    - a test report for the exact cartridge SKU before any filtration claim
+    - California/Colorado/Washington 1.8 gpm compliance, or excluding those states at checkout
+    - no skin, hair, health or antimicrobial claims
+    - confirmed thread spec plus an NPT adapter
+    - pricing re-checked against verified competitors
+- **Verification gap.** In Phase 1–2 the shared search budget ran out and supplier/competitor hosts were blocked, so the economics were unverified. Fix: the research environment now allows Amazon, AliExpress, Alibaba, CJ and competitor sites. A Phase 3 supplier agent and a competitor/compliance agent are re-checking every number.
+- **Brand name: Alder & Rain.** Alder trees grow by water; "rain" stands for the shower. It is calm and premium and implies no health claim.
+  - On 2026-12-05 RDAP returned 404 (unregistered) for `alderandrain.com` and `alderrain.com`.
+  - A web search found no "Alder & Rain" brand. Nearest marks: Alder & Ore (lighting), Ash + Rain (blankets), alder (apparel).
+  - A formal USPTO class 11 knock-out search is still needed before filing.
