@@ -1,0 +1,397 @@
+{
+ "sections": {
+  "hero": {
+   "type": "ar-hero",
+   "settings": {
+    "layout": "split",
+    "product": "alder-rain-filtered-shower-head",
+    "overlay": 55,
+    "heading": "A better shower, without the hype.",
+    "text": "<p>The filtered shower head that shows its work. A four-stage cartridge you can see, a hand-tight install, and refills that cost what they should.</p>",
+    "spec": "Hand-tight install | 1.8 gpm, every state | Refills from $22.25",
+    "button_label": "Shop the shower head",
+    "button_label_2": "See what's inside",
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "trust_1": {
+     "type": "trust",
+     "settings": {
+      "text": "Free US shipping"
+     }
+    },
+    "trust_2": {
+     "type": "trust",
+     "settings": {
+      "text": "30-day returns"
+     }
+    },
+    "trust_3": {
+     "type": "trust",
+     "settings": {
+      "text": "12-month warranty"
+     }
+    }
+   },
+   "block_order": [
+    "trust_1",
+    "trust_2",
+    "trust_3"
+   ]
+  },
+  "inside": {
+   "type": "ar-layers",
+   "settings": {
+    "anchor": "inside",
+    "heading": "What's inside the cartridge",
+    "text": "<p>Four stages, stacked in the order the water meets them. You can see them through the window in the handle.</p><p><strong>On numbers:</strong> we'll publish filtration results only from an accredited lab test of this exact cartridge.</p>",
+    "diagram_label": "Diagram of the cartridge's four stages, stacked from top to bottom: screen, carbon, redox media, calcium sulfite",
+    "color_scheme": "scheme-2"
+   },
+   "blocks": {
+    "stage_1": {
+     "type": "stage",
+     "settings": {
+      "name": "Pre-filter screen",
+      "short": "Screen",
+      "material": "Fine stainless mesh",
+      "text": "Catches sediment and grit before the water reaches the media, so the layers below last longer."
+     }
+    },
+    "stage_2": {
+     "type": "stage",
+     "settings": {
+      "name": "Activated carbon",
+      "short": "Carbon",
+      "material": "Activated carbon",
+      "text": "A porous media widely used in water filters to reduce chlorine taste and odor."
+     }
+    },
+    "stage_3": {
+     "type": "stage",
+     "settings": {
+      "name": "Redox media",
+      "short": "Redox",
+      "material": "Copper-zinc granules",
+      "text": "Used in shower filters alongside carbon, because it keeps working in hot water."
+     }
+    },
+    "stage_4": {
+     "type": "stage",
+     "settings": {
+      "name": "Calcium sulfite",
+      "short": "Sulfite",
+      "material": "Calcium sulfite",
+      "text": "Used in shower filters to react with free chlorine in warm water."
+     }
+    }
+   },
+   "block_order": [
+    "stage_1",
+    "stage_2",
+    "stage_3",
+    "stage_4"
+   ]
+  },
+  "install": {
+   "type": "ar-steps",
+   "settings": {
+    "anchor": "install",
+    "heading": "On in about a minute",
+    "text": "<p>No plumber, no tools for most showers.</p>",
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "step_1": {
+     "type": "step",
+     "settings": {
+      "time": "About 20 seconds",
+      "title": "Unscrew the old head",
+      "text": "Turn the old shower head counter-clockwise off the arm. No tools needed for most heads."
+     }
+    },
+    "step_2": {
+     "type": "step",
+     "settings": {
+      "time": "About 30 seconds",
+      "title": "Wrap and twist on",
+      "text": "Wrap the arm thread with the included tape, then hand-tighten the holder and connect the hose."
+     }
+    },
+    "step_3": {
+     "type": "step",
+     "settings": {
+      "time": "Every 60–90 days",
+      "title": "Swap the cartridge",
+      "text": "Unscrew the handle base, drop in a new cartridge, screw it back. Run the water for 30 seconds."
+     }
+    }
+   },
+   "block_order": [
+    "step_1",
+    "step_2",
+    "step_3"
+   ]
+  },
+  "compare": {
+   "type": "ar-compare",
+   "settings": {
+    "anchor": "compare",
+    "heading": "How we compare",
+    "text": "<p>Real prices, side by side.</p>",
+    "feature_label": "Feature",
+    "label_us": "Alder & Rain",
+    "label_2": "Premium beauty filters",
+    "label_3": "Typical marketplace filters",
+    "footnote": "<p>Competitor prices observed on brand websites and Amazon in December 2026. Premium: Jolie, Filterbaby, Hello Klean, Canopy, Eskiin, Afina. Marketplace: top-selling Amazon filters, including AquaBliss SF100 ($36.99 + 3 × $18.99 refills). Prices change, so check current prices.</p>",
+    "color_scheme": "scheme-3"
+   },
+   "blocks": {
+    "row_1": {
+     "type": "row",
+     "settings": {
+      "feature": "Shower head",
+      "us": "$89",
+      "col_2": "$129–$169",
+      "col_3": "$24–$37"
+     }
+    },
+    "row_2": {
+     "type": "row",
+     "settings": {
+      "feature": "Replacement cartridge",
+      "us": "$29, or $22.25 each in a 4-pack",
+      "col_2": "$29–$49",
+      "col_3": "About $19"
+     }
+    },
+    "row_3": {
+     "type": "row",
+     "settings": {
+      "feature": "First year (head + 3 refills)",
+      "us": "$149 with the Year Kit",
+      "col_2": "$184–$257",
+      "col_3": "About $94"
+     }
+    },
+    "row_4": {
+     "type": "row",
+     "settings": {
+      "feature": "Flow rate stated",
+      "us": "1.8 gpm cap, every state",
+      "col_2": "Varies; 1.8 gpm on some models",
+      "col_3": "Often not stated"
+     }
+    },
+    "row_5": {
+     "type": "row",
+     "settings": {
+      "feature": "Filtration claims",
+      "us": "Only from an accredited lab report, linked in full",
+      "col_2": "Varies: NSF/ANSI 177 claims, private lab tests",
+      "col_3": "Rarely documented"
+     }
+    },
+    "row_6": {
+     "type": "row",
+     "settings": {
+      "feature": "Subscription required for best price",
+      "us": "No",
+      "col_2": "Often",
+      "col_3": "No"
+     }
+    }
+   },
+   "block_order": [
+    "row_1",
+    "row_2",
+    "row_3",
+    "row_4",
+    "row_5",
+    "row_6"
+   ]
+  },
+  "refills": {
+   "type": "ar-refill",
+   "settings": {
+    "anchor": "refills",
+    "heading": "Refills, minus the trap",
+    "text": "<p>The cartridge is the part you'll buy again, so we priced it to be fair whether you buy one or four.</p>",
+    "product": "alder-rain-replacement-cartridge",
+    "button_label": "Shop refills",
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "point_1": {
+     "type": "point",
+     "settings": {
+      "text": "Single $29 · 2-pack $52 · 4-pack $89"
+     }
+    },
+    "point_2": {
+     "type": "point",
+     "settings": {
+      "text": "No subscription needed for the best price"
+     }
+    },
+    "point_3": {
+     "type": "point",
+     "settings": {
+      "text": "Swap in under a minute, no tools"
+     }
+    },
+    "point_4": {
+     "type": "point",
+     "settings": {
+      "text": "Same four-stage cartridge in every pack"
+     }
+    }
+   },
+   "block_order": [
+    "point_1",
+    "point_2",
+    "point_3",
+    "point_4"
+   ]
+  },
+  "reviews": {
+   "type": "ar-reviews",
+   "settings": {
+    "anchor": "reviews",
+    "heading": "What buyers say",
+    "empty_text": "<p>We're a new company, so there are no reviews here yet. When verified buyers review their order, those reviews will appear here unedited.</p>",
+    "color_scheme": "scheme-2"
+   },
+   "blocks": {},
+   "block_order": []
+  },
+  "faq": {
+   "type": "ar-faq",
+   "settings": {
+    "anchor": "faq",
+    "heading": "Questions, answered plainly",
+    "text": "<p>More in the <a href=\"/pages/faq-alder-rain\">full FAQ</a>.</p>",
+    "open_first": false,
+    "schema_markup": true,
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "item_1": {
+     "type": "item",
+     "settings": {
+      "question": "Will it fit my shower?",
+      "answer": "<p>It fits the standard 1/2\" shower arm used in most US homes. The head connects to a 59\" hose and an adjustable holder that screws onto your existing arm, hand-tight.</p>"
+     }
+    },
+    "item_2": {
+     "type": "item",
+     "settings": {
+      "question": "How often do I replace the cartridge?",
+      "answer": "<p>Every 60–90 days for most households. Replace sooner with very hard water, more than two people showering, or when the chlorine smell comes back. It takes under a minute.</p>"
+     }
+    },
+    "item_3": {
+     "type": "item",
+     "settings": {
+      "question": "Will it lower my water pressure?",
+      "answer": "<p>Flow is capped at 1.8 gallons per minute, the limit in California, Colorado and Washington, so one product works in every state. On normal household pressure the spray stays full; if your pressure is already low (under about 40 psi), it will feel softer.</p>"
+     }
+    },
+    "item_4": {
+     "type": "item",
+     "settings": {
+      "question": "What does it filter, exactly?",
+      "answer": "<p>The cartridge uses media commonly used in shower filters to reduce chlorine. We'll publish percentages only once an accredited lab has tested this exact cartridge. It isn't a water softener and it isn't for drinking water.</p>"
+     }
+    },
+    "item_5": {
+     "type": "item",
+     "settings": {
+      "question": "Do you ship to California and Washington?",
+      "answer": "<p>Not the shower head yet. Both states require a listing in a state appliance database before sale, and ours is in progress. Replacement cartridges ship to all 50 states.</p>"
+     }
+    },
+    "item_6": {
+     "type": "item",
+     "settings": {
+      "question": "Do I have to subscribe to refills?",
+      "answer": "<p>No. Buy refills when you need them; the 4-pack is the cheapest per cartridge. If we add a refill plan, it will be optional and you'll be able to cancel online.</p>"
+     }
+    },
+    "item_7": {
+     "type": "item",
+     "settings": {
+      "question": "What if I don't like it?",
+      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns-alder-rain\">returns policy</a>.</p>"
+     }
+    }
+   },
+   "block_order": [
+    "item_1",
+    "item_2",
+    "item_3",
+    "item_4",
+    "item_5",
+    "item_6",
+    "item_7"
+   ]
+  },
+  "promise": {
+   "type": "ar-promise",
+   "settings": {
+    "anchor": "promise",
+    "heading": "Try it for 30 days.",
+    "text": "<p>If it isn't for you, send it back. That's the whole policy.</p>",
+    "product": "alder-rain-filtered-shower-head",
+    "button_label": "Shop the shower head",
+    "color_scheme": "scheme-3"
+   },
+   "blocks": {
+    "point_1": {
+     "type": "point",
+     "settings": {
+      "label": "30 days",
+      "text": "Return the head within 30 days of delivery, even if you've installed it."
+     }
+    },
+    "point_2": {
+     "type": "point",
+     "settings": {
+      "label": "Free",
+      "text": "Standard shipping on every US order."
+     }
+    },
+    "point_3": {
+     "type": "point",
+     "settings": {
+      "label": "12 months",
+      "text": "Warranty against defects."
+     }
+    },
+    "point_4": {
+     "type": "point",
+     "settings": {
+      "label": "No hype",
+      "text": "Filtration numbers only from an accredited lab report."
+     }
+    }
+   },
+   "block_order": [
+    "point_1",
+    "point_2",
+    "point_3",
+    "point_4"
+   ]
+  }
+ },
+ "order": [
+  "hero",
+  "inside",
+  "install",
+  "compare",
+  "refills",
+  "reviews",
+  "faq",
+  "promise"
+ ]
+}

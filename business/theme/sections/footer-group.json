@@ -1,0 +1,52 @@
+{
+ "name": "t:sections.footer.name",
+ "type": "footer",
+ "sections": {
+  "footer": {
+   "type": "ar-footer",
+   "settings": {
+    "brand_name": "Alder & Rain",
+    "logo": "shopify://shop_images/alder-rain-wordmark-paper.png",
+    "logo_width": 170,
+    "text": "<p>A better shower, without the hype.</p>",
+    "show_newsletter": true,
+    "newsletter_label": "Refill reminders and the occasional note. No spam.",
+    "newsletter_button": "Sign up",
+    "legal_line": "",
+    "show_payment": true,
+    "color_scheme": "scheme-3"
+   },
+   "blocks": {
+    "menu_1": {
+     "type": "menu",
+     "settings": {
+      "heading": "Shop",
+      "menu": "ar-footer-shop"
+     }
+    },
+    "menu_2": {
+     "type": "menu",
+     "settings": {
+      "heading": "Help",
+      "menu": "ar-footer-help"
+     }
+    },
+    "menu_3": {
+     "type": "menu",
+     "settings": {
+      "heading": "Policies",
+      "menu": "ar-footer-legal"
+     }
+    }
+   },
+   "block_order": [
+    "menu_1",
+    "menu_2",
+    "menu_3"
+   ]
+  }
+ },
+ "order": [
+  "footer"
+ ]
+}

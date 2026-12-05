@@ -18,7 +18,7 @@
         {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
         {%- if section.blocks.size > 0 -%}
           <ul class="ar-refill__points">
-            {%- for block in section.blocks -%}<li {{ block.shopify_attributes }}><span></span><span>{{ block.settings.text }}</span></li>{%- endfor -%}
+            {%- for block in section.blocks -%}<li {{ block.shopify_attributes }}><span>{{ block.settings.text }}</span></li>{%- endfor -%}
           </ul>
         {%- endif -%}
         {%- if refill != blank -%}
