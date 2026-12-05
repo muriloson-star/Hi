@@ -1,0 +1,37 @@
+<section id="{{ section.settings.anchor | default: 'story' }}" class="ar ar-story{% if section.settings.reverse %} ar-story--reverse{% endif %} color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar-story__grid">
+      <div class="ar-story__figure" data-ar-reveal>
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 1300 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 46vw, 100vw', widths: '600, 900, 1300' }}
+        {%- else -%}{%- render 'ar-placeholder' -%}{%- endif -%}
+      </div>
+      <div>
+        <h2 class="ar__title">{{ section.settings.heading }}</h2>
+        <div class="ar-story__body rte">{{ section.settings.text }}</div>
+        {%- if section.settings.button_label != blank -%}
+          <div class="ar__buttons"><a class="button button--secondary" href="{{ section.settings.button_link | default: '/' }}">{{ section.settings.button_label }}</a></div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Story",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "story" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "checkbox", "id": "reverse", "label": "Image on the right", "default": false },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Our story" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Tell your story.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [ { "name": "AR · Story" } ]
+}
+{% endschema %}

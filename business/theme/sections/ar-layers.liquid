@@ -1,0 +1,55 @@
+<section id="{{ section.settings.anchor | default: 'inside' }}" class="ar ar-layers color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar-layers__grid">
+      <div class="ar-layers__diagram" role="img" aria-label="{{ section.settings.diagram_label | escape }}" data-ar-reveal>
+        <div class="ar-layers__cap"></div>
+        {%- for block in section.blocks -%}
+          <div class="ar-layers__band" aria-hidden="true">{{ block.settings.short | default: block.settings.name }}</div>
+        {%- endfor -%}
+        <div class="ar-layers__cap ar-layers__cap--bottom"></div>
+      </div>
+      <div>
+        <div class="ar__head">
+          <h2 class="ar__title">{{ section.settings.heading }}</h2>
+          {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
+        </div>
+        <ol class="ar-layers__list">
+          {%- for block in section.blocks -%}
+            <li class="ar-layers__item" {{ block.shopify_attributes }}>
+              <span class="ar-layers__num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <div>
+                <h3 class="ar-layers__name">{{ block.settings.name }}</h3>
+                {%- if block.settings.material != blank -%}<p class="ar-layers__material">{{ block.settings.material }}</p>{%- endif -%}
+                {%- if block.settings.text != blank -%}<p class="ar-layers__text">{{ block.settings.text }}</p>{%- endif -%}
+              </div>
+            </li>
+          {%- endfor -%}
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Cartridge layers",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "inside" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "What's inside the cartridge" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "diagram_label", "label": "Diagram description (screen readers)", "default": "Diagram of the cartridge's filter stages, stacked from top to bottom" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+  ],
+  "blocks": [
+    { "type": "stage", "name": "Stage", "limit": 6, "settings": [
+      { "type": "text", "id": "name", "label": "Name", "default": "Stage" },
+      { "type": "text", "id": "short", "label": "Diagram label (short)" },
+      { "type": "text", "id": "material", "label": "Material" },
+      { "type": "textarea", "id": "text", "label": "What it does" }
+    ] }
+  ],
+  "presets": [ { "name": "AR · Cartridge layers", "blocks": [ { "type": "stage" } ] } ]
+}
+{% endschema %}

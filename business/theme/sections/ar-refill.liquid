@@ -1,0 +1,53 @@
+{%- liquid
+  assign refill = section.settings.product
+  assign refill_image = section.settings.image
+  if refill_image == blank and refill != blank
+    assign refill_image = refill.featured_image
+  endif
+-%}
+<section id="{{ section.settings.anchor | default: 'refills' }}" class="ar ar-refill color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar-refill__grid">
+      <div class="ar-refill__figure" data-ar-reveal>
+        {%- if refill_image != blank -%}
+          {{ refill_image | image_url: width: 1300 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 46vw, 100vw', widths: '600, 900, 1300', alt: refill_image.alt }}
+        {%- else -%}{%- render 'ar-placeholder' -%}{%- endif -%}
+      </div>
+      <div>
+        <h2 class="ar__title">{{ section.settings.heading }}</h2>
+        {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <ul class="ar-refill__points">
+            {%- for block in section.blocks -%}<li {{ block.shopify_attributes }}><span></span><span>{{ block.settings.text }}</span></li>{%- endfor -%}
+          </ul>
+        {%- endif -%}
+        {%- if refill != blank -%}
+          <p class="ar-refill__price">{{ refill.title }} · {{ refill.price | money }}{% if refill.price_varies %}+{% endif %}</p>
+        {%- endif -%}
+        {%- if section.settings.button_label != blank -%}
+          <div class="ar__buttons"><a class="button button--secondary" href="{{ section.settings.button_link | default: refill.url | default: routes.all_products_collection_url }}">{{ section.settings.button_label }}</a></div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Refills",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "refills" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Refills, minus the trap" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "product", "id": "product", "label": "Refill product" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop refills" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [ { "type": "point", "name": "Point", "limit": 5, "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "Point" } ] } ],
+  "presets": [ { "name": "AR · Refills", "blocks": [ { "type": "point" } ] } ]
+}
+{% endschema %}

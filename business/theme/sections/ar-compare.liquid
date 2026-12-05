@@ -1,0 +1,59 @@
+<section id="{{ section.settings.anchor | default: 'compare' }}" class="ar ar-compare color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar__head">
+      <h2 class="ar__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    <div class="ar-compare__wrap" tabindex="0" role="region" aria-label="{{ section.settings.heading | strip_html | escape }}">
+      <table class="ar-compare__table">
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">{{ section.settings.feature_label }}</span></th>
+            <th scope="col" class="ar-compare__us">{{ section.settings.label_us | default: shop.name }}</th>
+            <th scope="col">{{ section.settings.label_2 }}</th>
+            <th scope="col">{{ section.settings.label_3 }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            <tr {{ block.shopify_attributes }}>
+              <th scope="row">{{ block.settings.feature }}</th>
+              <td class="ar-compare__us">{{ block.settings.us }}</td>
+              <td>{{ block.settings.col_2 }}</td>
+              <td>{{ block.settings.col_3 }}</td>
+            </tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+    {%- if section.settings.footnote != blank -%}<div class="ar-compare__foot">{{ section.settings.footnote }}</div>{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Comparison",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "compare" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "How we compare" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "feature_label", "label": "Feature column label (screen readers)", "default": "Feature" },
+    { "type": "text", "id": "label_us", "label": "Our column", "default": "Alder & Rain" },
+    { "type": "text", "id": "label_2", "label": "Column 2", "default": "Premium beauty filters" },
+    { "type": "text", "id": "label_3", "label": "Column 3", "default": "Typical marketplace filters" },
+    { "type": "richtext", "id": "footnote", "label": "Footnote / sources" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Row", "settings": [
+      { "type": "text", "id": "feature", "label": "Feature", "default": "Feature" },
+      { "type": "text", "id": "us", "label": "Ours" },
+      { "type": "text", "id": "col_2", "label": "Column 2" },
+      { "type": "text", "id": "col_3", "label": "Column 3" }
+    ] }
+  ],
+  "presets": [ { "name": "AR · Comparison", "blocks": [ { "type": "row" } ] } ]
+}
+{% endschema %}

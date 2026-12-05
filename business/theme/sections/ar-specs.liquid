@@ -1,0 +1,55 @@
+{%- liquid
+  assign spec_image = section.settings.image
+  if spec_image == blank and section.settings.product != blank
+    assign spec_image = section.settings.product.featured_image
+  endif
+  if spec_image == blank and product != blank
+    assign spec_image = product.featured_image
+  endif
+-%}
+<section id="{{ section.settings.anchor | default: 'specs' }}" class="ar ar-specs color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar-specs__grid">
+      <div class="ar-specs__figure" data-ar-reveal>
+        {%- if spec_image != blank -%}
+          {{ spec_image | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 40vw, 100vw', widths: '600, 900, 1200', alt: spec_image.alt }}
+        {%- else -%}{%- render 'ar-placeholder' -%}{%- endif -%}
+      </div>
+      <div>
+        <div class="ar__head">
+          <h2 class="ar__title">{{ section.settings.heading }}</h2>
+          {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
+        </div>
+        <table class="ar-specs__table">
+          <tbody>
+            {%- for block in section.blocks -%}
+              <tr {{ block.shopify_attributes }}><th scope="row">{{ block.settings.label }}</th><td>{{ block.settings.value }}</td></tr>
+            {%- endfor -%}
+          </tbody>
+        </table>
+        {%- if section.settings.note != blank -%}<div class="ar-specs__note">{{ section.settings.note }}</div>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Spec sheet",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "specs" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "The spec sheet, up front." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Everything you'd want to know before it goes on your wall.</p>" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "product", "id": "product", "label": "Product (image fallback)" },
+    { "type": "richtext", "id": "note", "label": "Note", "default": "<p><strong>On test data:</strong> we only publish filtration figures from an accredited lab report for our exact cartridge.</p>" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Spec row", "settings": [ { "type": "text", "id": "label", "label": "Label", "default": "Flow rate" }, { "type": "text", "id": "value", "label": "Value", "default": "1.8 GPM" } ] }
+  ],
+  "presets": [ { "name": "AR · Spec sheet", "blocks": [ { "type": "row" } ] } ]
+}
+{% endschema %}

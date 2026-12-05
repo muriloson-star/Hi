@@ -1,0 +1,40 @@
+{%- comment -%}
+  Genuine reviews only. Add a reviews app block (e.g. Judge.me, Shopify Product Reviews) to this section.
+  With no app block, an honest note is shown instead of placeholder reviews.
+{%- endcomment -%}
+{%- liquid
+  assign app_blocks = 0
+  for block in section.blocks
+    if block.type == '@app'
+      assign app_blocks = app_blocks | plus: 1
+    endif
+  endfor
+-%}
+<section id="{{ section.settings.anchor | default: 'reviews' }}" class="ar ar-reviews ar--tight color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar__head ar__head--center">
+      <h2 class="ar__title">{{ section.settings.heading }}</h2>
+    </div>
+    {%- if app_blocks > 0 -%}
+      {%- for block in section.blocks -%}{% render block %}{%- endfor -%}
+    {%- else -%}
+      <div class="ar-reviews__empty">{{ section.settings.empty_text }}</div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Reviews",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "reviews" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "What buyers say" },
+    { "type": "richtext", "id": "empty_text", "label": "Text when no reviews app is added", "default": "<p>We're a new company, so there are no reviews here yet. When verified buyers review their order, those reviews will appear here unedited.</p>" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+  ],
+  "blocks": [ { "type": "@app" } ],
+  "presets": [ { "name": "AR · Reviews" } ]
+}
+{% endschema %}

@@ -1,0 +1,47 @@
+<section id="{{ section.settings.anchor | default: 'install' }}" class="ar ar-steps color-{{ section.settings.color_scheme }} gradient">
+  <div class="ar__inner">
+    <div class="ar__head">
+      <h2 class="ar__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    <ol class="ar-steps__list" style="--ar-cols: {{ section.blocks.size | at_least: 1 | at_most: 4 }};">
+      {%- for block in section.blocks -%}
+        <li class="ar-step" {{ block.shopify_attributes }} data-ar-reveal>
+          <div class="ar-step__media">
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 33vw, 100vw', widths: '450, 700, 900' }}
+            {%- else -%}
+              <span class="ar-step__glyph" aria-hidden="true">{{ forloop.index }}</span>
+            {%- endif -%}
+          </div>
+          {%- if block.settings.time != blank -%}<p class="ar-step__time">{{ block.settings.time }}</p>{%- endif -%}
+          <h3 class="ar-step__title">{{ block.settings.title }}</h3>
+          <p class="ar-step__text">{{ block.settings.text }}</p>
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AR · Steps",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "install" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "On in about a minute" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "step", "name": "Step", "limit": 4, "settings": [
+      { "type": "image_picker", "id": "image", "label": "Image" },
+      { "type": "text", "id": "time", "label": "Small label" },
+      { "type": "text", "id": "title", "label": "Title", "default": "Step" },
+      { "type": "textarea", "id": "text", "label": "Text" }
+    ] }
+  ],
+  "presets": [ { "name": "AR · Steps", "blocks": [ { "type": "step" }, { "type": "step" }, { "type": "step" } ] } ]
+}
+{% endschema %}

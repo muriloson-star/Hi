@@ -1,0 +1,68 @@
+{%- liquid
+  assign hero_image = section.settings.image
+  if hero_image == blank and section.settings.product != blank
+    assign hero_image = section.settings.product.featured_image
+  endif
+  assign layout = section.settings.layout
+-%}
+<section class="ar ar-hero ar-hero--{{ layout }} color-{{ section.settings.color_scheme }} gradient" style="--ar-overlay: {{ section.settings.overlay | divided_by: 100.0 }};">
+  {%- if layout == 'overlay' -%}
+    <div class="ar-hero__media">
+      {%- if hero_image != blank -%}
+        {%- if section.settings.image_mobile != blank -%}
+          <picture>
+            <source media="(max-width: 749px)" srcset="{{ section.settings.image_mobile | image_url: width: 1100 }}">
+            {{ hero_image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1800, 2400', alt: hero_image.alt }}
+          </picture>
+        {%- else -%}
+          {{ hero_image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1800, 2400', alt: hero_image.alt }}
+        {%- endif -%}
+      {%- else -%}
+        {%- render 'ar-placeholder' -%}
+      {%- endif -%}
+    </div>
+    <div class="ar-hero__content">
+      {%- render 'ar-hero-copy', section: section -%}
+    </div>
+  {%- else -%}
+    <div class="ar-hero__grid">
+      <div class="ar-hero__content">
+        {%- render 'ar-hero-copy', section: section -%}
+      </div>
+      <div class="ar-hero__figure">
+        {%- if hero_image != blank -%}
+          {{ hero_image | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 46vw, 100vw', widths: '600, 900, 1200, 1400', alt: hero_image.alt }}
+        {%- else -%}
+          {%- render 'ar-placeholder' -%}
+        {%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "AR · Hero",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "select", "id": "layout", "label": "Layout", "default": "split", "options": [ { "value": "overlay", "label": "Full-bleed image" }, { "value": "split", "label": "Split: text + product" } ] },
+    { "type": "image_picker", "id": "image", "label": "Image", "info": "Leave empty to use the selected product's main image." },
+    { "type": "image_picker", "id": "image_mobile", "label": "Mobile image (full-bleed layout)" },
+    { "type": "product", "id": "product", "label": "Product" },
+    { "type": "range", "id": "overlay", "label": "Image shade", "min": 0, "max": 90, "step": 5, "unit": "%", "default": 55 },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "A better shower, without the hype." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>The filtered shower head that shows its work. A three-stage cartridge, a hand-tight install, and refills that cost what they should.</p>" },
+    { "type": "text", "id": "spec", "label": "Spec line", "info": "Separate items with a | character.", "default": "Hand-tight install | Refill every 60–90 days | Free US shipping" },
+    { "type": "text", "id": "button_label", "label": "Primary button label", "default": "Shop the shower head" },
+    { "type": "url", "id": "button_link", "label": "Primary button link" },
+    { "type": "text", "id": "button_label_2", "label": "Secondary button label", "default": "See what's inside" },
+    { "type": "url", "id": "button_link_2", "label": "Secondary button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "trust", "name": "Trust point", "limit": 4, "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "30-day returns" } ] }
+  ],
+  "presets": [ { "name": "AR · Hero", "blocks": [ { "type": "trust", "settings": { "text": "Free US shipping" } }, { "type": "trust", "settings": { "text": "30-day returns" } } ] } ]
+}
+{% endschema %}

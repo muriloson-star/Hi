@@ -1,0 +1,29 @@
+{%- comment -%} Hero copy, shared by both hero layouts. Accepts: section {%- endcomment -%}
+<h1 class="ar-hero__title h0" {{ section.shopify_attributes }}>{{ section.settings.heading }}</h1>
+{%- if section.settings.text != blank -%}<div class="ar-hero__text">{{ section.settings.text }}</div>{%- endif -%}
+{%- if section.settings.button_label != blank or section.settings.button_label_2 != blank -%}
+  <div class="ar__buttons">
+    {%- if section.settings.button_label != blank -%}
+      <a class="button button--primary" href="{{ section.settings.button_link | default: section.settings.product.url | default: routes.all_products_collection_url }}">
+        {{- section.settings.button_label -}}
+        {%- if section.settings.product != blank %} · {{ section.settings.product.price | money_without_trailing_zeros }}{% endif -%}
+      </a>
+    {%- endif -%}
+    {%- if section.settings.button_label_2 != blank -%}
+      <a class="button button--secondary" href="{{ section.settings.button_link_2 | default: '#inside' }}">{{ section.settings.button_label_2 }}</a>
+    {%- endif -%}
+  </div>
+{%- endif -%}
+{%- if section.settings.spec != blank -%}
+  <p class="ar-hero__spec ar-mono">
+    {%- assign parts = section.settings.spec | split: '|' -%}
+    {%- for p in parts -%}<span>{{ p | strip }}</span>{%- endfor -%}
+  </p>
+{%- endif -%}
+{%- if section.blocks.size > 0 -%}
+  <ul class="ar-trust">
+    {%- for block in section.blocks -%}
+      <li {{ block.shopify_attributes }}><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>{{ block.settings.text }}</li>
+    {%- endfor -%}
+  </ul>
+{%- endif -%}
