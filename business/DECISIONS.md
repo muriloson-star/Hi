@@ -39,3 +39,14 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
   - On 2026-12-05 RDAP returned 404 (unregistered) for `alderandrain.com` and `alderrain.com`.
   - A web search found no "Alder & Rain" brand. Nearest marks: Alder & Ore (lighting), Ash + Rain (blankets), alder (apparel).
   - A formal USPTO class 11 knock-out search is still needed before filing.
+
+## 2026-12-05 / 06 (build and QA)
+
+- **Free US shipping on every order, Alaska and Hawaii included.** Postage sits inside delivered COGS in the financial model.
+- **The head does not ship to CA or WA** until the state appliance listings are done. This is enforced by a shipping profile ("US excl. CA, WA"), so checkout offers no rate there. Cartridges ship to all 50 states.
+- **Product imagery uses original illustrations.** No supplier photos, no AI photos passed off as real. Replace with real photography after samples.
+- **Separate product template for the cartridge** (`product.refill.json`, templateSuffix "refill").
+- **QA fix: "Sold out" root cause.** The store's General shipping profile has no fulfilment location, so any product in it reads as unavailable. Our variants now live in two dedicated profiles.
+- **Claims fix:** removed "when the chlorine smell comes back", because it implied an untested result.
+- **After QA:** products back to Draft and pages unpublished. The connector blocks `publishableUnpublish`; Draft status alone keeps them off the storefront.
+- Marketing kit: `marketing/MARKETING.md`. Financial model: `finance/MODEL.md`. QA, checklist and approvals: `LAUNCH.md`.
