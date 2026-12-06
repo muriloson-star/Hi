@@ -1,6 +1,7 @@
 <section id="{{ section.settings.anchor | default: 'compare' }}" class="ar ar-compare color-{{ section.settings.color_scheme }} gradient">
   <div class="ar__inner">
     <div class="ar__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="ar__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
       <h2 class="ar__title">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
     </div>
@@ -36,11 +37,12 @@
   "tag": "div",
   "class": "section",
   "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow (small label above heading)" },
     { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "compare" },
     { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "How we compare" },
     { "type": "richtext", "id": "text", "label": "Text" },
     { "type": "text", "id": "feature_label", "label": "Feature column label (screen readers)", "default": "Feature" },
-    { "type": "text", "id": "label_us", "label": "Our column", "default": "Alder & Rain" },
+    { "type": "text", "id": "label_us", "label": "Our column", "default": "Enerzen" },
     { "type": "text", "id": "label_2", "label": "Column 2", "default": "Premium beauty filters" },
     { "type": "text", "id": "label_3", "label": "Column 3", "default": "Typical marketplace filters" },
     { "type": "richtext", "id": "footnote", "label": "Footnote / sources" },

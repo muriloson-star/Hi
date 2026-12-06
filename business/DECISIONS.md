@@ -50,3 +50,29 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
 - **Claims fix:** removed "when the chlorine smell comes back", because it implied an untested result.
 - **After QA:** products back to Draft and pages unpublished. The connector blocks `publishableUnpublish`; Draft status alone keeps them off the storefront.
 - Marketing kit: `marketing/MARKETING.md`. Financial model: `finance/MODEL.md`. QA, checklist and approvals: `LAUNCH.md`.
+
+## 2026-12-06 (rebrand and luxury redesign)
+
+- **Brand renamed to Enerzen** at the owner's request. "Alder & Rain" is retired everywhere: theme, product copy, pages, shipping profile names, theme name, docs.
+  - Benefits: no store rename, no second Shopify plan, and enerzen.us is already owned.
+  - Risk: the name was previously used on this store for an herbal diffuser. A USPTO knock-out search is still needed (`LAUNCH.md`).
+- **Luxury art direction** (owner asked for "more polished, higher quality, like luxury"):
+  - Palette: onyx/ivory/bone with a champagne accent.
+  - Type: Cormorant headings, Jost body, tracked-capital labels.
+  - Square corners, hairline rules, larger spacing.
+  - Full-bleed dark hero, centred logo with the menu beneath.
+  - Copy tone: "Complimentary US shipping", "The daily ritual, refined." It stays factual, with no new claims.
+- **Product imagery: original 3D studio renderings** (three.js, `tools/renders/`) replaced the flat illustrations. They show the product's design, not a photographed sample. The Terms page says images are renderings. Replace them with real photography before paid ads.
+- **Handles cleaned:**
+  - products: `filtered-shower-head`, `replacement-cartridge`
+  - pages: `our-story`, `questions`, `get-in-touch`, `shipping`, `returns`, `privacy`, `terms`
+- **Product descriptions shortened** to two short paragraphs. Specs, cartridge stages and install now live in the page sections and tabs, so they are no longer repeated.
+- **Theme engineering notes:**
+  - The Admin API caps one GraphQL document at 16 KB. The stylesheet is therefore split into `alder.css` (sections) and `alder-base.css` (tokens, type, header, hero), joined by `@import url("alder-base.css?v=N")`.
+    - Bump `?v=` after any change to `alder-base.css`, or the CDN serves the cached copy.
+    - Theme files cannot be deleted or renamed through the connector, which is why the `alder` file names stay.
+  - The theme's mobile header placed the menu drawer in a non-existent grid area, which pushed the menu icon onto its own row. Fixed in CSS (`header-drawer { grid-area: left-icon }` under 990 px).
+- **QA (2026-12-06):** all 11 pages returned 200 at 1440 px and 390 px.
+  - No Liquid errors, broken images, horizontal overflow or "Alder" text.
+  - Variant switch and add-to-cart work: Year Kit $149 in the cart drawer.
+  - Afterwards products went back to Draft and pages to unpublished.

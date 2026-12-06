@@ -4,11 +4,12 @@
    "type": "ar-story",
    "settings": {
     "anchor": "story",
-    "image": "shopify://shop_images/ar-hero-wide.png",
+    "image": "shopify://shop_images/enerzen-year-kit.jpg",
     "reverse": true,
-    "heading": "Sold like a tool, not a miracle.",
-    "text": "<p>Alder &amp; Rain makes one thing: a filtered shower head, and the refills that keep it working. We put the spec sheet up front, price refills fairly, and publish filtration numbers only from an accredited lab.</p>",
-    "button_label": "See what's inside",
+    "eyebrow": "Our story",
+    "heading": "One object, done properly.",
+    "text": "<p>Enerzen makes one thing: a filtered shower head, and the refills that keep it working. The specifications come first, refills are priced with restraint, and filtration numbers will come only from an accredited lab.</p>",
+    "button_label": "Inside the cartridge",
     "button_link": "/#inside",
     "color_scheme": "scheme-2"
    }
@@ -24,9 +25,10 @@
    "type": "ar-promise",
    "settings": {
     "anchor": "promise",
-    "heading": "Try it for 30 days.",
-    "text": "<p>If it isn't for you, send it back.</p>",
-    "product": "alder-rain-filtered-shower-head",
+    "eyebrow": "Our promise",
+    "heading": "Thirty days to decide.",
+    "text": "<p>If it is not for you, send it back.</p>",
+    "product": "filtered-shower-head",
     "button_label": "Shop the shower head",
     "color_scheme": "scheme-3"
    },

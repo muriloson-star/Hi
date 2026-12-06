@@ -1,54 +1,42 @@
-# Alder & Rain: brand identity
+# Enerzen: brand identity
 
-*Draft v1, 2026-12-05. The product is a filtered handheld shower head with replacement cartridges on a refill plan.*
+*v2, 2026-12-06. Replaces the "Alder & Rain" draft (v1). The product is a filtered handheld shower head with replacement cartridges.*
 
 ## 1. Name
 
-**Alder & Rain**
+**Enerzen**
 
-- **Meaning.** Alder trees grow along riverbanks, and their roots famously hold soil together and keep stream water clear. Rain is the shower. Together the name says "water, handled with care" without making any health claim.
-- **Sound.** Two warm, single-idea words joined by an ampersand, in the tradition of established home brands (Crate & Barrel, Parachute's editorial voice, Aesop's restraint). It reads as a company, not a product listing.
-- **Short forms:** "A&R" internally, and **"Alder"** in casual copy ("your Alder", "Alder refills").
-
-### Domain suggestions (RDAP checked 2026-12-05: unregistered)
-
-| Domain | Status | Use |
-|---|---|---|
-| alderandrain.com | 404 (available) | **Primary.** Exact match. |
-| alderrain.com | 404 (available) | Redirect, for typos and the spoken-ampersand case. |
-| getalderrain.com | 404 (available) | Fallback. |
-| shopalderrain.com | 404 (available) | Fallback. |
-
-**Trademark.** A web search found no live "Alder & Rain" brand. The nearest names are Alder & Ore (lighting), Ash + Rain (blankets) and alder (apparel), all different goods. **Before filing:** run a USPTO knock-out search in class 11 (shower heads, water filters) and class 21, then file an intent-to-use application. This costs money, so it needs owner approval.
+- **Meaning.** *Energy* and *zen*: the morning shower that wakes you and the evening one that settles you. Two moods, one daily ritual.
+- **Why it replaces "Alder & Rain".** The store is already called Enerzen and already owns **enerzen.us**. Keeping the name avoids a store rename, a second Shopify plan and a new domain. A single invented word also reads cleaner in a luxury wordmark than a two-word ampersand name.
+- **The old name is retired.** No "Alder & Rain" text remains on the draft theme, products, pages or shipping profiles.
+- **Trademark.** Not yet searched. **Before launch:** run a USPTO knock-out search for "Enerzen" in class 11 (shower heads, water filters) and class 21. The store previously sold an "EnerZen Herbal Diffuser"; check whether that seller registered anything. Filing costs money, so it needs owner approval.
 
 ## 2. Positioning
 
-- **Category:** a premium filtered shower head with a refill plan, for the US.
-- **For:** renters and homeowners aged 24–45 in chlorinated or hard-water cities who care about their bathroom and their routine. They're skeptical of wellness hype and have already seen $150 filters on TikTok.
-- **Against:** "miracle" beauty filters at $100–$170 with heavy claims, and $20–$40 anonymous Amazon heads with no data and mystery cartridges.
-- **Positioning statement:** *For people who want a better shower without the hype, Alder & Rain is the filtered shower head that shows its work: clear specs, refills priced fairly, and an install that takes about a minute. The beauty brands sell promises; we sell a well-made filter and tell you exactly what it does.*
+- **Category:** a quiet-luxury filtered shower head with fair refills, for the US.
+- **For:** renters and homeowners aged 24–45 in chlorinated or hard-water cities who care how their bathroom looks and how their day starts. They distrust wellness hype and have already seen $150 filters on TikTok.
+- **Against:** "miracle" beauty filters at $129–169 with heavy claims, and $24–37 anonymous marketplace heads with no data.
+- **Positioning statement:** *For people who treat the shower as a daily ritual, Enerzen is the filtered shower head made to be seen: a four-stage cartridge visible through the handle, every specification stated, and refills priced with restraint.*
 
-### Unique selling proposition
+### Promise
 
-> **The filtered shower head that shows its work.**
+> **The filtered shower, considered.**
 
 Three proof points. Each is factual and checkable, and none is a health claim:
 
-1. **Shows its work.** Every cartridge stage is listed. Flow rate and thread size are printed on the page. The cartridge test report is published once we have it for our exact SKU, and filtration figures are never claimed before then.
-2. **Fair refills.** Cartridges cost less than the premium brands', and a reminder or auto-ship plan means you never run on a spent filter.
-3. **One-minute, renter-friendly install.** Hand-tight, with sealing tape and a thread adapter in the box. No tools and no landlord needed.
+1. **Made to be seen.** The cartridge sits behind a window in the handle. Every stage is named, and flow rate and thread size are on the page. Filtration figures appear only after an accredited lab report on our exact cartridge.
+2. **Refills priced with restraint.** $29, or $22.25 each in a 4-pack. No subscription is needed for the best price.
+3. **In place within a minute.** Hand-tight, with thread tape in the box. No tools or landlord needed for most showers.
 
 ## 3. Brand story
 
-> Most of us never think about shower water until something feels off: a squeak on the tile, a faint pool smell, a filter we forgot to change months ago.
+> Filtered shower heads have become one of the most common bathroom upgrades, and most are sold on promises nobody can check.
 >
-> Alder & Rain started with a simple frustration. The filtered shower heads that looked good came with big promises and expensive refills. The affordable ones came with no information at all. We wanted one that was honest: well made, easy to install, with refills that don't feel like a subscription trap and a spec sheet you can actually read.
+> We believe the shower should be treated as a daily ritual, and the object at its centre made with care and sold with honesty. So Enerzen arrives with the specification up front: what is inside the cartridge, in what order, the flow rate it is built to, the thread it fits, and what a year of refills costs.
 >
-> The name comes from the alder, a tree that grows along rivers and helps keep the water around it clear. It's a good model for a small company: do one useful thing well, quietly, every day.
->
-> We're a small team. We test what we sell, we answer our own email, and we won't tell you a shower filter will change your life. It will make your daily shower a little better, and we'll tell you exactly how.
+> The name joins *energy* and *zen*: the morning and the evening of the same ritual.
 
-*Edit "we test what we sell" only after the sample order has arrived and been tested. Until then the About page says "we're sampling and testing before we ship".*
+*The About page (`store/pages/about.html`) carries the long version. Replace it with the founder's real story when available.*
 
 ## 4. Target audience
 
@@ -56,55 +44,62 @@ Three proof points. Each is factual and checkable, and none is a health claim:
 |---|---|---|---|
 | **The Renter Upgrader** (primary) | 24–34, apartment in a big city, design-conscious, TikTok and Instagram native | Saw a "used vs new filter" video; moved somewhere new; the shower feels off | A 60-second install, no landlord needed, looks good, takes it when they move |
 | **The Routine Investor** | 28–45, spends on skincare and haircare, reads ingredient lists | Researching hard water and chlorine; wants an upgrade without hype | Specs, the cartridge stages, fair refill cost, no pseudo-science |
-| **The Homeowner Fixer** | 35–55, owns a home, practical | An existing filter is ugly, leaks or costs a lot to refill | Finish quality, solid build, a real return policy, refills auto-shipped |
+| **The Homeowner Fixer** | 35–55, owns a home, practical | An existing filter is ugly, leaks or costs a lot to refill | Finish quality, solid build, a real return policy, refills without a subscription |
 | **The Gifter** | Any age, buying for a new homeowner or partner | Housewarming, Valentine's Day, Mother's Day | A beautiful box, a useful gift that isn't a gimmick, easy returns |
 
 ## 5. Visual identity
 
-**Design thesis:** *Clear water, honest data. A calm, mineral palette and editorial type, punctuated by spec-sheet details that prove we have nothing to hide.*
+**Design thesis:** *Quiet luxury, honest detail.* An ivory and onyx palette, a high-contrast editorial serif, small tracked capitals, generous space and hairline rules. The spec sheet stays visible; it is presented the way a watch brand presents a calibre.
 
-### Logo concept
+### Logo
 
-- **Wordmark:** "Alder & Rain" set in the display serif (Fraunces, medium, slightly tightened). The ampersand is drawn as a single continuous line that ends in a falling droplet; that is the one distinctive gesture in the mark.
-- **Monogram / app icon:** a vertical alder leaf whose midrib continues down into a rain line ("A" plus a drop). Used for favicon, social avatar, the cartridge cap emboss and box seal.
-- **Lockups:**
-  - horizontal wordmark (site header, box)
-  - stacked wordmark with monogram (social, stickers)
-  - monogram only (favicon, product emboss)
-- **Placeholder:** until a designer redraws it, the live site uses the wordmark typeset in Fraunces as text. This is crisp, accessible and costs nothing.
+- **Wordmark:** "ENERZEN" in Cormorant Garamond capitals, widely tracked. Files: `logo/enerzen-wordmark-ink.png` (on light) and `logo/enerzen-wordmark-ivory.png` (on dark).
+- **Monogram:** an ivory "E" inside a fine champagne ring on an onyx square, used for the favicon and social avatar (`logo/enerzen-monogram.png`).
+- These were generated in code (`tools/renders/logo.js`) from open-licence fonts. Have a designer refine them before printing packaging.
 
-### Color palette
+### Colour palette
 
 | Name | Hex | Token | Role |
 |---|---|---|---|
-| Alder Night | `#17211C` | `--ar-ink` | Primary text, primary buttons, dark sections (14.6:1 on Riverstone) |
-| Riverstone | `#F3F1EC` | `--ar-paper` | Main background (warm mineral white, not beige) |
-| Mist | `#E3E8E6` | `--ar-mist` | Secondary surface, cards, spec panels |
-| Moss | `#56695C` | `--ar-moss` | Secondary text and borders on light (5.2:1 on Riverstone) |
-| Oxidised Copper | `#A8582F` | `--ar-copper` | Accent: links, highlights, sale, the droplet (4.5:1 on Riverstone; white text on copper 5.1:1. Not for small text on Mist, where it is 4.1:1) |
-| Rain | `#9FB8BE` | `--ar-rain` | Decorative washes and data-viz lines only, never text |
+| Onyx | `#141413` | `--ar-ink` | Text, primary buttons, dark sections |
+| Ivory | `#F6F3EE` | `--ar-paper` | Main background |
+| Bone | `#ECE7DF` | `--ar-mist` | Alternate sections, image grounds |
+| Stone | `#D6CEC2` | `--ar-stone` | Rules and quiet fills |
+| Champagne | `#A88B5C` | `--ar-copper` | Accent: small labels, numerals, hairline details. Never body text. |
+| Pale champagne | `#C9B48C` | `--ar-rain` | Accent on dark sections |
 
-- **Copper is a deliberate risk.** It echoes the copper-zinc filter media and brushed-brass finishes, and stands out against the sea of blue "water" brands.
-- **Contrast:** Alder Night on Riverstone is 14.6:1. Riverstone on Alder Night is used for dark sections.
-- **Grayscale check:** passes. Ink, paper and mist sit at clearly separate values.
+- Theme colour schemes:
+  - scheme-1: Ivory
+  - scheme-2: Bone
+  - scheme-3: Onyx
+  - scheme-4: Ivory with a Champagne button
+  - scheme-5: Deep onyx `#1E1D1B`
+- The cartridge colours in the renders and the layer diagram (sage, copper, pale blue, ivory) represent the four media stages. Match them to the real cartridge once samples arrive.
 
 ### Typography
 
-- **Display:** **Fraunces** (soft serif, optical sizes), medium weight. Headlines are sentence case with tight leading (1.05–1.1) and −0.5% tracking. Fallback stack: Georgia, 'Times New Roman', serif.
-- **Body/UI:** **Figtree**, a warm geometric sans, at 400 and 600. Body text is 17px with 1.6 line height and a 60–70 character measure. Fallback stack: system-ui, -apple-system, 'Segoe UI', sans-serif.
-- **Data accent:** a monospace system stack (ui-monospace, 'SF Mono', Menlo, monospace), used only for spec figures such as "1.8 GPM · G½ / ½″ NPT · 3-stage". This is the visual signature of "shows its work".
-- **If** the theme's Shopify font library lacks either face, the substitutes are **Cormorant** (display) and **Work Sans** (body).
+- **Headings:** **Cormorant** (Shopify font library, weight 500). Large sizes, tight leading, italic for a single emphasised word ("refined.").
+- **Body/UI:** **Jost** 400/500 at 15–16 px, line height 1.75.
+- **Labels:** Jost 500 in capitals at 10–11 px with 0.26–0.32 em tracking. Used for eyebrows, buttons, navigation and spec labels.
+- **Spec values** are set in Cormorant, so the data reads as part of the design rather than a monospace afterthought.
 
 ### Imagery
 
-- **Before the samples arrive:** clean supplier studio shots on a neutral background, recoloured to our surfaces, plus typographic and diagram-led sections (cartridge layers, the spec sheet).
-- **After the samples arrive (planned):** natural-light bathroom photography with tile, steam, linen and plants, using real people, real water and real installs. The signature shot is the used-vs-new cartridge held side by side on a stone surface.
-- **Never:** stock "glowing skin" models, before/after skin or hair photos, sparkle effects, or fake lab coats.
+- **Now:** studio renderings of the product, made in code with three.js (`tools/renders/`): gunmetal and chalk heads, the Year Kit, the cartridge and 4-pack, a window close-up and a dark hero. Files are in `renders/`. The Terms page says product images are renderings.
+- **Before paid ads:** replace them with real photography of the actual sample. Use natural light, stone, linen and steam. Make sure the finish and cartridge colours match the product shipped.
+- **Never:** "glowing skin" models, before/after skin or hair photos, sparkle effects, fake lab coats.
+
+### Layout rules
+
+- Square corners everywhere (radius 0). Hairline rules instead of boxes and shadows.
+- Section padding of 80–170 px. One idea per section. Sections alternate Ivory, Bone and Onyx.
+- Each section opens with an eyebrow: champagne capitals behind a 32 px hairline.
+- Buttons are solid onyx (or ivory on dark) or 1 px outline, in tracked capitals.
 
 ## 6. Voice
 
-- **Calm, specific, a little dry.** Verbs over adjectives, numbers over superlatives.
-- **Do:** "Hand-tight in about a minute." "3 stages: sediment mesh, copper-zinc media, vitamin C." "Change it every 60–90 days; we'll remind you."
+- **Calm, assured, specific.** Short sentences, numbers over superlatives. Luxury comes from restraint, never from claims. Words such as "complimentary", "considered" and "refined" are welcome; "revolutionary" and "miracle" are not.
+- **Do:** "Hand-tight in about a minute." "Four stages: screen, carbon, copper-zinc media, calcium sulfite." "Replace it every 60–90 days."
 - **Don't:** "Transform your skin!" "Removes 99% of toxins!" "Doctor-recommended." "Miracle." "Detox." Never imply a medical, skin, hair or antimicrobial benefit.
 - **Claims policy:**
   - Filtration percentages and NSF/ANSI 177 language may be used *only* after an accredited lab report for our exact cartridge SKU is on file.

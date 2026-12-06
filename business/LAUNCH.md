@@ -1,14 +1,14 @@
-# Alder & Rain — QA report, launch checklist and approvals
+# Enerzen — QA report, launch checklist and approvals
 
-Status on 2026-12-06: **built, nothing live.** The Enerzen storefront is unchanged.
+Status on 2026-12-06: **built, nothing live.** The live storefront (the old diffuser theme) is unchanged.
 
-- **Theme:** "Alder & Rain — DRAFT (unpublished)", id 190871208240.
+- **Theme:** "Enerzen — DRAFT (unpublished)", id 190871208240. Preview: `https://enerzen.us/?preview_theme_id=190871208240`. The preview only shows the products and pages while they are Active/Unlisted and published.
 - **Products:** both in **Draft**.
 - **Pages:** all 7 **unpublished**.
 
 ## 1. QA results (Phase 9)
 
-QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. Products and pages were temporarily set to Unlisted/Published for the tests, then reverted.
+QA ran on the preview link, first on 2026-12-05 and again after the Enerzen redesign on 2026-12-06. Products and pages were temporarily set to Unlisted/Published for the tests, then reverted. Re-run with `node tools/qa.js`.
 
 | Check | Result | Notes |
 |---|---|---|
@@ -16,13 +16,13 @@ QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. 
 | Liquid errors | Pass | None |
 | Horizontal overflow on mobile | Pass | The comparison table scrolls inside its own box, by design |
 | Broken images | Pass | 0 after scrolling to load lazy images |
-| "Enerzen" in page body text | Pass | 0. Browser tab titles still end in "– Enerzen" (store name), see approvals |
+| Old brand name ("Alder") anywhere in page text | Pass | 0. Tab titles read "… – Enerzen" (store name), which now matches the brand |
 | Variant picker (finish × set; single/2/4-pack) | Pass | Prices $89 / $149 / $29 / $52 / $89 |
-| Add to cart → cart page | Pass | Cart shows "Gunmetal / Starter, $89.00" |
-| Products showed **Sold out** | **Fixed** | The General shipping profile had no fulfilment location. Our 7 variants moved to two new Alder & Rain shipping profiles, shipping from the Enerzen location. |
+| Add to cart → cart | Pass | 2026-12-06: Year Kit selected, cart drawer shows "Gunmetal / Year Kit, $149.00" |
+| Products showed **Sold out** | **Fixed** | The General shipping profile has no fulfilment location. Our 7 variants moved to two dedicated shipping profiles ("Enerzen — shower heads (US excl. CA, WA)", "Enerzen — cartridges (all US)"). |
 | Shipping rates (draft-order calculation, no order created) | Pass | Head to NY: free. Year Kit to HI: free. Cartridge to CA: free. **Head to CA: no rate (blocked, as intended).** |
 | Checkout page | Not reachable from the test sandbox | Shopify redirects to shop.app, which the sandbox blocks. **Owner: run one test order in Shopify's test mode before launch.** |
-| Visual bugs | Fixed | Layer colours now match the illustration. Hero title at full contrast. Refill bullet list no longer collapses. Footer links and signup button legible. |
+| Visual bugs | Fixed | Layer-diagram colours match the cartridge renders. Hairlines visible on dark sections. Mobile header menu icon back in the header row. Mobile hero shows the product. Footer links and signup legible. |
 | Claims audit | Fixed | Removed "when the chlorine smell comes back" (implied an untested result) from 4 templates and the cartridge description. No filtration %, health, skin/hair or bacteria claims anywhere. |
 | Fake urgency, fake reviews, countdowns, sales pop-ups | None | The reviews section shows an honest empty state |
 | Policies | Written, with placeholders | Shipping, returns, privacy, terms; placeholders listed below |
@@ -30,7 +30,8 @@ QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. 
 
 **Known cosmetic items (not blockers):**
 - The install-step tiles show large numerals instead of photos. Swap in real install photos when you have samples.
-- Product photos are original illustrations. Replace them with real photography before paid ads.
+- Product images are original 3D studio renderings (`brand/renders/`), labelled as renderings in the Terms. Replace them with real photography before paid ads, and make sure the finish and cartridge colours match the sample.
+- The purple Shop Pay button and installment note come from Shopify. They clash slightly with the palette but help conversion, so I left them on. To hide them: product template → Buy buttons → uncheck "Show dynamic checkout buttons".
 
 ## 2. Launch checklist (in order)
 
@@ -40,11 +41,11 @@ QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. 
 4. ☐ Pick a supplier, then send the RFQ (flow rate, thread, finish, packed weight, test reports).
 5. ☐ Send the cartridge to an accredited lab (free chlorine, NSF/ANSI 177 method). Publish the report when it arrives; until then, no filtration numbers.
 6. ☐ CA (MAEDbS) and WA appliance listings. Until then, keep the head shipping profile excluding CA and WA.
-7. ☐ USPTO knock-out search for "Alder & Rain" (class 11); then register the domain.
+7. ☐ USPTO knock-out search for "Enerzen" (classes 11 and 21). The domain enerzen.us is already owned.
 8. ☐ Fill the policy placeholders: [Legal business name], [Business address], [support email], [State], [date of launch].
 9. ☐ Set up the support inbox and a reviews app that shows **verified buyers only**.
-10. ☐ Photograph the real product; replace the illustrations.
-11. ☐ Decide the store question (rename Enerzen or open a separate store), see approvals.
+10. ☐ Photograph the real product; replace the renderings.
+11. ☐ Retire the old diffuser product: archive it or keep it off the new theme. The new theme does not link to it.
 12. ☐ Place a **test order** in Shopify test mode and check emails, taxes and the shipping rate.
 13. ☐ Set products to Active, publish the 7 pages, and **publish the theme** (connector blocks theme publishing, so do it in Shopify admin: Online Store → Themes → Publish).
 14. ☐ Start organic TikTok per `marketing/MARKETING.md` week 1. Paid ads only after the go/no-go gate.
@@ -53,11 +54,11 @@ QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. 
 
 | # | Decision | Cost / risk | My recommendation |
 |---|---|---|---|
-| 1 | **Store identity:** rename "Enerzen" to "Alder & Rain", or open a separate Shopify store | Rename changes the live diffuser store's name and tab titles; new store is $39/mo more | Separate store if the diffuser keeps selling; otherwise rename |
+| 1 | ~~Store identity~~ **Resolved 2026-12-06: the brand is Enerzen**, the existing store name | No rename, no new store | Done. Still decide what happens to the diffuser product (checklist 11) |
 | 2 | **Order samples** | ≈ $230–330 | Yes; nothing else can move without them |
 | 3 | **Lab test** | ≈ $1,500–4,000 (get quotes) | Yes, before any filtration claim |
 | 4 | **Dropship test vs. private label** | Dropship: no inventory but break-even CPA $37.67. Private label: ≈ $14.5–21.8k upfront | Organic-only dropship test first; private label once ≥ 20 organic orders |
-| 5 | **Domain purchase** (alderandrain.com was unregistered on 2026-12-05) | ≈ $12–20/yr | Yes, after the USPTO search |
+| 5 | ~~Domain purchase~~ Not needed: enerzen.us is already owned | $0 | Optionally buy enerzen.com, if available, after the USPTO search |
 | 6 | **Publish the theme** and activate products/pages | Replaces the live Enerzen storefront | Only after items 1–3 |
 | 7 | **Creator seeding** | 10 units ≈ $240–590 | Week 2 after launch |
 | 8 | **Paid ads test** | $600 Meta + $300 TikTok Spark | Only after the organic gate in `marketing/MARKETING.md` §7 |
@@ -70,12 +71,12 @@ QA ran on the preview link `https://enerzen.us/?preview_theme_id=190871208240`. 
 
 | What | ID / name | State now |
 |---|---|---|
-| Theme | "Alder & Rain — DRAFT (unpublished)" 190871208240 | Unpublished |
+| Theme | "Enerzen — DRAFT (unpublished)" 190871208240 | Unpublished |
 | Product: The Filtered Shower Head (4 variants) | 15482012827952 | Draft |
 | Product: Replacement Cartridge (3 variants) | 15482014564656 | Draft |
-| Pages ×7 (about, faq, contact, shipping, returns, privacy, terms; `-alder-rain` handles) | 164941889840 … 164942086448 | Unpublished |
+| Pages ×7 (`our-story`, `questions`, `get-in-touch`, `shipping`, `returns`, `privacy`, `terms`) | 164941889840 … 164942086448 | Unpublished |
 | Menus | ar-main, ar-footer-shop, ar-footer-help, ar-footer-legal | Used only by the draft theme |
-| Shipping profiles | "Alder & Rain — shower heads (US excl. CA, WA)", "Alder & Rain — cartridges (all US)" | Free standard rate, affect only our 7 variants |
-| Files | Logo, wordmark, monogram, hero and layer illustrations | In Shopify Files |
+| Shipping profiles | "Enerzen — shower heads (US excl. CA, WA)", "Enerzen — cartridges (all US)" | Free standard rate, affect only our 7 variants |
+| Files | Enerzen wordmarks (ink, ivory), monogram, 7 product renderings | In Shopify Files |
 
 Both products are still attached to the Online Store channel, but Draft status keeps them off the storefront. The connector blocks unpublishing.

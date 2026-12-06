@@ -8,7 +8,7 @@
     "announcement_1": {
      "type": "announcement",
      "settings": {
-      "text": "Free US shipping · 30-day returns",
+      "text": "Complimentary US shipping · 30-day returns",
       "link": ""
      }
     }
@@ -24,10 +24,10 @@
    "type": "header",
    "settings": {
     "sticky_header_type": "on-scroll-up",
-    "show_line_separator": true,
+    "show_line_separator": false,
     "color_scheme": "scheme-1",
     "logo_link": "/",
-    "logo_position": "middle-left",
+    "logo_position": "top-center",
     "menu": "ar-main",
     "menu_type_desktop": "dropdown",
     "highlight_active_link": false,

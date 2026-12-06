@@ -11,7 +11,8 @@
    "type": "ar-faq",
    "settings": {
     "anchor": "faq",
-    "heading": "Everything else",
+    "eyebrow": "Questions",
+    "heading": "Everything else.",
     "open_first": true,
     "schema_markup": true,
     "color_scheme": "scheme-1"
@@ -63,7 +64,7 @@
      "type": "item",
      "settings": {
       "question": "What if I don't like it?",
-      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns-alder-rain\">returns policy</a>.</p>"
+      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     },
     "item_8": {

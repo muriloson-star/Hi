@@ -1,4 +1,4 @@
-# Phase 7 — Marketing kit: Alder & Rain filtered shower head
+# Phase 7 — Marketing kit: Enerzen filtered shower head
 
 Prepared 2026-12-05. **Nothing here has been posted, booked or paid for.** Ad spend, creator payments and product seeding all need owner approval (see `../LAUNCH.md`).
 
@@ -87,7 +87,7 @@ Format notes: 9:16, 15–35 seconds, captions always on, hook in the first 1.5 s
 | 1 | **The window** | A | Macro of the handle → water on → slow pull back to the full head | "Every filter hides the filter." → "Ours has a window." → "Four stages. Here's each one." | "What's inside, link in bio" |
 | 2 | **Cartridge teardown** | A | Cut a spare cartridge open on a cutting board; tweezer out each layer onto labelled cards | Screen → carbon → copper-zinc redox → calcium sulfite, one line each, no performance claims | "Ask me what each one does" |
 | 3 | **"I won't tell you it fixes your skin"** | A | Founder to camera, product in hand | Lists what the product does and what it doesn't claim; says the lab report is coming and will be posted | "Follow for the lab results" (creates a series) |
-| 4 | **First-year math** | B | Whiteboard or phone calculator, three columns | Premium $184–257 / marketplace ~$94 / Alder & Rain $149 Year Kit. Sources shown on screen. | "Year Kit in bio" |
+| 4 | **First-year math** | B | Whiteboard or phone calculator, three columns | Premium $184–257 / marketplace ~$94 / Enerzen $149 Year Kit. Sources shown on screen. | "Year Kit in bio" |
 | 5 | **Subscription rant** | B | Talking head, then the refill 4-pack | "You don't need to subscribe to get our best price. Four-pack, $22.25 each. Done." | Comment prompt: "Which subscription annoys you most?" |
 | 6 | **60-second install, real time** | C | Timer on screen, one continuous take: old head off → tape → new head on → water | Timer only, no cuts. That is the proof. | "Fits standard 1/2" arms" |
 | 7 | **Renter move-out** | C | Packing boxes; unscrew the head, put the old one back, head into a box | "It moves when you do." | "Gunmetal or chalk?" (comment bait) |

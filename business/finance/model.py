@@ -1,4 +1,4 @@
-"""Alder & Rain unit economics. Re-run after changing ASSUMPTIONS: python3 model.py > MODEL_TABLES.md
+"""Enerzen unit economics. Re-run after changing ASSUMPTIONS: python3 model.py > MODEL_TABLES.md
 Every input is labelled: SEEN (copied from a page or the store), SET (our own decision), EST (estimate)."""
 
 A = {

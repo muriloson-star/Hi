@@ -7,6 +7,7 @@
         {%- else -%}{%- render 'ar-placeholder' -%}{%- endif -%}
       </div>
       <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="ar__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
         <h2 class="ar__title">{{ section.settings.heading }}</h2>
         <div class="ar-story__body rte">{{ section.settings.text }}</div>
         {%- if section.settings.button_label != blank -%}
@@ -23,6 +24,7 @@
   "tag": "div",
   "class": "section",
   "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow (small label above heading)" },
     { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "story" },
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "checkbox", "id": "reverse", "label": "Image on the right", "default": false },

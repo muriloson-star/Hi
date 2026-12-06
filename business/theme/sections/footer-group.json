@@ -5,13 +5,13 @@
   "footer": {
    "type": "ar-footer",
    "settings": {
-    "brand_name": "Alder & Rain",
-    "logo": "shopify://shop_images/alder-rain-wordmark-paper.png",
-    "logo_width": 170,
-    "text": "<p>A better shower, without the hype.</p>",
+    "brand_name": "Enerzen",
+    "logo": "shopify://shop_images/enerzen-wordmark-ivory.png",
+    "logo_width": 180,
+    "text": "<p>The filtered shower, considered.</p>",
     "show_newsletter": true,
-    "newsletter_label": "Refill reminders and the occasional note. No spam.",
-    "newsletter_button": "Sign up",
+    "newsletter_label": "Refill reminders and the occasional letter",
+    "newsletter_button": "Subscribe",
     "legal_line": "",
     "show_payment": true,
     "color_scheme": "scheme-3"

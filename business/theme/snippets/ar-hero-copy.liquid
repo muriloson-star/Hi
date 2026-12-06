@@ -1,4 +1,5 @@
 {%- comment -%} Hero copy, shared by both hero layouts. Accepts: section {%- endcomment -%}
+{%- if section.settings.eyebrow != blank -%}<p class="ar__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
 <h1 class="ar-hero__title h0" {{ section.shopify_attributes }}>{{ section.settings.heading }}</h1>
 {%- if section.settings.text != blank -%}<div class="ar-hero__text">{{ section.settings.text }}</div>{%- endif -%}
 {%- if section.settings.button_label != blank or section.settings.button_label_2 != blank -%}

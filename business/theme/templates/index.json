@@ -3,47 +3,42 @@
   "hero": {
    "type": "ar-hero",
    "settings": {
-    "layout": "split",
-    "product": "alder-rain-filtered-shower-head",
+    "layout": "overlay",
+    "image": "shopify://shop_images/enerzen-hero.jpg",
     "overlay": 55,
-    "heading": "A better shower, without the hype.",
-    "text": "<p>The filtered shower head that shows its work. A four-stage cartridge you can see, a hand-tight install, and refills that cost what they should.</p>",
-    "spec": "Hand-tight install | 1.8 gpm, every state | Refills from $22.25",
-    "button_label": "Shop the shower head",
-    "button_label_2": "See what's inside",
+    "eyebrow": "The Filtered Shower",
+    "heading": "The daily ritual, <em>refined.</em>",
+    "text": "<p>A handheld shower head with a four-stage cartridge you can see through the handle. Hand-tight install. Refills priced with restraint.</p>",
+    "spec": "Hand-tight install | 1.8 gpm | Complimentary US shipping",
+    "button_label": "Discover the shower head",
+    "button_link": "/products/filtered-shower-head",
+    "button_label_2": "Inside the cartridge",
+    "button_link_2": "#inside",
+    "color_scheme": "scheme-3"
+   },
+   "blocks": {},
+   "block_order": []
+  },
+  "story": {
+   "type": "ar-story",
+   "settings": {
+    "anchor": "design",
+    "image": "shopify://shop_images/enerzen-window-detail.jpg",
+    "reverse": false,
+    "eyebrow": "Considered design",
+    "heading": "Made to be seen, not hidden.",
+    "text": "<p>Most filters hide the part that matters. Enerzen sets the cartridge behind a window in the handle, so you can see the four stages the water passes through, and know when it is time for a fresh one.</p><p>Solid in the hand, quiet in the room, finished in gunmetal or chalk.</p>",
+    "button_label": "Explore the shower head",
+    "button_link": "/products/filtered-shower-head",
     "color_scheme": "scheme-1"
-   },
-   "blocks": {
-    "trust_1": {
-     "type": "trust",
-     "settings": {
-      "text": "Free US shipping"
-     }
-    },
-    "trust_2": {
-     "type": "trust",
-     "settings": {
-      "text": "30-day returns"
-     }
-    },
-    "trust_3": {
-     "type": "trust",
-     "settings": {
-      "text": "12-month warranty"
-     }
-    }
-   },
-   "block_order": [
-    "trust_1",
-    "trust_2",
-    "trust_3"
-   ]
+   }
   },
   "inside": {
    "type": "ar-layers",
    "settings": {
     "anchor": "inside",
-    "heading": "What's inside the cartridge",
+    "eyebrow": "The cartridge",
+    "heading": "Four stages, in order.",
     "text": "<p>Four stages, stacked in the order the water meets them. You can see them through the window in the handle.</p><p><strong>On numbers:</strong> we'll publish filtration results only from an accredited lab test of this exact cartridge.</p>",
     "diagram_label": "Diagram of the cartridge's four stages, stacked from top to bottom: screen, carbon, redox media, calcium sulfite",
     "color_scheme": "scheme-2"
@@ -93,13 +88,87 @@
     "stage_4"
    ]
   },
+  "specs": {
+   "type": "ar-specs",
+   "settings": {
+    "anchor": "specs",
+    "image": "shopify://shop_images/enerzen-head-gunmetal.jpg",
+    "product": "filtered-shower-head",
+    "eyebrow": "Specifications",
+    "heading": "Every detail, stated.",
+    "text": "<p>No vague promises. Here is exactly what you are buying.</p>",
+    "note": "<p>Filtration figures will appear here only from an accredited lab report of this exact cartridge, published in full.</p>",
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "row_1": {
+     "type": "row",
+     "settings": {
+      "label": "Connection",
+      "value": "Standard 1/2\" US shower arm"
+     }
+    },
+    "row_2": {
+     "type": "row",
+     "settings": {
+      "label": "Flow rate",
+      "value": "1.8 gpm maximum"
+     }
+    },
+    "row_3": {
+     "type": "row",
+     "settings": {
+      "label": "Cartridge",
+      "value": "Four stages, visible in the handle"
+     }
+    },
+    "row_4": {
+     "type": "row",
+     "settings": {
+      "label": "Cartridge life",
+      "value": "60–90 days, typical"
+     }
+    },
+    "row_5": {
+     "type": "row",
+     "settings": {
+      "label": "Hose",
+      "value": "59 in."
+     }
+    },
+    "row_6": {
+     "type": "row",
+     "settings": {
+      "label": "Finishes",
+      "value": "Gunmetal · Chalk"
+     }
+    },
+    "row_7": {
+     "type": "row",
+     "settings": {
+      "label": "Install",
+      "value": "Hand-tight, no tools for most showers"
+     }
+    }
+   },
+   "block_order": [
+    "row_1",
+    "row_2",
+    "row_3",
+    "row_4",
+    "row_5",
+    "row_6",
+    "row_7"
+   ]
+  },
   "install": {
    "type": "ar-steps",
    "settings": {
     "anchor": "install",
-    "heading": "On in about a minute",
-    "text": "<p>No plumber, no tools for most showers.</p>",
-    "color_scheme": "scheme-1"
+    "eyebrow": "Installation",
+    "heading": "In place within a minute.",
+    "text": "<p>No plumber, and no tools for most showers.</p>",
+    "color_scheme": "scheme-2"
    },
    "blocks": {
     "step_1": {
@@ -137,10 +206,11 @@
    "type": "ar-compare",
    "settings": {
     "anchor": "compare",
-    "heading": "How we compare",
-    "text": "<p>Real prices, side by side.</p>",
-    "feature_label": "Feature",
-    "label_us": "Alder & Rain",
+    "eyebrow": "In context",
+    "heading": "How Enerzen compares",
+    "text": "<p>Observed prices, side by side.</p>",
+    "feature_label": "",
+    "label_us": "Enerzen",
     "label_2": "Premium beauty filters",
     "label_3": "Typical marketplace filters",
     "footnote": "<p>Competitor prices observed on brand websites and Amazon in December 2026. Premium: Jolie, Filterbaby, Hello Klean, Canopy, Eskiin, Afina. Marketplace: top-selling Amazon filters, including AquaBliss SF100 ($36.99 + 3 × $18.99 refills). Prices change, so check current prices.</p>",
@@ -215,9 +285,11 @@
    "type": "ar-refill",
    "settings": {
     "anchor": "refills",
-    "heading": "Refills, minus the trap",
-    "text": "<p>The cartridge is the part you'll buy again, so we priced it to be fair whether you buy one or four.</p>",
-    "product": "alder-rain-replacement-cartridge",
+    "image": "shopify://shop_images/enerzen-cartridge-4pack.jpg",
+    "eyebrow": "Refills",
+    "heading": "Refills, without the trap.",
+    "text": "<p>The cartridge is the part you return for, so it is priced fairly whether you take one or four. No subscription required.</p>",
+    "product": "replacement-cartridge",
     "button_label": "Shop refills",
     "color_scheme": "scheme-1"
    },
@@ -258,8 +330,9 @@
    "type": "ar-reviews",
    "settings": {
     "anchor": "reviews",
-    "heading": "What buyers say",
-    "empty_text": "<p>We're a new company, so there are no reviews here yet. When verified buyers review their order, those reviews will appear here unedited.</p>",
+    "eyebrow": "Reviews",
+    "heading": "In their words",
+    "empty_text": "<p>Enerzen is new, so there are no reviews yet. When verified buyers review their order, their words will appear here, unedited.</p>",
     "color_scheme": "scheme-2"
    },
    "blocks": {},
@@ -269,8 +342,9 @@
    "type": "ar-faq",
    "settings": {
     "anchor": "faq",
-    "heading": "Questions, answered plainly",
-    "text": "<p>More in the <a href=\"/pages/faq-alder-rain\">full FAQ</a>.</p>",
+    "eyebrow": "Questions",
+    "heading": "Answered plainly.",
+    "text": "<p>More in the <a href=\"/pages/questions\">full FAQ</a>.</p>",
     "open_first": false,
     "schema_markup": true,
     "color_scheme": "scheme-1"
@@ -322,7 +396,7 @@
      "type": "item",
      "settings": {
       "question": "What if I don't like it?",
-      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns-alder-rain\">returns policy</a>.</p>"
+      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     }
    },
@@ -340,10 +414,11 @@
    "type": "ar-promise",
    "settings": {
     "anchor": "promise",
-    "heading": "Try it for 30 days.",
-    "text": "<p>If it isn't for you, send it back. That's the whole policy.</p>",
-    "product": "alder-rain-filtered-shower-head",
-    "button_label": "Shop the shower head",
+    "eyebrow": "Our promise",
+    "heading": "Thirty days to decide.",
+    "text": "<p>If it is not for you, send it back. That is the whole policy.</p>",
+    "product": "filtered-shower-head",
+    "button_label": "Discover the shower head",
     "color_scheme": "scheme-3"
    },
    "blocks": {
@@ -386,7 +461,9 @@
  },
  "order": [
   "hero",
+  "story",
   "inside",
+  "specs",
   "install",
   "compare",
   "refills",

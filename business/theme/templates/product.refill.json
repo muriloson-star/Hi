@@ -19,7 +19,7 @@
     "autoplay_videos_pause_btn": true,
     "play_btn_color_scheme": "background-2",
     "mobile_thumbnails": "show",
-    "mobile_media_corner_radius": 2,
+    "mobile_media_corner_radius": 0,
     "mobile_spacing": true,
     "mobile_preview_media": true,
     "mobile_thumbnails_count": 5,
@@ -75,7 +75,7 @@
       "skip_cart": false,
       "uppercase_text": false,
       "enable_custom_color": false,
-      "custom_color": "#E3E8E6",
+      "custom_color": "#ECE7DF",
       "margin_top": 0,
       "margin_bottom": 0,
       "alignment": "center"
@@ -87,7 +87,7 @@
       "layout": "vertical",
       "icon_size": "small",
       "icon_1": "truck",
-      "heading_1": "Free US shipping",
+      "heading_1": "Complimentary US shipping",
       "icon_2": "map_pin",
       "heading_2": "Ships to all 50 states",
       "icon_3": "return",
@@ -105,7 +105,7 @@
      "settings": {
       "heading": "Compatibility",
       "icon": "check_mark",
-      "content": "<p>Fits The Filtered Shower Head by Alder &amp; Rain, both finishes. It isn't designed for other brands' heads.</p>"
+      "content": "<p>Fits The Filtered Shower Head by Enerzen, both finishes. It isn't designed for other brands' heads.</p>"
      }
     }
    },
@@ -125,7 +125,8 @@
    "type": "ar-layers",
    "settings": {
     "anchor": "inside",
-    "heading": "What's inside",
+    "eyebrow": "The cartridge",
+    "heading": "Four stages, in order.",
     "text": "<p>Four stages, stacked in the order the water meets them. You can see them through the window in the handle.</p><p><strong>On numbers:</strong> we'll publish filtration results only from an accredited lab test of this exact cartridge.</p>",
     "diagram_label": "Diagram of the cartridge's four stages, stacked from top to bottom",
     "color_scheme": "scheme-2"
@@ -179,7 +180,8 @@
    "type": "ar-faq",
    "settings": {
     "anchor": "faq",
-    "heading": "Refill questions",
+    "eyebrow": "Questions",
+    "heading": "Refill questions.",
     "open_first": true,
     "schema_markup": false,
     "color_scheme": "scheme-1"

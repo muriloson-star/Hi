@@ -1,0 +1,11 @@
+<!doctype html><html><head><style>
+html,body{margin:0;background:transparent}
+#stage{position:relative;overflow:hidden}
+#stage.ivory{background:radial-gradient(120% 90% at 50% 38%, #FBF9F5 0%, #F1EDE6 55%, #E4DED4 100%)}
+#stage.stone{background:radial-gradient(120% 90% at 50% 40%, #EFEBE4 0%, #E2DCD2 60%, #D3CBBF 100%)}
+#stage.onyx{background:radial-gradient(55% 75% at 70% 45%, #3A3833 0%, #1E1D1B 48%, #0E0E0D 100%)}
+#stage canvas{position:relative;display:block}
+#stage:after{content:'';position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style></head><body><div id="stage"></div>
+<script>const p=new URLSearchParams(location.search);const s=document.getElementById('stage');s.className=p.get('bg')||'ivory';s.style.width=(p.get('w')||1600)+'px';s.style.height=(p.get('h')||1600)+'px';</script>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><script type="module" src="scene.js"></script></body></html>

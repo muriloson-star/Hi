@@ -1,6 +1,7 @@
 <section id="{{ section.settings.anchor | default: 'install' }}" class="ar ar-steps color-{{ section.settings.color_scheme }} gradient">
   <div class="ar__inner">
     <div class="ar__head">
+      {%- if section.settings.eyebrow != blank -%}<p class="ar__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
       <h2 class="ar__title">{{ section.settings.heading }}</h2>
       {%- if section.settings.text != blank -%}<div class="ar__lede">{{ section.settings.text }}</div>{%- endif -%}
     </div>
@@ -11,7 +12,7 @@
             {%- if block.settings.image != blank -%}
               {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 33vw, 100vw', widths: '450, 700, 900' }}
             {%- else -%}
-              <span class="ar-step__glyph" aria-hidden="true">{{ forloop.index }}</span>
+              <span class="ar-step__glyph" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
             {%- endif -%}
           </div>
           {%- if block.settings.time != blank -%}<p class="ar-step__time">{{ block.settings.time }}</p>{%- endif -%}
@@ -29,6 +30,7 @@
   "tag": "div",
   "class": "section",
   "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow (small label above heading)" },
     { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "install" },
     { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "On in about a minute" },
     { "type": "richtext", "id": "text", "label": "Text" },
