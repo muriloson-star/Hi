@@ -76,3 +76,8 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
   - No Liquid errors, broken images, horizontal overflow or "Alder" text.
   - Variant switch and add-to-cart work: Year Kit $149 in the cart drawer.
   - Afterwards products went back to Draft and pages to unpublished.
+
+## 2026-12-07 (samples for real photos)
+- Owner approved the sample order (est. $230–330) to get real product photos. The owner places it from their own accounts; messages and shot list are in `research/05-sample-order.md`.
+- Renders stay on the draft store until samples are tested and photographed.
+- Before photos go live, the site copy must match the real unit (the handle window may not exist on supplier designs).

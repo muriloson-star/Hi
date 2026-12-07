@@ -35,7 +35,7 @@ QA ran on the preview link, first on 2026-12-05 and again after the Enerzen rede
 
 ## 2. Launch checklist (in order)
 
-1. ☐ **Approve and order samples** (≈ $230–330, see `research/04-suppliers.md`).
+1. ☐ **Order samples**: approved 2026-12-07 (≈ $230–330). You place the order: messages, links and photo shot list in `research/05-sample-order.md`.
 2. ☐ On every sample, test flow at 60/80 psi (must be ≤ 1.8 gpm), fit on a US 1/2" arm, leaks, plating, hose pull and cartridge swap.
 3. ☐ **Confirm box contents** match the site: 59" hose, holder, thread tape, spare washer. Edit the Specifications tab if anything differs.
 4. ☐ Pick a supplier, then send the RFQ (flow rate, thread, finish, packed weight, test reports).
@@ -55,7 +55,7 @@ QA ran on the preview link, first on 2026-12-05 and again after the Enerzen rede
 | # | Decision | Cost / risk | My recommendation |
 |---|---|---|---|
 | 1 | ~~Store identity~~ **Resolved 2026-12-06: the brand is Enerzen**, the existing store name | No rename, no new store | Done. Still decide what happens to the diffuser product (checklist 11) |
-| 2 | **Order samples** | ≈ $230–330 | Yes; nothing else can move without them |
+| 2 | **Order samples** | ≈ $230–330 | **Approved 2026-12-07**; you place the order |
 | 3 | **Lab test** | ≈ $1,500–4,000 (get quotes) | Yes, before any filtration claim |
 | 4 | **Dropship test vs. private label** | Dropship: no inventory but break-even CPA $37.67. Private label: ≈ $14.5–21.8k upfront | Organic-only dropship test first; private label once ≥ 20 organic orders |
 | 5 | ~~Domain purchase~~ Not needed: enerzen.us is already owned | $0 | Optionally buy enerzen.com, if available, after the USPTO search |
