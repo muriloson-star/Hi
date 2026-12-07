@@ -4,8 +4,9 @@
    "type": "ar-hero",
    "settings": {
     "layout": "overlay",
-    "image": "shopify://shop_images/enerzen-hero.jpg",
-    "overlay": 55,
+    "image": "shopify://shop_images/pexels-photo-4194866.jpg",
+    "image_mobile": "shopify://shop_images/pexels-photo-4194864.jpg",
+    "overlay": 65,
     "eyebrow": "The Filtered Shower",
     "heading": "The daily ritual, <em>refined.</em>",
     "text": "<p>A handheld shower head with a four-stage cartridge you can see through the handle. Hand-tight install. Refills priced with restraint.</p>",
@@ -23,7 +24,7 @@
    "type": "ar-story",
    "settings": {
     "anchor": "design",
-    "image": "shopify://shop_images/enerzen-window-detail.jpg",
+    "image": "shopify://shop_images/pexels-photo-5240750.jpg",
     "reverse": false,
     "eyebrow": "Considered design",
     "heading": "Made to be seen, not hidden.",
@@ -92,7 +93,7 @@
    "type": "ar-specs",
    "settings": {
     "anchor": "specs",
-    "image": "shopify://shop_images/enerzen-head-gunmetal.jpg",
+    "image": "shopify://shop_images/pexels-photo-4194864.jpg",
     "product": "filtered-shower-head",
     "eyebrow": "Specifications",
     "heading": "Every detail, stated.",

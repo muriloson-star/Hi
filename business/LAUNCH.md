@@ -30,7 +30,7 @@ QA ran on the preview link, first on 2026-12-05 and again after the Enerzen rede
 
 **Known cosmetic items (not blockers):**
 - The install-step tiles show large numerals instead of photos. Swap in real install photos when you have samples.
-- Product images are original 3D studio renderings (`brand/renders/`), labelled as renderings in the Terms. Replace them with real photography before paid ads, and make sure the finish and cartridge colours match the sample.
+- **Placeholder photos (2026-12-07):** the shower head gallery, homepage hero, story and specs images, and the About image are free Pexels stock photos (Kaboompics; Pexels licence, commercial use allowed). They show a generic chrome handheld, **not the Enerzen product** (no cartridge window, wrong finishes). **Launch blocker:** replace them with photos of the real product before the store goes live, or customers would be misled. Swap list: `tools/gen_templates.py` (`PH(...)`) and the head product's media. Cartridge images are still the 3D renders (`brand/renders/`), labelled as renderings in the Terms.
 - The purple Shop Pay button and installment note come from Shopify. They clash slightly with the palette but help conversion, so I left them on. To hide them: product template → Buy buttons → uncheck "Show dynamic checkout buttons".
 
 ## 2. Launch checklist (in order)
@@ -44,7 +44,7 @@ QA ran on the preview link, first on 2026-12-05 and again after the Enerzen rede
 7. ☐ USPTO knock-out search for "Enerzen" (classes 11 and 21). The domain enerzen.us is already owned.
 8. ☐ Fill the policy placeholders: [Legal business name], [Business address], [support email], [State], [date of launch].
 9. ☐ Set up the support inbox and a reviews app that shows **verified buyers only**.
-10. ☐ Photograph the real product; replace the renderings.
+10. ☐ **Blocker:** photograph the real product; replace the stock placeholder photos and the renderings.
 11. ☐ Retire the old diffuser product: archive it or keep it off the new theme. The new theme does not link to it.
 12. ☐ Place a **test order** in Shopify test mode and check emails, taxes and the shipping rate.
 13. ☐ Set products to Active, publish the 7 pages, and **publish the theme** (connector blocks theme publishing, so do it in Shopify admin: Online Store → Themes → Publish).

@@ -81,3 +81,4 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
 - Owner approved the sample order (est. $230–330) to get real product photos. The owner places it from their own accounts; messages and shot list are in `research/05-sample-order.md`.
 - Renders stay on the draft store until samples are tested and photographed.
 - Before photos go live, the site copy must match the real unit (the handle window may not exist on supplier designs).
+- Owner asked for stock photos of a shower head as placeholders in the meantime. Used free Pexels photos (Kaboompics), imported into Shopify Files via URL. They are placeholders only and must be replaced before launch (see LAUNCH.md).
