@@ -4,12 +4,12 @@
    "type": "ar-story",
    "settings": {
     "anchor": "story",
-    "image": "shopify://shop_images/pexels-photo-4194866.jpg",
+    "image": "shopify://shop_images/pexels-photo-6541080.jpg",
     "reverse": true,
     "eyebrow": "Our story",
     "heading": "One object, done properly.",
-    "text": "<p>Enerzen makes one thing: a filtered shower head, and the refills that keep it working. The specifications come first, refills are priced with restraint, and filtration numbers will come only from an accredited lab.</p>",
-    "button_label": "Inside the cartridge",
+    "text": "<p>Enerzen makes one thing: a sleep mask that takes the dark seriously, and the silk covers that keep it fresh. Materials come first, every claim is one we can back up, and we will never tell you a mask cures anything.</p>",
+    "button_label": "The anatomy",
     "button_link": "/#inside",
     "color_scheme": "scheme-2"
    }
@@ -26,18 +26,18 @@
    "settings": {
     "anchor": "promise",
     "eyebrow": "Our promise",
-    "heading": "Thirty days to decide.",
+    "heading": "Thirty nights to decide.",
     "text": "<p>If it is not for you, send it back.</p>",
-    "product": "filtered-shower-head",
-    "button_label": "Shop the shower head",
+    "product": "contour-sleep-mask",
+    "button_label": "Shop the mask",
     "color_scheme": "scheme-3"
    },
    "blocks": {
     "point_1": {
      "type": "point",
      "settings": {
-      "label": "30 days",
-      "text": "Return the head within 30 days of delivery, even if you've installed it."
+      "label": "30 nights",
+      "text": "Return it within 30 days of delivery, even if you've slept in it."
      }
     },
     "point_2": {
@@ -58,7 +58,7 @@
      "type": "point",
      "settings": {
       "label": "No hype",
-      "text": "Filtration numbers only from an accredited lab report."
+      "text": "We sell dark and comfort, never cures."
      }
     }
    },

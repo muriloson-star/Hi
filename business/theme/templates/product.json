@@ -8,7 +8,7 @@
     "disable_prepend": false,
     "media_size": "medium",
     "constrain_to_viewport": true,
-    "media_fit": "contain",
+    "media_fit": "cover",
     "gallery_layout": "thumbnail_slider",
     "media_position": "left",
     "image_zoom": "lightbox",
@@ -37,7 +37,7 @@
     "text_1": {
      "type": "text",
      "settings": {
-      "text": "Four-stage filtered handheld",
+      "text": "Contoured silk sleep mask",
       "text_style": "uppercase"
      }
     },
@@ -58,7 +58,7 @@
     "text_4": {
      "type": "text",
      "settings": {
-      "text": "A handheld shower head with the cartridge in the handle, where you can see it. Hand-tight install, 1.8 gpm, refills from $22.25.",
+      "text": "Deep eye wells under a removable mulberry silk face. Full dark, no pressure on your eyes or lashes, and a strap with no Velcro.",
       "text_style": "body"
      }
     },
@@ -89,7 +89,7 @@
       "icon_1": "truck",
       "heading_1": "Complimentary US shipping",
       "icon_2": "return",
-      "heading_2": "30-day returns",
+      "heading_2": "30-night trial",
       "icon_3": "check_mark",
       "heading_3": "12-month warranty",
       "margin_top": 18,
@@ -105,24 +105,32 @@
      "settings": {
       "heading": "Specifications",
       "icon": "ruler",
-      "content": "<p><strong>Connection:</strong> standard 1/2\" (fits most US shower arms)<br/><strong>Flow rate:</strong> 1.8 gpm maximum<br/><strong>Cartridge:</strong> 4 stages: screen, activated carbon, redox media, calcium sulfite<br/><strong>Cartridge life:</strong> 60–90 days typical<br/><strong>In the box:</strong> shower head, 59\" hose, adjustable holder, 1 cartridge (installed), thread tape, spare washer. Year Kit adds 3 cartridges.</p>"
+      "content": "<p><strong>Face:</strong> 22 momme mulberry silk, removable zip cover<br/><strong>Shell:</strong> molded foam with deep contoured eye wells<br/><strong>Strap:</strong> wide, adjustable, silk-covered slider<br/><strong>Weight:</strong> about 60 g<br/><strong>Colours:</strong> Mist, Onyx, Sand</p>"
      }
     },
     "collapsible_tab_10": {
      "type": "collapsible_tab",
      "settings": {
-      "heading": "Shipping & returns",
-      "icon": "truck",
-      "content": "<p>Free standard shipping on every US order. The shower head can't ship to California or Washington yet (state listing in progress); cartridges ship everywhere.</p><p>Return the head within 30 days of delivery, even if installed.</p>",
-      "page": "returns"
+      "heading": "The Sleep Ritual Kit",
+      "icon": "box",
+      "content": "<p>The mask, a spare silk cover, a weighted silk eye pillow and a silk travel pouch, in a gift box. $89.</p>"
      }
     },
     "collapsible_tab_11": {
      "type": "collapsible_tab",
      "settings": {
+      "heading": "Shipping & returns",
+      "icon": "truck",
+      "content": "<p>Free standard shipping to all 50 states.</p><p>Return it within 30 days of delivery, even if you've slept in it.</p>",
+      "page": "returns"
+     }
+    },
+    "collapsible_tab_12": {
+     "type": "collapsible_tab",
+     "settings": {
       "heading": "Care",
       "icon": "leaf",
-      "content": "<p>Wipe the face with a soft cloth weekly. If nozzles get crusty from hard water, rub them with your thumb while the water runs. Replace the cartridge every 60–90 days.</p>"
+      "content": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry flat, away from direct sun. Wipe the shell with a damp cloth.</p>"
      }
     }
    },
@@ -137,18 +145,19 @@
     "description_8",
     "collapsible_tab_9",
     "collapsible_tab_10",
-    "collapsible_tab_11"
+    "collapsible_tab_11",
+    "collapsible_tab_12"
    ]
   },
   "story": {
    "type": "ar-story",
    "settings": {
     "anchor": "design",
-    "image": "shopify://shop_images/pexels-photo-4194865.jpg",
+    "image": "shopify://shop_images/pexels-photo-6541082.jpg",
     "reverse": true,
     "eyebrow": "Considered design",
-    "heading": "Made to be seen, not hidden.",
-    "text": "<p>The cartridge sits behind a window in the handle, so you can see the four stages the water passes through, and know when it is time for a fresh one.</p>",
+    "heading": "Shaped around your eyes, not on them.",
+    "text": "<p>Two deep wells sit around your eyes under a mulberry silk face, so you can blink freely and wake without creases.</p>",
     "color_scheme": "scheme-2"
    }
   },
@@ -156,47 +165,47 @@
    "type": "ar-layers",
    "settings": {
     "anchor": "inside",
-    "eyebrow": "The cartridge",
-    "heading": "Four stages, in order.",
-    "text": "<p>Four stages, stacked in the order the water meets them. You can see them through the window in the handle.</p><p><strong>On numbers:</strong> we'll publish filtration results only from an accredited lab test of this exact cartridge.</p>",
-    "diagram_label": "Diagram of the cartridge's four stages, stacked from top to bottom",
+    "eyebrow": "The anatomy",
+    "heading": "Four parts, nothing extra.",
+    "text": "<p>Four parts, from your skin to the strap. Each one is there for a reason.</p>",
+    "diagram_label": "Diagram of the mask's four parts, from the skin outward",
     "color_scheme": "scheme-1"
    },
    "blocks": {
     "stage_1": {
      "type": "stage",
      "settings": {
-      "name": "Pre-filter screen",
-      "short": "Screen",
-      "material": "Fine stainless mesh",
-      "text": "Catches sediment and grit before the water reaches the media, so the layers below last longer."
+      "name": "Mulberry silk face",
+      "short": "Silk",
+      "material": "22 momme mulberry silk, removable",
+      "text": "The only part that touches your skin. It zips off to wash, and swaps for another colour."
      }
     },
     "stage_2": {
      "type": "stage",
      "settings": {
-      "name": "Activated carbon",
-      "short": "Carbon",
-      "material": "Activated carbon",
-      "text": "A porous media widely used in water filters to reduce chlorine taste and odor."
+      "name": "Sculpted shell",
+      "short": "Shell",
+      "material": "Molded foam, deep eye wells",
+      "text": "Two wells sit around your eyes, not on them, so you can blink freely and keep your lashes as they are."
      }
     },
     "stage_3": {
      "type": "stage",
      "settings": {
-      "name": "Redox media",
-      "short": "Redox",
-      "material": "Copper-zinc granules",
-      "text": "Used in shower filters alongside carbon, because it keeps working in hot water."
+      "name": "Soft nose bridge",
+      "short": "Bridge",
+      "material": "Shaped foam, silk covered",
+      "text": "Closes the gap where most masks let light in, without pressing on the bridge of your nose."
      }
     },
     "stage_4": {
      "type": "stage",
      "settings": {
-      "name": "Calcium sulfite",
-      "short": "Sulfite",
-      "material": "Calcium sulfite",
-      "text": "Used in shower filters to react with free chlorine in warm water."
+      "name": "Wide strap",
+      "short": "Strap",
+      "material": "Silk-covered slider, no Velcro",
+      "text": "Sits above the ears and adjusts once, at the back. Nothing to catch your hair."
      }
     }
    },
@@ -211,60 +220,60 @@
    "type": "ar-specs",
    "settings": {
     "anchor": "specs",
-    "image": "shopify://shop_images/pexels-photo-4194863.jpg",
+    "image": "shopify://shop_images/pexels-photo-6541168.jpg",
     "eyebrow": "Specifications",
     "heading": "Every detail, stated.",
-    "note": "<p>Filtration figures will appear here only from an accredited lab report of this exact cartridge, published in full.</p>",
+    "note": "<p>Fibre content and care instructions are on the sewn-in label of every mask.</p>",
     "color_scheme": "scheme-2"
    },
    "blocks": {
     "row_1": {
      "type": "row",
      "settings": {
-      "label": "Connection",
-      "value": "Standard 1/2\" US shower arm"
+      "label": "Face",
+      "value": "22 momme mulberry silk, removable cover"
      }
     },
     "row_2": {
      "type": "row",
      "settings": {
-      "label": "Flow rate",
-      "value": "1.8 gpm maximum"
+      "label": "Shell",
+      "value": "Molded foam, deep contoured eye wells"
      }
     },
     "row_3": {
      "type": "row",
      "settings": {
-      "label": "Cartridge",
-      "value": "Four stages, visible in the handle"
+      "label": "Light",
+      "value": "Full blackout, soft nose bridge"
      }
     },
     "row_4": {
      "type": "row",
      "settings": {
-      "label": "Cartridge life",
-      "value": "60–90 days, typical"
+      "label": "Strap",
+      "value": "Wide, adjustable, silk-covered slider"
      }
     },
     "row_5": {
      "type": "row",
      "settings": {
-      "label": "Hose",
-      "value": "59 in."
+      "label": "Weight",
+      "value": "About 60 g"
      }
     },
     "row_6": {
      "type": "row",
      "settings": {
-      "label": "Finishes",
-      "value": "Gunmetal · Chalk"
+      "label": "Colours",
+      "value": "Mist · Onyx · Sand"
      }
     },
     "row_7": {
      "type": "row",
      "settings": {
-      "label": "Install",
-      "value": "Hand-tight, no tools for most showers"
+      "label": "Care",
+      "value": "Cover: cold hand wash or mesh bag, dry flat"
      }
     }
    },
@@ -278,37 +287,37 @@
     "row_7"
    ]
   },
-  "install": {
+  "ritual": {
    "type": "ar-steps",
    "settings": {
-    "anchor": "install",
-    "eyebrow": "Installation",
-    "heading": "In place within a minute.",
+    "anchor": "ritual",
+    "eyebrow": "The ritual",
+    "heading": "Three small habits.",
     "color_scheme": "scheme-1"
    },
    "blocks": {
     "step_1": {
      "type": "step",
      "settings": {
-      "time": "About 20 seconds",
-      "title": "Unscrew the old head",
-      "text": "Turn the old shower head counter-clockwise off the arm. No tools needed for most heads."
+      "time": "Once",
+      "title": "Set the strap",
+      "text": "Slide the buckle at the back until the mask rests lightly. It should stay put without pulling."
      }
     },
     "step_2": {
      "type": "step",
      "settings": {
-      "time": "About 30 seconds",
-      "title": "Wrap and twist on",
-      "text": "Wrap the arm thread with the included tape, then hand-tighten the holder and connect the hose."
+      "time": "Every night",
+      "title": "Settle the wells",
+      "text": "Lie back, centre the wells over your eyes and press the bridge onto your nose. Blink: your lashes should move freely."
      }
     },
     "step_3": {
      "type": "step",
      "settings": {
-      "time": "Every 60–90 days",
-      "title": "Swap the cartridge",
-      "text": "Unscrew the handle base, drop in a new cartridge, screw it back. Run the water for 30 seconds."
+      "time": "Once a week",
+      "title": "Wash the cover",
+      "text": "Unzip the silk face, wash it cold by hand or in a mesh bag, and dry it flat. Zip it back on in seconds."
      }
     }
    },
@@ -318,40 +327,40 @@
     "step_3"
    ]
   },
-  "refills": {
+  "covers": {
    "type": "ar-refill",
    "settings": {
-    "anchor": "refills",
-    "image": "shopify://shop_images/enerzen-cartridge-4pack.jpg",
-    "eyebrow": "Refills",
-    "heading": "Refills, without the trap.",
-    "product": "replacement-cartridge",
-    "button_label": "Shop refills",
+    "anchor": "covers",
+    "image": "shopify://shop_images/pexels-photo-6541176.jpg",
+    "eyebrow": "Silk covers",
+    "heading": "One to wear, one to wash.",
+    "product": "silk-mask-cover",
+    "button_label": "Shop covers",
     "color_scheme": "scheme-2"
    },
    "blocks": {
     "point_1": {
      "type": "point",
      "settings": {
-      "text": "Single $29 · 2-pack $52 · 4-pack $89"
+      "text": "One cover $24 · two for $42"
      }
     },
     "point_2": {
      "type": "point",
      "settings": {
-      "text": "No subscription needed for the best price"
+      "text": "Zips on and off in seconds"
      }
     },
     "point_3": {
      "type": "point",
      "settings": {
-      "text": "Swap in under a minute, no tools"
+      "text": "Mist, Onyx and Sand"
      }
     },
     "point_4": {
      "type": "point",
      "settings": {
-      "text": "Same four-stage cartridge in every pack"
+      "text": "Hand wash, or a mesh bag on delicate"
      }
     }
    },
@@ -370,64 +379,55 @@
     "heading": "How Enerzen compares",
     "feature_label": "Feature",
     "label_us": "Enerzen",
-    "label_2": "Premium beauty filters",
-    "label_3": "Typical marketplace filters",
-    "footnote": "<p>Competitor prices observed on brand websites and Amazon in December 2026. Premium: Jolie, Filterbaby, Hello Klean, Canopy, Eskiin, Afina. Marketplace: top-selling Amazon filters, including AquaBliss SF100 ($36.99 + 3 × $18.99 refills). Prices change, so check current prices.</p>",
+    "label_2": "Premium contoured masks",
+    "label_3": "Marketplace masks",
+    "footnote": "<p>Price ranges from brand and retailer listings as reported in December 2026: premium contoured masks include Manta Sleep (PRO $85, SILK $75); marketplace masks range from about $5 to $20 at Walmart and Amazon. Prices change, so check current prices.</p>",
     "color_scheme": "scheme-3"
    },
    "blocks": {
     "row_1": {
      "type": "row",
      "settings": {
-      "feature": "Shower head",
-      "us": "$89",
-      "col_2": "$129–$169",
-      "col_3": "$24–$37"
+      "feature": "Price",
+      "us": "$59",
+      "col_2": "$75–$85",
+      "col_3": "$5–$20"
      }
     },
     "row_2": {
      "type": "row",
      "settings": {
-      "feature": "Replacement cartridge",
-      "us": "$29, or $22.25 each in a 4-pack",
-      "col_2": "$29–$49",
-      "col_3": "About $19"
+      "feature": "Pressure on eyes",
+      "us": "None: contoured wells",
+      "col_2": "None: contoured cups",
+      "col_3": "Often flat against the eyes"
      }
     },
     "row_3": {
      "type": "row",
      "settings": {
-      "feature": "First year (head + 3 refills)",
-      "us": "$149 with the Year Kit",
-      "col_2": "$184–$257",
-      "col_3": "About $94"
+      "feature": "Silk face",
+      "us": "22 momme mulberry, removable",
+      "col_2": "Some models",
+      "col_3": "Rarely real silk"
      }
     },
     "row_4": {
      "type": "row",
      "settings": {
-      "feature": "Flow rate stated",
-      "us": "1.8 gpm cap, every state",
-      "col_2": "Varies; 1.8 gpm on some models",
-      "col_3": "Often not stated"
+      "feature": "Washable cover",
+      "us": "Zips off",
+      "col_2": "Varies",
+      "col_3": "Varies"
      }
     },
     "row_5": {
      "type": "row",
      "settings": {
-      "feature": "Filtration claims",
-      "us": "Only from an accredited lab report, linked in full",
-      "col_2": "Varies: NSF/ANSI 177 claims, private lab tests",
-      "col_3": "Rarely documented"
-     }
-    },
-    "row_6": {
-     "type": "row",
-     "settings": {
-      "feature": "Subscription required for best price",
-      "us": "No",
-      "col_2": "Often",
-      "col_3": "No"
+      "feature": "Kit with spare cover and weighted eye pillow",
+      "us": "$89",
+      "col_2": "Sold separately",
+      "col_3": "Not offered"
      }
     }
    },
@@ -436,8 +436,7 @@
     "row_2",
     "row_3",
     "row_4",
-    "row_5",
-    "row_6"
+    "row_5"
    ]
   },
   "reviews": {
@@ -466,50 +465,50 @@
     "item_1": {
      "type": "item",
      "settings": {
-      "question": "Will it fit my shower?",
-      "answer": "<p>It fits the standard 1/2\" shower arm used in most US homes. The head connects to a 59\" hose and an adjustable holder that screws onto your existing arm, hand-tight.</p>"
+      "question": "Will it press on my eyes or lashes?",
+      "answer": "<p>No. The shell has two deep wells that sit around your eyes, not on them, so you can blink freely. Lash extensions stay as they are.</p>"
      }
     },
     "item_2": {
      "type": "item",
      "settings": {
-      "question": "How often do I replace the cartridge?",
-      "answer": "<p>Every 60–90 days for most households. Replace sooner with very hard water or more than two people showering. It takes under a minute.</p>"
+      "question": "Does it block all the light?",
+      "answer": "<p>It is designed for full dark, with a soft bridge that seals at the nose. Every face is different, so you have 30 nights to try it at home.</p>"
      }
     },
     "item_3": {
      "type": "item",
      "settings": {
-      "question": "Will it lower my water pressure?",
-      "answer": "<p>Flow is capped at 1.8 gallons per minute, the limit in California, Colorado and Washington, so one product works in every state. On normal household pressure the spray stays full; if your pressure is already low (under about 40 psi), it will feel softer.</p>"
+      "question": "Can I sleep on my side?",
+      "answer": "<p>Yes. The shell is shaped to stay low at the temples, and the wide strap sits above the ears.</p>"
      }
     },
     "item_4": {
      "type": "item",
      "settings": {
-      "question": "What does it filter, exactly?",
-      "answer": "<p>The cartridge uses media commonly used in shower filters to reduce chlorine. We'll publish percentages only once an accredited lab has tested this exact cartridge. It isn't a water softener and it isn't for drinking water.</p>"
+      "question": "How do I wash it?",
+      "answer": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry it flat. Wipe the shell with a damp cloth when needed.</p>"
      }
     },
     "item_5": {
      "type": "item",
      "settings": {
-      "question": "Do you ship to California and Washington?",
-      "answer": "<p>Not the shower head yet. Both states require a listing in a state appliance database before sale, and ours is in progress. Replacement cartridges ship to all 50 states.</p>"
+      "question": "What is in the Sleep Ritual Kit?",
+      "answer": "<p>The mask, a spare silk cover, a weighted silk eye pillow and a silk travel pouch, in a gift box. It is $89.</p>"
      }
     },
     "item_6": {
      "type": "item",
      "settings": {
-      "question": "Do I have to subscribe to refills?",
-      "answer": "<p>No. Buy refills when you need them; the 4-pack is the cheapest per cartridge. If we add a refill plan, it will be optional and you'll be able to cancel online.</p>"
+      "question": "Is it real silk?",
+      "answer": "<p>The face is 22 momme mulberry silk. The fibre content of every part is printed on the sewn-in label.</p>"
      }
     },
     "item_7": {
      "type": "item",
      "settings": {
-      "question": "What if I don't like it?",
-      "answer": "<p>Return the shower head within 30 days of delivery for a refund of what you paid for it, even if you've installed it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
+      "question": "What if it doesn't suit me?",
+      "answer": "<p>Return it within 30 days of delivery for a refund of what you paid, even if you've slept in it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     }
    },
@@ -529,8 +528,8 @@
   "story",
   "inside",
   "specs",
-  "install",
-  "refills",
+  "ritual",
+  "covers",
   "compare",
   "reviews",
   "faq"

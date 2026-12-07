@@ -8,7 +8,7 @@
     "disable_prepend": false,
     "media_size": "medium",
     "constrain_to_viewport": true,
-    "media_fit": "contain",
+    "media_fit": "cover",
     "gallery_layout": "thumbnail_slider",
     "media_position": "left",
     "image_zoom": "lightbox",
@@ -37,7 +37,7 @@
     "text_1": {
      "type": "text",
      "settings": {
-      "text": "For The Filtered Shower Head",
+      "text": "For The Contour Sleep Mask",
       "text_style": "uppercase"
      }
     },
@@ -58,7 +58,7 @@
     "text_4": {
      "type": "text",
      "settings": {
-      "text": "The same four-stage cartridge that comes in the head. Swap it every 60–90 days, in under a minute. No subscription needed for the best price.",
+      "text": "The same mulberry silk face that comes on the mask. Zips on in seconds; keep one on and one in the wash.",
       "text_style": "body"
      }
     },
@@ -105,7 +105,7 @@
      "settings": {
       "heading": "Compatibility",
       "icon": "check_mark",
-      "content": "<p>Fits The Filtered Shower Head by Enerzen, both finishes. It isn't designed for other brands' heads.</p>"
+      "content": "<p>Fits The Contour Sleep Mask by Enerzen, every colour. It isn't designed for other masks.</p>"
      }
     }
    },
@@ -125,47 +125,47 @@
    "type": "ar-layers",
    "settings": {
     "anchor": "inside",
-    "eyebrow": "The cartridge",
-    "heading": "Four stages, in order.",
-    "text": "<p>Four stages, stacked in the order the water meets them. You can see them through the window in the handle.</p><p><strong>On numbers:</strong> we'll publish filtration results only from an accredited lab test of this exact cartridge.</p>",
-    "diagram_label": "Diagram of the cartridge's four stages, stacked from top to bottom",
+    "eyebrow": "The anatomy",
+    "heading": "Four parts, nothing extra.",
+    "text": "<p>Four parts, from your skin to the strap. Each one is there for a reason.</p>",
+    "diagram_label": "Diagram of the mask's four parts, from the skin outward",
     "color_scheme": "scheme-2"
    },
    "blocks": {
     "stage_1": {
      "type": "stage",
      "settings": {
-      "name": "Pre-filter screen",
-      "short": "Screen",
-      "material": "Fine stainless mesh",
-      "text": "Catches sediment and grit before the water reaches the media, so the layers below last longer."
+      "name": "Mulberry silk face",
+      "short": "Silk",
+      "material": "22 momme mulberry silk, removable",
+      "text": "The only part that touches your skin. It zips off to wash, and swaps for another colour."
      }
     },
     "stage_2": {
      "type": "stage",
      "settings": {
-      "name": "Activated carbon",
-      "short": "Carbon",
-      "material": "Activated carbon",
-      "text": "A porous media widely used in water filters to reduce chlorine taste and odor."
+      "name": "Sculpted shell",
+      "short": "Shell",
+      "material": "Molded foam, deep eye wells",
+      "text": "Two wells sit around your eyes, not on them, so you can blink freely and keep your lashes as they are."
      }
     },
     "stage_3": {
      "type": "stage",
      "settings": {
-      "name": "Redox media",
-      "short": "Redox",
-      "material": "Copper-zinc granules",
-      "text": "Used in shower filters alongside carbon, because it keeps working in hot water."
+      "name": "Soft nose bridge",
+      "short": "Bridge",
+      "material": "Shaped foam, silk covered",
+      "text": "Closes the gap where most masks let light in, without pressing on the bridge of your nose."
      }
     },
     "stage_4": {
      "type": "stage",
      "settings": {
-      "name": "Calcium sulfite",
-      "short": "Sulfite",
-      "material": "Calcium sulfite",
-      "text": "Used in shower filters to react with free chlorine in warm water."
+      "name": "Wide strap",
+      "short": "Strap",
+      "material": "Silk-covered slider, no Velcro",
+      "text": "Sits above the ears and adjusts once, at the back. Nothing to catch your hair."
      }
     }
    },
@@ -181,7 +181,7 @@
    "settings": {
     "anchor": "faq",
     "eyebrow": "Questions",
-    "heading": "Refill questions.",
+    "heading": "Cover questions.",
     "open_first": true,
     "schema_markup": false,
     "color_scheme": "scheme-1"
@@ -190,22 +190,22 @@
     "item_1": {
      "type": "item",
      "settings": {
-      "question": "How often do I replace the cartridge?",
-      "answer": "<p>Every 60–90 days for most households. Replace sooner with very hard water or more than two people showering. It takes under a minute.</p>"
+      "question": "How do I wash it?",
+      "answer": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry it flat. Wipe the shell with a damp cloth when needed.</p>"
      }
     },
     "item_2": {
      "type": "item",
      "settings": {
-      "question": "Do I have to subscribe to refills?",
-      "answer": "<p>No. Buy refills when you need them; the 4-pack is the cheapest per cartridge. If we add a refill plan, it will be optional and you'll be able to cancel online.</p>"
+      "question": "Is it real silk?",
+      "answer": "<p>The face is 22 momme mulberry silk. The fibre content of every part is printed on the sewn-in label.</p>"
      }
     },
     "item_3": {
      "type": "item",
      "settings": {
-      "question": "How do I dispose of a used cartridge?",
-      "answer": "<p>Used cartridges go in household trash.</p>"
+      "question": "Mist, Onyx or Sand: what's the difference?",
+      "answer": "<p>Only the colour of the silk. Same shell, same strap, same price.</p>"
      }
     }
    },

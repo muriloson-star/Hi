@@ -82,3 +82,9 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
 - Renders stay on the draft store until samples are tested and photographed.
 - Before photos go live, the site copy must match the real unit (the handle window may not exist on supplier designs).
 - Owner asked for stock photos of a shower head as placeholders in the meantime. Used free Pexels photos (Kaboompics), imported into Shopify Files via URL. They are placeholders only and must be replaced before launch (see LAUNCH.md).
+
+## 2026-12-07 (round 2: new product)
+- Owner rejected the filtered shower head and asked for fresh product research. Kept the Enerzen name.
+- Research picked a contoured silk sleep mask (`research/r2-01-product-research.md`, suppliers in `research/r2-02-suppliers.md`). Two Draft products were created (The Contour Sleep Mask, Silk Mask Cover), and the draft theme's templates were rewritten for it.
+- The owner then set the sleep mask aside too: they want a product people buy **with emotion**. A third research round (emotional and gift products) is running. The sleep-mask products stay as Drafts until the new direction is built; the draft theme will be rewritten again.
+- Earplugs were dropped from the mask kit: US rules (40 CFR 211) require a tested NRR on every hearing protector.
