@@ -4,13 +4,13 @@
    "type": "ar-story",
    "settings": {
     "anchor": "story",
-    "image": "shopify://shop_images/pexels-photo-6541080.jpg",
+    "image": "shopify://shop_images/pexels-photo-19869445.jpg",
     "reverse": true,
     "eyebrow": "Our story",
-    "heading": "One object, done properly.",
-    "text": "<p>Enerzen makes one thing: a sleep mask that takes the dark seriously, and the silk covers that keep it fresh. Materials come first, every claim is one we can back up, and we will never tell you a mask cures anything.</p>",
-    "button_label": "The anatomy",
-    "button_link": "/#inside",
+    "heading": "Keep what can't be replaced.",
+    "text": "<p>Enerzen makes keepsake jewellery from the things people leave behind: their handwriting, their names, the months they were born. Every piece is made to order, every proof is approved before we engrave, and every metal is described exactly as it is.</p>",
+    "button_label": "How it works",
+    "button_link": "/#how",
     "color_scheme": "scheme-2"
    }
   },
@@ -26,39 +26,39 @@
    "settings": {
     "anchor": "promise",
     "eyebrow": "Our promise",
-    "heading": "Thirty nights to decide.",
-    "text": "<p>If it is not for you, send it back.</p>",
-    "product": "contour-sleep-mask",
-    "button_label": "Shop the mask",
+    "heading": "Made right, or made again.",
+    "text": "<p>If it doesn't match your approved proof, we remake it free.</p>",
+    "product": "handwriting-necklace",
+    "button_label": "Create yours",
     "color_scheme": "scheme-3"
    },
    "blocks": {
     "point_1": {
      "type": "point",
      "settings": {
-      "label": "30 nights",
-      "text": "Return it within 30 days of delivery, even if you've slept in it."
+      "label": "Proof first",
+      "text": "Nothing is engraved until you approve it."
      }
     },
     "point_2": {
+     "type": "point",
+     "settings": {
+      "label": "Free remake",
+      "text": "If it doesn't match your approved proof, or arrives faulty."
+     }
+    },
+    "point_3": {
      "type": "point",
      "settings": {
       "label": "Free",
       "text": "Standard shipping on every US order."
      }
     },
-    "point_3": {
-     "type": "point",
-     "settings": {
-      "label": "12 months",
-      "text": "Warranty against defects."
-     }
-    },
     "point_4": {
      "type": "point",
      "settings": {
-      "label": "No hype",
-      "text": "We sell dark and comfort, never cures."
+      "label": "Honest metals",
+      "text": "925 silver and true vermeil, stated plainly."
      }
     }
    },

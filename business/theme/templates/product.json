@@ -37,7 +37,7 @@
     "text_1": {
      "type": "text",
      "settings": {
-      "text": "Contoured silk sleep mask",
+      "text": "Personalised keepsake necklace",
       "text_style": "uppercase"
      }
     },
@@ -58,7 +58,7 @@
     "text_4": {
      "type": "text",
      "settings": {
-      "text": "Deep eye wells under a removable mulberry silk face. Full dark, no pressure on your eyes or lashes, and a strap with no Velcro.",
+      "text": "Their real handwriting, laser-engraved on sterling silver or 18k gold vermeil. We email a proof first.",
       "text_style": "body"
      }
     },
@@ -68,10 +68,16 @@
       "picker_type": "button"
      }
     },
-    "buy_buttons_6": {
+    "custom_liquid_6": {
+     "type": "custom_liquid",
+     "settings": {
+      "custom_liquid": "<style>.ez-p{display:grid;gap:.6rem;margin:1.2rem 0 1.6rem}.ez-p label{font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase}.ez-p input{font:inherit;font-size:1.5rem;padding:1.1rem 1.4rem;border:1px solid rgba(var(--color-foreground),.25);background:transparent;color:rgb(var(--color-foreground))}.ez-p p{font-size:1.3rem;opacity:.75;margin:.2rem 0 0}</style><div class=\"ez-p\"><label for=\"ez-hw-{{ section.id }}\">Their handwriting (photo or scan)</label><input id=\"ez-hw-{{ section.id }}\" type=\"file\" accept=\"image/*\" name=\"properties[Handwriting]\" form=\"product-form-{{ section.id }}\"><label for=\"ez-bk-{{ section.id }}\">Back engraving, optional</label><input id=\"ez-bk-{{ section.id }}\" type=\"text\" maxlength=\"20\" placeholder=\"Up to 20 characters\" name=\"properties[Back engraving]\" form=\"product-form-{{ section.id }}\"><p>No photo to hand? Order now and reply to your confirmation email with it. We email a proof within one business day, and nothing is engraved until you approve it.</p></div>"
+     }
+    },
+    "buy_buttons_7": {
      "type": "buy_buttons",
      "settings": {
-      "show_dynamic_checkout": true,
+      "show_dynamic_checkout": false,
       "skip_cart": false,
       "uppercase_text": false,
       "enable_custom_color": false,
@@ -81,56 +87,56 @@
       "alignment": "center"
      }
     },
-    "icon_with_text_7": {
+    "icon_with_text_8": {
      "type": "icon-with-text",
      "settings": {
       "layout": "vertical",
       "icon_size": "small",
       "icon_1": "truck",
       "heading_1": "Complimentary US shipping",
-      "icon_2": "return",
-      "heading_2": "30-night trial",
-      "icon_3": "check_mark",
-      "heading_3": "12-month warranty",
+      "icon_2": "check_mark",
+      "heading_2": "Proof before engraving",
+      "icon_3": "heart",
+      "heading_3": "Free remake if we get it wrong",
       "margin_top": 18,
       "margin_bottom": 0
      }
     },
-    "description_8": {
+    "description_9": {
      "type": "description",
      "settings": {}
-    },
-    "collapsible_tab_9": {
-     "type": "collapsible_tab",
-     "settings": {
-      "heading": "Specifications",
-      "icon": "ruler",
-      "content": "<p><strong>Face:</strong> 22 momme mulberry silk, removable zip cover<br/><strong>Shell:</strong> molded foam with deep contoured eye wells<br/><strong>Strap:</strong> wide, adjustable, silk-covered slider<br/><strong>Weight:</strong> about 60 g<br/><strong>Colours:</strong> Mist, Onyx, Sand</p>"
-     }
     },
     "collapsible_tab_10": {
      "type": "collapsible_tab",
      "settings": {
-      "heading": "The Sleep Ritual Kit",
-      "icon": "box",
-      "content": "<p>The mask, a spare silk cover, a weighted silk eye pillow and a silk travel pouch, in a gift box. $89.</p>"
+      "heading": "Materials",
+      "icon": "star",
+      "content": "<p><strong>Sterling silver:</strong> 925 silver, stamped 925<br/><strong>18k gold vermeil:</strong> at least 2.5 microns of 18k gold over sterling silver<br/><strong>Chain:</strong> matching metal, adjustable</p>"
      }
     },
     "collapsible_tab_11": {
      "type": "collapsible_tab",
      "settings": {
-      "heading": "Shipping & returns",
-      "icon": "truck",
-      "content": "<p>Free standard shipping to all 50 states.</p><p>Return it within 30 days of delivery, even if you've slept in it.</p>",
-      "page": "returns"
+      "heading": "How it works",
+      "icon": "clipboard",
+      "content": "<p>1. Send a photo of their handwriting.<br/>2. Approve the proof we email you within one business day.<br/>3. We engrave, polish and gift-box it.</p>"
      }
     },
     "collapsible_tab_12": {
      "type": "collapsible_tab",
      "settings": {
+      "heading": "Shipping & returns",
+      "icon": "truck",
+      "content": "<p>Free standard shipping to all 50 states, with tracking. Estimated delivery dates are shown at checkout.</p><p>Personalised pieces are final sale. If the engraving doesn't match your approved proof, or the piece is faulty, we remake it free.</p>",
+      "page": "returns"
+     }
+    },
+    "collapsible_tab_13": {
+     "type": "collapsible_tab",
+     "settings": {
       "heading": "Care",
       "icon": "leaf",
-      "content": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry flat, away from direct sun. Wipe the shell with a damp cloth.</p>"
+      "content": "<p>Take it off for swimming, showering and perfume. Store it in its box. A soft polishing cloth brings sterling silver back if it darkens; wipe vermeil gently with a dry cloth.</p>"
      }
     }
    },
@@ -140,72 +146,113 @@
     "price_3",
     "text_4",
     "variant_picker_5",
-    "buy_buttons_6",
-    "icon_with_text_7",
-    "description_8",
-    "collapsible_tab_9",
+    "custom_liquid_6",
+    "buy_buttons_7",
+    "icon_with_text_8",
+    "description_9",
     "collapsible_tab_10",
     "collapsible_tab_11",
-    "collapsible_tab_12"
+    "collapsible_tab_12",
+    "collapsible_tab_13"
    ]
   },
   "story": {
    "type": "ar-story",
    "settings": {
-    "anchor": "design",
-    "image": "shopify://shop_images/pexels-photo-6541082.jpg",
+    "anchor": "story",
+    "image": "shopify://shop_images/pexels-photo-15967440.jpg",
     "reverse": true,
-    "eyebrow": "Considered design",
-    "heading": "Shaped around your eyes, not on them.",
-    "text": "<p>Two deep wells sit around your eyes under a mulberry silk face, so you can blink freely and wake without creases.</p>",
+    "eyebrow": "Why handwriting",
+    "heading": "Exactly as they wrote it.",
+    "text": "<p>We don't use a font. We trace their own letters by hand, so the piece looks like them, not like a template.</p>",
     "color_scheme": "scheme-2"
    }
+  },
+  "how": {
+   "type": "ar-steps",
+   "settings": {
+    "anchor": "how",
+    "eyebrow": "How it works",
+    "heading": "Three steps, one proof.",
+    "color_scheme": "scheme-1"
+   },
+   "blocks": {
+    "step_1": {
+     "type": "step",
+     "settings": {
+      "time": "When you order",
+      "title": "Send their handwriting",
+      "text": "Upload a photo of the note or signature, or email it after you order. Dark ink on plain paper works best, but old cards and letters are fine."
+     }
+    },
+    "step_2": {
+     "type": "step",
+     "settings": {
+      "time": "Within 1 business day",
+      "title": "Approve your proof",
+      "text": "We clean up the image by hand and email you a preview. Ask for changes or approve it. If we don't hear back in 48 hours, we go ahead as shown so gifts arrive on time."
+     }
+    },
+    "step_3": {
+     "type": "step",
+     "settings": {
+      "time": "Then",
+      "title": "Engraved and gift-boxed",
+      "text": "We engrave and polish it, then pack it in a gift box with a blank card and ship it with tracking."
+     }
+    }
+   },
+   "block_order": [
+    "step_1",
+    "step_2",
+    "step_3"
+   ]
   },
   "inside": {
    "type": "ar-layers",
    "settings": {
     "anchor": "inside",
-    "eyebrow": "The anatomy",
-    "heading": "Four parts, nothing extra.",
-    "text": "<p>Four parts, from your skin to the strap. Each one is there for a reason.</p>",
-    "diagram_label": "Diagram of the mask's four parts, from the skin outward",
-    "color_scheme": "scheme-1"
+    "eyebrow": "The piece",
+    "heading": "Made to be worn every day.",
+    "text": "<p>Four parts, from their words to the clasp. Nothing added for show.</p>",
+    "diagram_label": "Diagram of the necklace's four parts",
+    "color_scheme": "scheme-2"
    },
    "blocks": {
     "stage_1": {
      "type": "stage",
      "settings": {
-      "name": "Mulberry silk face",
-      "short": "Silk",
-      "material": "22 momme mulberry silk, removable",
-      "text": "The only part that touches your skin. It zips off to wash, and swaps for another colour."
+      "name": "Their handwriting",
+      "short": "Words",
+      "material": "From your photo or scan",
+      "text": "A note, a signature, a single word. We trace it by hand, so every loop and slant stays theirs."
      }
     },
     "stage_2": {
      "type": "stage",
      "settings": {
-      "name": "Sculpted shell",
-      "short": "Shell",
-      "material": "Molded foam, deep eye wells",
-      "text": "Two wells sit around your eyes, not on them, so you can blink freely and keep your lashes as they are."
+      "name": "Fibre-laser engraving",
+      "short": "Engraving",
+      "material": "Cut into the metal, no ink",
+      "text": "The writing is engraved into the surface, not printed on it, so it won't rub off."
      }
     },
     "stage_3": {
      "type": "stage",
      "settings": {
-      "name": "Soft nose bridge",
-      "short": "Bridge",
-      "material": "Shaped foam, silk covered",
-      "text": "Closes the gap where most masks let light in, without pressing on the bridge of your nose."
+      "name": "The pendant",
+      "short": "Pendant",
+      "material": "925 sterling silver or 18k gold vermeil",
+      "text": "A slim bar or a small disc, sized to wear every day and to sit flat."
      }
     },
     "stage_4": {
      "type": "stage",
      "settings": {
-      "name": "Wide strap",
-      "short": "Strap",
-      "material": "Silk-covered slider, no Velcro",
-      "text": "Sits above the ears and adjusts once, at the back. Nothing to catch your hair."
+      "name": "Fine chain",
+      "short": "Chain",
+      "material": "Matching metal, adjustable",
+      "text": "Adjusts to sit at the collarbone or just below. The clasp is in the same metal as the pendant."
      }
     }
    },
@@ -220,60 +267,60 @@
    "type": "ar-specs",
    "settings": {
     "anchor": "specs",
-    "image": "shopify://shop_images/pexels-photo-6541168.jpg",
+    "image": "shopify://shop_images/pexels-photo-4595723.jpg",
     "eyebrow": "Specifications",
     "heading": "Every detail, stated.",
-    "note": "<p>Fibre content and care instructions are on the sewn-in label of every mask.</p>",
-    "color_scheme": "scheme-2"
+    "note": "<p>Every piece is stamped 925. Final dimensions are confirmed on the product page before launch.</p>",
+    "color_scheme": "scheme-1"
    },
    "blocks": {
     "row_1": {
      "type": "row",
      "settings": {
-      "label": "Face",
-      "value": "22 momme mulberry silk, removable cover"
+      "label": "Metals",
+      "value": "925 sterling silver · 18k gold vermeil"
      }
     },
     "row_2": {
      "type": "row",
      "settings": {
-      "label": "Shell",
-      "value": "Molded foam, deep contoured eye wells"
+      "label": "Vermeil",
+      "value": "At least 2.5 µm of 18k gold over sterling silver"
      }
     },
     "row_3": {
      "type": "row",
      "settings": {
-      "label": "Light",
-      "value": "Full blackout, soft nose bridge"
+      "label": "Pendant",
+      "value": "Slim bar or small disc"
      }
     },
     "row_4": {
      "type": "row",
      "settings": {
-      "label": "Strap",
-      "value": "Wide, adjustable, silk-covered slider"
+      "label": "Chain",
+      "value": "Fine chain in matching metal, adjustable"
      }
     },
     "row_5": {
      "type": "row",
      "settings": {
-      "label": "Weight",
-      "value": "About 60 g"
+      "label": "Engraving",
+      "value": "Fibre laser, from their own handwriting"
      }
     },
     "row_6": {
      "type": "row",
      "settings": {
-      "label": "Colours",
-      "value": "Mist · Onyx · Sand"
+      "label": "Back",
+      "value": "Optional, up to 20 characters"
      }
     },
     "row_7": {
      "type": "row",
      "settings": {
-      "label": "Care",
-      "value": "Cover: cold hand wash or mesh bag, dry flat"
+      "label": "Arrives in",
+      "value": "Gift box with a blank card"
      }
     }
    },
@@ -287,80 +334,40 @@
     "row_7"
    ]
   },
-  "ritual": {
-   "type": "ar-steps",
-   "settings": {
-    "anchor": "ritual",
-    "eyebrow": "The ritual",
-    "heading": "Three small habits.",
-    "color_scheme": "scheme-1"
-   },
-   "blocks": {
-    "step_1": {
-     "type": "step",
-     "settings": {
-      "time": "Once",
-      "title": "Set the strap",
-      "text": "Slide the buckle at the back until the mask rests lightly. It should stay put without pulling."
-     }
-    },
-    "step_2": {
-     "type": "step",
-     "settings": {
-      "time": "Every night",
-      "title": "Settle the wells",
-      "text": "Lie back, centre the wells over your eyes and press the bridge onto your nose. Blink: your lashes should move freely."
-     }
-    },
-    "step_3": {
-     "type": "step",
-     "settings": {
-      "time": "Once a week",
-      "title": "Wash the cover",
-      "text": "Unzip the silk face, wash it cold by hand or in a mesh bag, and dry it flat. Zip it back on in seconds."
-     }
-    }
-   },
-   "block_order": [
-    "step_1",
-    "step_2",
-    "step_3"
-   ]
-  },
-  "covers": {
+  "flower": {
    "type": "ar-refill",
    "settings": {
-    "anchor": "covers",
-    "image": "shopify://shop_images/pexels-photo-6541176.jpg",
-    "eyebrow": "Silk covers",
-    "heading": "One to wear, one to wash.",
-    "product": "silk-mask-cover",
-    "button_label": "Shop covers",
+    "anchor": "birth-flower",
+    "image": "shopify://shop_images/pexels-photo-13292666.jpg",
+    "eyebrow": "Also made to order",
+    "heading": "Her garden, on one disc.",
+    "product": "birth-flower-necklace",
+    "button_label": "Create hers",
     "color_scheme": "scheme-2"
    },
    "blocks": {
     "point_1": {
      "type": "point",
      "settings": {
-      "text": "One cover $24 · two for $42"
+      "text": "Up to four birth-month flowers"
      }
     },
     "point_2": {
      "type": "point",
      "settings": {
-      "text": "Zips on and off in seconds"
+      "text": "Names engraved on the back"
      }
     },
     "point_3": {
      "type": "point",
      "settings": {
-      "text": "Mist, Onyx and Sand"
+      "text": "Sterling $69–$79 · vermeil $89–$99"
      }
     },
     "point_4": {
      "type": "point",
      "settings": {
-      "text": "Hand wash, or a mesh bag on delicate"
+      "text": "One hand-drawn set of twelve flowers"
      }
     }
    },
@@ -369,74 +376,6 @@
     "point_2",
     "point_3",
     "point_4"
-   ]
-  },
-  "compare": {
-   "type": "ar-compare",
-   "settings": {
-    "anchor": "compare",
-    "eyebrow": "In context",
-    "heading": "How Enerzen compares",
-    "feature_label": "Feature",
-    "label_us": "Enerzen",
-    "label_2": "Premium contoured masks",
-    "label_3": "Marketplace masks",
-    "footnote": "<p>Price ranges from brand and retailer listings as reported in December 2026: premium contoured masks include Manta Sleep (PRO $85, SILK $75); marketplace masks range from about $5 to $20 at Walmart and Amazon. Prices change, so check current prices.</p>",
-    "color_scheme": "scheme-3"
-   },
-   "blocks": {
-    "row_1": {
-     "type": "row",
-     "settings": {
-      "feature": "Price",
-      "us": "$59",
-      "col_2": "$75–$85",
-      "col_3": "$5–$20"
-     }
-    },
-    "row_2": {
-     "type": "row",
-     "settings": {
-      "feature": "Pressure on eyes",
-      "us": "None: contoured wells",
-      "col_2": "None: contoured cups",
-      "col_3": "Often flat against the eyes"
-     }
-    },
-    "row_3": {
-     "type": "row",
-     "settings": {
-      "feature": "Silk face",
-      "us": "22 momme mulberry, removable",
-      "col_2": "Some models",
-      "col_3": "Rarely real silk"
-     }
-    },
-    "row_4": {
-     "type": "row",
-     "settings": {
-      "feature": "Washable cover",
-      "us": "Zips off",
-      "col_2": "Varies",
-      "col_3": "Varies"
-     }
-    },
-    "row_5": {
-     "type": "row",
-     "settings": {
-      "feature": "Kit with spare cover and weighted eye pillow",
-      "us": "$89",
-      "col_2": "Sold separately",
-      "col_3": "Not offered"
-     }
-    }
-   },
-   "block_order": [
-    "row_1",
-    "row_2",
-    "row_3",
-    "row_4",
-    "row_5"
    ]
   },
   "reviews": {
@@ -465,50 +404,50 @@
     "item_1": {
      "type": "item",
      "settings": {
-      "question": "Will it press on my eyes or lashes?",
-      "answer": "<p>No. The shell has two deep wells that sit around your eyes, not on them, so you can blink freely. Lash extensions stay as they are.</p>"
+      "question": "How do I send the handwriting?",
+      "answer": "<p>Upload a photo or scan on the product page when you order. If you don't have it to hand, order anyway and reply to your confirmation email with it.</p>"
      }
     },
     "item_2": {
      "type": "item",
      "settings": {
-      "question": "Does it block all the light?",
-      "answer": "<p>It is designed for full dark, with a soft bridge that seals at the nose. Every face is different, so you have 30 nights to try it at home.</p>"
+      "question": "What handwriting works best?",
+      "answer": "<p>Dark ink on plain paper, photographed in daylight without flash. We can usually work from old cards, letters and signatures, even faded ones. If an image won't engrave cleanly, we'll tell you before anything is made.</p>"
      }
     },
     "item_3": {
      "type": "item",
      "settings": {
-      "question": "Can I sleep on my side?",
-      "answer": "<p>Yes. The shell is shaped to stay low at the temples, and the wide strap sits above the ears.</p>"
+      "question": "Will I see it before you engrave?",
+      "answer": "<p>Yes. We email a proof within one business day. Nothing is engraved until you approve it. If we don't hear back in 48 hours, we go ahead as shown so your gift arrives on time.</p>"
      }
     },
     "item_4": {
      "type": "item",
      "settings": {
-      "question": "How do I wash it?",
-      "answer": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry it flat. Wipe the shell with a damp cloth when needed.</p>"
+      "question": "What is gold vermeil?",
+      "answer": "<p>Sterling silver coated with at least 2.5 microns of 18k gold. That is the standard the US Federal Trade Commission sets for the word \"vermeil\", and it is much thicker than ordinary gold plating.</p>"
      }
     },
     "item_5": {
      "type": "item",
      "settings": {
-      "question": "What is in the Sleep Ritual Kit?",
-      "answer": "<p>The mask, a spare silk cover, a weighted silk eye pillow and a silk travel pouch, in a gift box. It is $89.</p>"
+      "question": "How long will it take?",
+      "answer": "<p>Each piece is made after you approve your proof. Estimated delivery dates are shown at checkout, and we email tracking as soon as it ships.</p>"
      }
     },
     "item_6": {
      "type": "item",
      "settings": {
-      "question": "Is it real silk?",
-      "answer": "<p>The face is 22 momme mulberry silk. The fibre content of every part is printed on the sewn-in label.</p>"
+      "question": "Will it tarnish?",
+      "answer": "<p>Sterling silver can darken over time; a soft polishing cloth brings it back. Take any piece off for swimming, showering and perfume, and keep it in its box when you're not wearing it.</p>"
      }
     },
     "item_7": {
      "type": "item",
      "settings": {
-      "question": "What if it doesn't suit me?",
-      "answer": "<p>Return it within 30 days of delivery for a refund of what you paid, even if you've slept in it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
+      "question": "Can I return a personalised piece?",
+      "answer": "<p>Because each piece is made for one person, personalised pieces are final sale. If the engraving doesn't match the proof you approved, or the piece arrives with a defect, we remake it free. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     }
    },
@@ -526,11 +465,10 @@
  "order": [
   "main",
   "story",
+  "how",
   "inside",
   "specs",
-  "ritual",
-  "covers",
-  "compare",
+  "flower",
   "reviews",
   "faq"
  ]

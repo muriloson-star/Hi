@@ -21,64 +21,64 @@
     "item_1": {
      "type": "item",
      "settings": {
-      "question": "Will it press on my eyes or lashes?",
-      "answer": "<p>No. The shell has two deep wells that sit around your eyes, not on them, so you can blink freely. Lash extensions stay as they are.</p>"
+      "question": "How do I send the handwriting?",
+      "answer": "<p>Upload a photo or scan on the product page when you order. If you don't have it to hand, order anyway and reply to your confirmation email with it.</p>"
      }
     },
     "item_2": {
      "type": "item",
      "settings": {
-      "question": "Does it block all the light?",
-      "answer": "<p>It is designed for full dark, with a soft bridge that seals at the nose. Every face is different, so you have 30 nights to try it at home.</p>"
+      "question": "What handwriting works best?",
+      "answer": "<p>Dark ink on plain paper, photographed in daylight without flash. We can usually work from old cards, letters and signatures, even faded ones. If an image won't engrave cleanly, we'll tell you before anything is made.</p>"
      }
     },
     "item_3": {
      "type": "item",
      "settings": {
-      "question": "Can I sleep on my side?",
-      "answer": "<p>Yes. The shell is shaped to stay low at the temples, and the wide strap sits above the ears.</p>"
+      "question": "Will I see it before you engrave?",
+      "answer": "<p>Yes. We email a proof within one business day. Nothing is engraved until you approve it. If we don't hear back in 48 hours, we go ahead as shown so your gift arrives on time.</p>"
      }
     },
     "item_4": {
      "type": "item",
      "settings": {
-      "question": "How do I wash it?",
-      "answer": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry it flat. Wipe the shell with a damp cloth when needed.</p>"
+      "question": "What is gold vermeil?",
+      "answer": "<p>Sterling silver coated with at least 2.5 microns of 18k gold. That is the standard the US Federal Trade Commission sets for the word \"vermeil\", and it is much thicker than ordinary gold plating.</p>"
      }
     },
     "item_5": {
      "type": "item",
      "settings": {
-      "question": "What is in the Sleep Ritual Kit?",
-      "answer": "<p>The mask, a spare silk cover, a weighted silk eye pillow and a silk travel pouch, in a gift box. It is $89.</p>"
+      "question": "How long will it take?",
+      "answer": "<p>Each piece is made after you approve your proof. Estimated delivery dates are shown at checkout, and we email tracking as soon as it ships.</p>"
      }
     },
     "item_6": {
      "type": "item",
      "settings": {
-      "question": "Is it real silk?",
-      "answer": "<p>The face is 22 momme mulberry silk. The fibre content of every part is printed on the sewn-in label.</p>"
+      "question": "Will it tarnish?",
+      "answer": "<p>Sterling silver can darken over time; a soft polishing cloth brings it back. Take any piece off for swimming, showering and perfume, and keep it in its box when you're not wearing it.</p>"
      }
     },
     "item_7": {
      "type": "item",
      "settings": {
-      "question": "What if it doesn't suit me?",
-      "answer": "<p>Return it within 30 days of delivery for a refund of what you paid, even if you've slept in it. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
+      "question": "Can I return a personalised piece?",
+      "answer": "<p>Because each piece is made for one person, personalised pieces are final sale. If the engraving doesn't match the proof you approved, or the piece arrives with a defect, we remake it free. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     },
     "item_8": {
      "type": "item",
      "settings": {
-      "question": "Mist, Onyx or Sand: what's the difference?",
-      "answer": "<p>Only the colour of the silk. Same shell, same strap, same price.</p>"
+      "question": "Can you engrave a signature?",
+      "answer": "<p>Yes. A signature from a card, letter or document works well. Send a clear photo and we'll crop it.</p>"
      }
     },
     "item_9": {
      "type": "item",
      "settings": {
-      "question": "Will it help me sleep?",
-      "answer": "<p>We don't make sleep or health claims. It makes the room dark and the mask comfortable; the rest is up to you.</p>"
+      "question": "Can I add something on the back?",
+      "answer": "<p>Yes, up to 20 characters on the Handwriting Necklace: a name, a date or a few words. On the Birth Flower Necklace, the back holds the names.</p>"
      }
     },
     "item_10": {
@@ -92,7 +92,7 @@
      "type": "item",
      "settings": {
       "question": "Is there a warranty?",
-      "answer": "<p>Yes: 12 months against defects in materials and workmanship. If something fails, email us and we'll replace or refund it.</p>"
+      "answer": "<p>Yes: 12 months against defects in materials and workmanship. If something fails, email us and we'll repair, remake or refund it.</p>"
      }
     }
    },

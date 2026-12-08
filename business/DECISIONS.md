@@ -88,3 +88,11 @@ Dates are absolute. "Verified" means the figure was seen at the cited URL; every
 - Research picked a contoured silk sleep mask (`research/r2-01-product-research.md`, suppliers in `research/r2-02-suppliers.md`). Two Draft products were created (The Contour Sleep Mask, Silk Mask Cover), and the draft theme's templates were rewritten for it.
 - The owner then set the sleep mask aside too: they want a product people buy **with emotion**. A third research round (emotional and gift products) is running. The sleep-mask products stay as Drafts until the new direction is built; the draft theme will be rewritten again.
 - Earplugs were dropped from the mask kit: US rules (40 CFR 211) require a tested NRR on every hearing protector.
+
+## 2026-12-07/08 (round 3: keepsake jewellery, then paused)
+- Emotion-led research (`research/r3-01-emotional-products.md`) picked keepsake jewellery: **The Handwriting Necklace** ($79 silver / $99 vermeil) and **The Birth Flower Necklace** ($69–99). Suppliers, compliance (FTC vermeil ≥2.5 µm, CA lead/cadmium) and costs are in `research/r3-02-suppliers.md`. All figures are reported or estimated.
+- Built on the draft theme: templates rewritten (`tools/gen_templates.py`), two Draft products (15488382927152, 15488392036656), personalisation via line-item properties (handwriting photo upload, back engraving, birth months/names) tested in cart, with a required-field guard. Unpublished pages (about, contact, shipping, returns) rewritten; personalised pieces final sale with a free remake.
+- Variants moved to the "Enerzen — made to order (all US)" shipping profile (renamed from "cartridges"); without a profile they showed Sold out.
+- Placeholder Pexels photos of generic jewellery and letters are on the products and sections. **Launch blocker:** they do not show our engraving.
+- Theme templates are now uploaded via staged upload + `themeFilesUpsert` with `type: URL`, avoiding the inline size limit.
+- 2026-12-08: owner asked to start a **clothing brand** instead. Jewellery products stay Draft; nothing is live.

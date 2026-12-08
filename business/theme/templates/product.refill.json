@@ -37,7 +37,7 @@
     "text_1": {
      "type": "text",
      "settings": {
-      "text": "For The Contour Sleep Mask",
+      "text": "Personalised family necklace",
       "text_style": "uppercase"
      }
     },
@@ -58,7 +58,7 @@
     "text_4": {
      "type": "text",
      "settings": {
-      "text": "The same mulberry silk face that comes on the mask. Zips on in seconds; keep one on and one in the wash.",
+      "text": "Up to four birth-month flowers on one disc, with their names on the back. Sterling silver or 18k gold vermeil.",
       "text_style": "body"
      }
     },
@@ -68,10 +68,16 @@
       "picker_type": "button"
      }
     },
-    "buy_buttons_6": {
+    "custom_liquid_6": {
+     "type": "custom_liquid",
+     "settings": {
+      "custom_liquid": "<style>.ez-p{display:grid;gap:.6rem;margin:1.2rem 0 1.6rem}.ez-p label{font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase}.ez-p input{font:inherit;font-size:1.5rem;padding:1.1rem 1.4rem;border:1px solid rgba(var(--color-foreground),.25);background:transparent;color:rgb(var(--color-foreground))}.ez-p p{font-size:1.3rem;opacity:.75;margin:.2rem 0 0}</style><div class=\"ez-p\"><label for=\"ez-m-{{ section.id }}\">Birth months, in order</label><input id=\"ez-m-{{ section.id }}\" type=\"text\" required maxlength=\"60\" placeholder=\"e.g. March, July, November\" name=\"properties[Birth months]\" form=\"product-form-{{ section.id }}\"><label for=\"ez-n-{{ section.id }}\">Names for the back, optional</label><input id=\"ez-n-{{ section.id }}\" type=\"text\" maxlength=\"40\" placeholder=\"e.g. Ava · Leo · Mia\" name=\"properties[Names]\" form=\"product-form-{{ section.id }}\"><p>We email a proof within one business day. Nothing is engraved until you approve it.</p></div><script>document.addEventListener('submit',function(e){var i=document.getElementById('ez-m-{{ section.id }}');if(i&&e.target.getAttribute('id')===i.getAttribute('form')&&!i.value.trim()){e.preventDefault();e.stopImmediatePropagation();i.reportValidity();i.focus();}},true);</script>"
+     }
+    },
+    "buy_buttons_7": {
      "type": "buy_buttons",
      "settings": {
-      "show_dynamic_checkout": true,
+      "show_dynamic_checkout": false,
       "skip_cart": false,
       "uppercase_text": false,
       "enable_custom_color": false,
@@ -81,31 +87,48 @@
       "alignment": "center"
      }
     },
-    "icon_with_text_7": {
+    "icon_with_text_8": {
      "type": "icon-with-text",
      "settings": {
       "layout": "vertical",
       "icon_size": "small",
       "icon_1": "truck",
       "heading_1": "Complimentary US shipping",
-      "icon_2": "map_pin",
-      "heading_2": "Ships to all 50 states",
-      "icon_3": "return",
-      "heading_3": "Unopened returns, 30 days",
+      "icon_2": "check_mark",
+      "heading_2": "Proof before engraving",
+      "icon_3": "heart",
+      "heading_3": "Free remake if we get it wrong",
       "margin_top": 18,
       "margin_bottom": 0
      }
     },
-    "description_8": {
+    "description_9": {
      "type": "description",
      "settings": {}
     },
-    "collapsible_tab_9": {
+    "collapsible_tab_10": {
      "type": "collapsible_tab",
      "settings": {
-      "heading": "Compatibility",
-      "icon": "check_mark",
-      "content": "<p>Fits The Contour Sleep Mask by Enerzen, every colour. It isn't designed for other masks.</p>"
+      "heading": "The twelve flowers",
+      "icon": "leaf",
+      "content": "<p>January carnation · February violet · March daffodil · April daisy · May lily of the valley · June rose · July larkspur · August poppy · September aster · October marigold · November chrysanthemum · December narcissus</p>"
+     }
+    },
+    "collapsible_tab_11": {
+     "type": "collapsible_tab",
+     "settings": {
+      "heading": "Shipping & returns",
+      "icon": "truck",
+      "content": "<p>Free standard shipping to all 50 states, with tracking. Estimated delivery dates are shown at checkout.</p><p>Personalised pieces are final sale. If the engraving doesn't match your approved proof, or the piece is faulty, we remake it free.</p>",
+      "page": "returns"
+     }
+    },
+    "collapsible_tab_12": {
+     "type": "collapsible_tab",
+     "settings": {
+      "heading": "Care",
+      "icon": "leaf",
+      "content": "<p>Take it off for swimming, showering and perfume. Store it in its box. A soft polishing cloth brings sterling silver back if it darkens; wipe vermeil gently with a dry cloth.</p>"
      }
     }
    },
@@ -115,65 +138,53 @@
     "price_3",
     "text_4",
     "variant_picker_5",
-    "buy_buttons_6",
-    "icon_with_text_7",
-    "description_8",
-    "collapsible_tab_9"
+    "custom_liquid_6",
+    "buy_buttons_7",
+    "icon_with_text_8",
+    "description_9",
+    "collapsible_tab_10",
+    "collapsible_tab_11",
+    "collapsible_tab_12"
    ]
   },
-  "inside": {
-   "type": "ar-layers",
+  "how": {
+   "type": "ar-steps",
    "settings": {
-    "anchor": "inside",
-    "eyebrow": "The anatomy",
-    "heading": "Four parts, nothing extra.",
-    "text": "<p>Four parts, from your skin to the strap. Each one is there for a reason.</p>",
-    "diagram_label": "Diagram of the mask's four parts, from the skin outward",
+    "anchor": "how",
+    "eyebrow": "How it works",
+    "heading": "Choose, approve, wear.",
     "color_scheme": "scheme-2"
    },
    "blocks": {
-    "stage_1": {
-     "type": "stage",
+    "step_1": {
+     "type": "step",
      "settings": {
-      "name": "Mulberry silk face",
-      "short": "Silk",
-      "material": "22 momme mulberry silk, removable",
-      "text": "The only part that touches your skin. It zips off to wash, and swaps for another colour."
+      "time": "When you order",
+      "title": "Choose the months",
+      "text": "List the birth months in the order you'd like them, and the names for the back."
      }
     },
-    "stage_2": {
-     "type": "stage",
+    "step_2": {
+     "type": "step",
      "settings": {
-      "name": "Sculpted shell",
-      "short": "Shell",
-      "material": "Molded foam, deep eye wells",
-      "text": "Two wells sit around your eyes, not on them, so you can blink freely and keep your lashes as they are."
+      "time": "Within 1 business day",
+      "title": "Approve your proof",
+      "text": "We clean up the image by hand and email you a preview. Ask for changes or approve it. If we don't hear back in 48 hours, we go ahead as shown so gifts arrive on time."
      }
     },
-    "stage_3": {
-     "type": "stage",
+    "step_3": {
+     "type": "step",
      "settings": {
-      "name": "Soft nose bridge",
-      "short": "Bridge",
-      "material": "Shaped foam, silk covered",
-      "text": "Closes the gap where most masks let light in, without pressing on the bridge of your nose."
-     }
-    },
-    "stage_4": {
-     "type": "stage",
-     "settings": {
-      "name": "Wide strap",
-      "short": "Strap",
-      "material": "Silk-covered slider, no Velcro",
-      "text": "Sits above the ears and adjusts once, at the back. Nothing to catch your hair."
+      "time": "Then",
+      "title": "Engraved and gift-boxed",
+      "text": "We engrave and polish it, then pack it in a gift box with a blank card and ship it with tracking."
      }
     }
    },
    "block_order": [
-    "stage_1",
-    "stage_2",
-    "stage_3",
-    "stage_4"
+    "step_1",
+    "step_2",
+    "step_3"
    ]
   },
   "faq": {
@@ -181,7 +192,7 @@
    "settings": {
     "anchor": "faq",
     "eyebrow": "Questions",
-    "heading": "Cover questions.",
+    "heading": "Answered plainly.",
     "open_first": true,
     "schema_markup": false,
     "color_scheme": "scheme-1"
@@ -190,35 +201,43 @@
     "item_1": {
      "type": "item",
      "settings": {
-      "question": "How do I wash it?",
-      "answer": "<p>Unzip the silk cover and wash it cold, by hand or in a mesh bag on a delicate cycle. Dry it flat. Wipe the shell with a damp cloth when needed.</p>"
+      "question": "Will I see it before you engrave?",
+      "answer": "<p>Yes. We email a proof within one business day. Nothing is engraved until you approve it. If we don't hear back in 48 hours, we go ahead as shown so your gift arrives on time.</p>"
      }
     },
     "item_2": {
      "type": "item",
      "settings": {
-      "question": "Is it real silk?",
-      "answer": "<p>The face is 22 momme mulberry silk. The fibre content of every part is printed on the sewn-in label.</p>"
+      "question": "What is gold vermeil?",
+      "answer": "<p>Sterling silver coated with at least 2.5 microns of 18k gold. That is the standard the US Federal Trade Commission sets for the word \"vermeil\", and it is much thicker than ordinary gold plating.</p>"
      }
     },
     "item_3": {
      "type": "item",
      "settings": {
-      "question": "Mist, Onyx or Sand: what's the difference?",
-      "answer": "<p>Only the colour of the silk. Same shell, same strap, same price.</p>"
+      "question": "How long will it take?",
+      "answer": "<p>Each piece is made after you approve your proof. Estimated delivery dates are shown at checkout, and we email tracking as soon as it ships.</p>"
+     }
+    },
+    "item_4": {
+     "type": "item",
+     "settings": {
+      "question": "Can I return a personalised piece?",
+      "answer": "<p>Because each piece is made for one person, personalised pieces are final sale. If the engraving doesn't match the proof you approved, or the piece arrives with a defect, we remake it free. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
      }
     }
    },
    "block_order": [
     "item_1",
     "item_2",
-    "item_3"
+    "item_3",
+    "item_4"
    ]
   }
  },
  "order": [
   "main",
-  "inside",
+  "how",
   "faq"
  ]
 }
