@@ -48,7 +48,7 @@ def canvas_weave(h, w, rng, strength=5):
     weave = np.sin((x + jx) * .35) * np.sin((y + jy) * .35) * strength
     return (weave + rng.normal(0, 5, (h, w)))[..., None]
 
-def wear_mask(h, w, rng, amount=.06):
+def wear_mask(h, w, rng, amount=.03):
     """Patchy lightening (worn print / scuffed canvas) in low-frequency blotches."""
     small = rng.random((max(2, h // 90), max(2, w // 90)))
     m = np.asarray(Image.fromarray((small * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC), np.float32) / 255
@@ -187,11 +187,56 @@ LAYOUTS = {
     'text-bottom': dict(ys=[220, 1360, 2500], hs=[900, 860, 900], text_y=3720, text_x=600, align='left'),
 }
 
+def centre_crop(f, cx, cy, cw, W, H):
+    """(cx, cy, cw) centre-based crop -> (x0, y0, cw) clamped inside the photo."""
+    iw, ih = Image.open(os.path.join(SRC, f)).size
+    chf = cw * iw * H / W / ih
+    return (min(max(cx - cw / 2, 0), 1 - cw), min(max(cy - chf / 2, 0), 1 - chf), cw)
+
 def build(key, photos, lines, layout='split', size=84, seed0=0):
     L = LAYOUTS[layout]
-    bands = [(f, crop, SLOTS[i][1], L['hs'][i], SLOTS[i][0], L['ys'][i], seed0 + 11 + 12 * i, kw)
-             for i, (f, crop, kw) in enumerate(photos)]
+    bands = []
+    for i, (f, crop, kw) in enumerate(photos):
+        W, H = SLOTS[i][1], L['hs'][i]
+        if len(crop) == 4:                       # ('c', cx, cy, cw)
+            crop = centre_crop(f, crop[1], crop[2], crop[3], W, H)
+        bands.append((f, crop, W, H, SLOTS[i][0], L['ys'][i], seed0 + 11 + 12 * i, kw))
     return dict(bands=bands, text=(lines, size, L['text_x'], L['text_y'], L['align']))
+
+# --- drop 02: quote + photo series (photos picked from workflow candidates, quotes checked for originality)
+P = lambda i: f'pexels-{i}.jpg'
+DESIGNS.update({
+    'salt-water': build('salt-water', [
+        (P(1996151), ('c', .5, .36, 1.0), {}),
+        (P(13008663), ('c', .5, .45, 1.0), {'contrast': 1.25}),
+        (P(3396341), ('c', .5, .45, .8), {})],
+        ["the horizon looks calm", "from far enough away.", "so do i."], 'text-top', 90, seed0=100),
+    'moon-tide': build('moon-tide', [
+        (P(596132), ('c', .5, .52, 1.0), {'contrast': 1.1}),
+        (P(3262249), ('c', .55, .33, .8), {'contrast': 1.15}),
+        (P(2010627), ('c', .5, .72, 1.0), {'contrast': 1.3})],
+        ["the moon is far away", "and still moves the sea.", "some love", "works like that."], 'split', 84, seed0=200),
+    'open-country': build('open-country', [
+        (P(14233053), ('c', .5, .52, 1.0), {'contrast': 1.3, 'gamma': .8}),
+        (P(22940233), ('c', .5, .45, 1.0), {'contrast': 1.15}),
+        (P(37110159), ('c', .5, .62, 1.0), {'contrast': 1.2})],
+        ["some hearts are built", "like open country.", "you can love them.", "you can't fence them."], 'text-bottom', 84, seed0=300),
+    'flying-somewhere': build('flying-somewhere', [
+        (P(3260289), ('c', .5, .47, 1.0), {'contrast': 1.15}),
+        (P(1386454), ('c', .5, .5, 1.0), {}),
+        (P(10147661), ('c', .5, .5, 1.0), {'contrast': 1.2})],
+        ["everyone i love", "is flying somewhere.", "i hope the sky", "is kind to them."], 'split', 84, seed0=400),
+    'name-in-the-snow': build('name-in-the-snow', [
+        (P(3788183), ('c', .5, .40, 1.0), {}),
+        (P(2310653), ('c', .5, .80, 1.0), {'contrast': 1.2}),
+        (P(1751633), ('c', .5, .60, 1.0), {'contrast': 1.25})],
+        ["i wrote my name in the snow.", "it's gone now.", "so is that version of me."], 'text-top', 84, seed0=500),
+    'grew-wild': build('grew-wild', [
+        (P(1033141), ('c', .5, .55, 1.0), {}),
+        (P(15547525), ('c', .5, .5, 1.0), {'contrast': 1.2}),
+        (P(139759), ('c', .5, .55, 1.0), {'contrast': 1.15})],
+        ["i didn't grow up.", "i grew wild.", "there's a difference."], 'text-bottom', 96, seed0=600),
+})
 
 if __name__ == '__main__':
     import sys

@@ -22,7 +22,7 @@ def page1(view_svg, bg="#ECE8E1"):
 
 COL = {"White": "#F3F2EE", "Black": "#1F1F20"}
 JOBS = {}
-for d in ("fog-mountains", "night-roses"):
+for d in ("fog-mountains", "night-roses", "salt-water", "moon-tide", "open-country", "flying-somewhere", "name-in-the-snow", "grew-wild"):
     for c in ("White", "Black"):
         JOBS[f"{d}-longsleeve-{c.lower()}"] = ("ls", c, "front", f"{d}-{c.lower()}", 195, 140, 510)
         JOBS[f"{d}-hoodie-{c.lower()}"] = ("hoodie", c, "back", f"{d}-{c.lower()}", 235, 150, 430)
