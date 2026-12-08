@@ -1,0 +1,52 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="ap ap-feature{% if section.settings.reverse %} ap-feature--reverse{% endif %} color-{{ section.settings.color_scheme }} gradient" style="--ap-pt:{{ section.settings.padding_top }}px;--ap-pb:{{ section.settings.padding_bottom }}px;">
+  <div class="ap__inner">
+    <div class="ap-feature__grid">
+      <figure class="ap-feature__media">
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 56vw, 100vw', widths: '600, 900, 1300, 1800', alt: section.settings.image.alt }}
+        {%- else -%}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+        {%- endif -%}
+      </figure>
+      <div class="ap-feature__copy">
+        {%- if section.settings.label != blank -%}<p class="ap-label">{{ section.settings.label | escape }}</p>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="ap-feature__title">{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.text != blank -%}<div class="ap-feature__text">{{ section.settings.text }}</div>{%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <ul class="ap-feature__points">
+            {%- for block in section.blocks -%}
+              <li {{ block.shopify_attributes }}><span class="ap-frame">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span><span>{{ block.settings.text | escape }}</span></li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+        {%- if section.settings.button_label != blank -%}
+          <div class="ap-feature__buttons"><a class="button{% if section.settings.button_secondary %} button--secondary{% endif %}" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label | escape }}</a></div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apparel · Feature",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "checkbox", "id": "reverse", "label": "Image on the right", "default": false },
+    { "type": "text", "id": "label", "label": "Small label" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "feature" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button_label", "label": "Button label" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "checkbox", "id": "button_secondary", "label": "Outline button", "default": true },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 120 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 120 }
+  ],
+  "blocks": [ { "type": "point", "name": "Point", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "point" } ] } ],
+  "presets": [ { "name": "Apparel · Feature" } ]
+}
+{% endschema %}

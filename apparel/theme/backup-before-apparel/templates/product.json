@@ -1,0 +1,480 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "text_1": {
+          "type": "text",
+          "settings": {
+            "text": "Personalised keepsake necklace",
+            "text_style": "uppercase"
+          }
+        },
+        "title_2": {
+          "type": "title",
+          "settings": {
+            "text_size": "h1",
+            "title_alignment": "left",
+            "uppercase_title": false,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "price_3": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_4": {
+          "type": "text",
+          "settings": {
+            "text": "Their real handwriting, laser-engraved on sterling silver or 18k gold vermeil. We email a proof first.",
+            "text_style": "body"
+          }
+        },
+        "variant_picker_5": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "custom_liquid_6": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>.ez-p{display:grid;gap:.6rem;margin:1.2rem 0 1.6rem}.ez-p label{font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase}.ez-p input{font:inherit;font-size:1.5rem;padding:1.1rem 1.4rem;border:1px solid rgba(var(--color-foreground),.25);background:transparent;color:rgb(var(--color-foreground))}.ez-p p{font-size:1.3rem;opacity:.75;margin:.2rem 0 0}</style><div class=\"ez-p\"><label for=\"ez-hw-{{ section.id }}\">Their handwriting (photo or scan)</label><input id=\"ez-hw-{{ section.id }}\" type=\"file\" accept=\"image/*\" name=\"properties[Handwriting]\" form=\"product-form-{{ section.id }}\"><label for=\"ez-bk-{{ section.id }}\">Back engraving, optional</label><input id=\"ez-bk-{{ section.id }}\" type=\"text\" maxlength=\"20\" placeholder=\"Up to 20 characters\" name=\"properties[Back engraving]\" form=\"product-form-{{ section.id }}\"><p>No photo to hand? Order now and reply to your confirmation email with it. We email a proof within one business day, and nothing is engraved until you approve it.</p></div>"
+          }
+        },
+        "buy_buttons_7": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "skip_cart": false,
+            "uppercase_text": false,
+            "enable_custom_color": false,
+            "custom_color": "#ECE7DF",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "alignment": "center"
+          }
+        },
+        "icon_with_text_8": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_size": "small",
+            "icon_1": "truck",
+            "heading_1": "Complimentary US shipping",
+            "icon_2": "check_mark",
+            "heading_2": "Proof before engraving",
+            "icon_3": "heart",
+            "heading_3": "Free remake if we get it wrong",
+            "margin_top": 18,
+            "margin_bottom": 0
+          }
+        },
+        "description_9": {
+          "type": "description",
+          "settings": {}
+        },
+        "collapsible_tab_10": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Materials",
+            "icon": "star",
+            "content": "<p><strong>Sterling silver:</strong> 925 silver, stamped 925<br/><strong>18k gold vermeil:</strong> at least 2.5 microns of 18k gold over sterling silver<br/><strong>Chain:</strong> matching metal, adjustable</p>"
+          }
+        },
+        "collapsible_tab_11": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How it works",
+            "icon": "clipboard",
+            "content": "<p>1. Send a photo of their handwriting.<br/>2. Approve the proof we email you within one business day.<br/>3. We engrave, polish and gift-box it.</p>"
+          }
+        },
+        "collapsible_tab_12": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "truck",
+            "content": "<p>Free standard shipping to all 50 states, with tracking. Estimated delivery dates are shown at checkout.</p><p>Personalised pieces are final sale. If the engraving doesn't match your approved proof, or the piece is faulty, we remake it free.</p>",
+            "page": "returns"
+          }
+        },
+        "collapsible_tab_13": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Care",
+            "icon": "leaf",
+            "content": "<p>Take it off for swimming, showering and perfume. Store it in its box. A soft polishing cloth brings sterling silver back if it darkens; wipe vermeil gently with a dry cloth.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_1",
+        "title_2",
+        "price_3",
+        "text_4",
+        "variant_picker_5",
+        "custom_liquid_6",
+        "buy_buttons_7",
+        "icon_with_text_8",
+        "description_9",
+        "collapsible_tab_10",
+        "collapsible_tab_11",
+        "collapsible_tab_12",
+        "collapsible_tab_13"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": true,
+        "disable_prepend": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "desktop_thumbnails_count": 5,
+        "video_player": "play_btn",
+        "enable_video_looping": false,
+        "autoplay_videos_pause_btn": true,
+        "play_btn_color_scheme": "background-2",
+        "mobile_thumbnails": "show",
+        "mobile_media_corner_radius": 0,
+        "mobile_spacing": true,
+        "mobile_preview_media": true,
+        "mobile_thumbnails_count": 5,
+        "mobile_pagination": "dots_under",
+        "hide_arrows": false,
+        "dots_color_scheme": "inverse",
+        "trust_badge_position": "top-right",
+        "trust_badge_size": "small",
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 20,
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 56
+      }
+    },
+    "story": {
+      "type": "ar-story",
+      "settings": {
+        "eyebrow": "Why handwriting",
+        "anchor": "story",
+        "image": "shopify://shop_images/pexels-photo-15967440.jpg",
+        "reverse": true,
+        "heading": "Exactly as they wrote it.",
+        "text": "<p>We don't use a font. We trace their own letters by hand, so the piece looks like them, not like a template.</p>",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "how": {
+      "type": "ar-steps",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "time": "When you order",
+            "title": "Send their handwriting",
+            "text": "Upload a photo of the note or signature, or email it after you order. Dark ink on plain paper works best, but old cards and letters are fine."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "time": "Within 1 business day",
+            "title": "Approve your proof",
+            "text": "We clean up the image by hand and email you a preview. Ask for changes or approve it. If we don't hear back in 48 hours, we go ahead as shown so gifts arrive on time."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "time": "Then",
+            "title": "Engraved and gift-boxed",
+            "text": "We engrave and polish it, then pack it in a gift box with a blank card and ship it with tracking."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ],
+      "settings": {
+        "eyebrow": "How it works",
+        "anchor": "how",
+        "heading": "Three steps, one proof.",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "inside": {
+      "type": "ar-layers",
+      "blocks": {
+        "stage_1": {
+          "type": "stage",
+          "settings": {
+            "name": "Their handwriting",
+            "short": "Words",
+            "material": "From your photo or scan",
+            "text": "A note, a signature, a single word. We trace it by hand, so every loop and slant stays theirs."
+          }
+        },
+        "stage_2": {
+          "type": "stage",
+          "settings": {
+            "name": "Fibre-laser engraving",
+            "short": "Engraving",
+            "material": "Cut into the metal, no ink",
+            "text": "The writing is engraved into the surface, not printed on it, so it won't rub off."
+          }
+        },
+        "stage_3": {
+          "type": "stage",
+          "settings": {
+            "name": "The pendant",
+            "short": "Pendant",
+            "material": "925 sterling silver or 18k gold vermeil",
+            "text": "A slim bar or a small disc, sized to wear every day and to sit flat."
+          }
+        },
+        "stage_4": {
+          "type": "stage",
+          "settings": {
+            "name": "Fine chain",
+            "short": "Chain",
+            "material": "Matching metal, adjustable",
+            "text": "Adjusts to sit at the collarbone or just below. The clasp is in the same metal as the pendant."
+          }
+        }
+      },
+      "block_order": [
+        "stage_1",
+        "stage_2",
+        "stage_3",
+        "stage_4"
+      ],
+      "settings": {
+        "eyebrow": "The piece",
+        "anchor": "inside",
+        "heading": "Made to be worn every day.",
+        "text": "<p>Four parts, from their words to the clasp. Nothing added for show.</p>",
+        "diagram_label": "Diagram of the necklace's four parts",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "specs": {
+      "type": "ar-specs",
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "label": "Metals",
+            "value": "925 sterling silver · 18k gold vermeil"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "label": "Vermeil",
+            "value": "At least 2.5 µm of 18k gold over sterling silver"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "label": "Pendant",
+            "value": "Slim bar or small disc"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "label": "Chain",
+            "value": "Fine chain in matching metal, adjustable"
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "label": "Engraving",
+            "value": "Fibre laser, from their own handwriting"
+          }
+        },
+        "row_6": {
+          "type": "row",
+          "settings": {
+            "label": "Back",
+            "value": "Optional, up to 20 characters"
+          }
+        },
+        "row_7": {
+          "type": "row",
+          "settings": {
+            "label": "Arrives in",
+            "value": "Gift box with a blank card"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5",
+        "row_6",
+        "row_7"
+      ],
+      "settings": {
+        "eyebrow": "Specifications",
+        "anchor": "specs",
+        "heading": "Every detail, stated.",
+        "image": "shopify://shop_images/pexels-photo-4595723.jpg",
+        "note": "<p>Every piece is stamped 925. Final dimensions are confirmed on the product page before launch.</p>",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "flower": {
+      "type": "ar-refill",
+      "blocks": {
+        "point_1": {
+          "type": "point",
+          "settings": {
+            "text": "Up to four birth-month flowers"
+          }
+        },
+        "point_2": {
+          "type": "point",
+          "settings": {
+            "text": "Names engraved on the back"
+          }
+        },
+        "point_3": {
+          "type": "point",
+          "settings": {
+            "text": "Sterling $69–$79 · vermeil $89–$99"
+          }
+        },
+        "point_4": {
+          "type": "point",
+          "settings": {
+            "text": "One hand-drawn set of twelve flowers"
+          }
+        }
+      },
+      "block_order": [
+        "point_1",
+        "point_2",
+        "point_3",
+        "point_4"
+      ],
+      "settings": {
+        "eyebrow": "Also made to order",
+        "anchor": "birth-flower",
+        "heading": "Her garden, on one disc.",
+        "product": "birth-flower-necklace",
+        "image": "shopify://shop_images/pexels-photo-13292666.jpg",
+        "button_label": "Create hers",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "reviews": {
+      "type": "ar-reviews",
+      "settings": {
+        "eyebrow": "Reviews",
+        "anchor": "reviews",
+        "heading": "In their words",
+        "empty_text": "<p>Enerzen is new, so there are no reviews yet. When verified buyers review their order, their words will appear here, unedited.</p>",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "faq": {
+      "type": "ar-faq",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "question": "How do I send the handwriting?",
+            "answer": "<p>Upload a photo or scan on the product page when you order. If you don't have it to hand, order anyway and reply to your confirmation email with it.</p>"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "question": "What handwriting works best?",
+            "answer": "<p>Dark ink on plain paper, photographed in daylight without flash. We can usually work from old cards, letters and signatures, even faded ones. If an image won't engrave cleanly, we'll tell you before anything is made.</p>"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "question": "Will I see it before you engrave?",
+            "answer": "<p>Yes. We email a proof within one business day. Nothing is engraved until you approve it. If we don't hear back in 48 hours, we go ahead as shown so your gift arrives on time.</p>"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "question": "What is gold vermeil?",
+            "answer": "<p>Sterling silver coated with at least 2.5 microns of 18k gold. That is the standard the US Federal Trade Commission sets for the word \"vermeil\", and it is much thicker than ordinary gold plating.</p>"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "question": "How long will it take?",
+            "answer": "<p>Each piece is made after you approve your proof. Estimated delivery dates are shown at checkout, and we email tracking as soon as it ships.</p>"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "question": "Will it tarnish?",
+            "answer": "<p>Sterling silver can darken over time; a soft polishing cloth brings it back. Take any piece off for swimming, showering and perfume, and keep it in its box when you're not wearing it.</p>"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "question": "Can I return a personalised piece?",
+            "answer": "<p>Because each piece is made for one person, personalised pieces are final sale. If the engraving doesn't match the proof you approved, or the piece arrives with a defect, we remake it free. Details are in our <a href=\"/pages/returns\">returns policy</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7"
+      ],
+      "settings": {
+        "eyebrow": "Questions",
+        "anchor": "faq",
+        "heading": "Answered plainly.",
+        "open_first": true,
+        "schema_markup": false,
+        "color_scheme": "scheme-2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "story",
+    "how",
+    "inside",
+    "specs",
+    "flower",
+    "reviews",
+    "faq"
+  ]
+}

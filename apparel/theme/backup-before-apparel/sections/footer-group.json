@@ -1,0 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "ar-footer",
+      "settings": {
+        "brand_name": "Enerzen",
+        "logo": "shopify://shop_images/enerzen-wordmark-ivory.png",
+        "logo_width": 180,
+        "text": "<p>Keepsakes, considered.</p>",
+        "show_newsletter": true,
+        "newsletter_label": "New pieces and the occasional letter",
+        "newsletter_button": "Subscribe",
+        "legal_line": "",
+        "show_payment": true,
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "menu_1": {
+          "type": "menu",
+          "settings": {
+            "heading": "Shop",
+            "menu": "ar-footer-shop"
+          }
+        },
+        "menu_2": {
+          "type": "menu",
+          "settings": {
+            "heading": "Help",
+            "menu": "ar-footer-help"
+          }
+        },
+        "menu_3": {
+          "type": "menu",
+          "settings": {
+            "heading": "Policies",
+            "menu": "ar-footer-legal"
+          }
+        }
+      },
+      "block_order": [
+        "menu_1",
+        "menu_2",
+        "menu_3"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

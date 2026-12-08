@@ -1,0 +1,53 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "ar-footer",
+      "settings": {
+        "brand_name": "",
+        "logo": "shopify://shop_images/apparel-mark-paper.png",
+        "logo_width": 110,
+        "text": "<p>the things we don't say out loud, printed small.</p>",
+        "show_newsletter": true,
+        "newsletter_label": "new drops and the odd late-night quote",
+        "newsletter_button": "sign up",
+        "legal_line": "",
+        "show_payment": true,
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "menu_1": {
+          "type": "menu",
+          "settings": {
+            "heading": "shop",
+            "menu": "apparel-main"
+          }
+        },
+        "menu_2": {
+          "type": "menu",
+          "settings": {
+            "heading": "the fine print",
+            "menu": "apparel-footer"
+          }
+        }
+      },
+      "block_order": [
+        "menu_1",
+        "menu_2"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

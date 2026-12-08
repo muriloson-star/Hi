@@ -1,0 +1,157 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "label": {
+          "type": "text",
+          "settings": {
+            "text": "the quote series",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "text_size": "h1",
+            "title_alignment": "left",
+            "uppercase_title": false,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "skip_cart": false,
+            "uppercase_text": false,
+            "enable_custom_color": false,
+            "custom_color": "#ECE7DF",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "alignment": "center"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "print": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "the print",
+            "content": "<p>three photographs and a short quote, printed directly onto the fabric. the frayed edges and loose threads are part of the artwork — printed flat, nothing to snag or trim.</p>",
+            "icon": "shirt"
+          }
+        },
+        "fit": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "size & fit",
+            "content": "<p>measurements for each size are listed in the description above. if you are between sizes, size up for a looser fit.</p>",
+            "icon": "ruler"
+          }
+        },
+        "shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "shipping",
+            "content": "<p>every piece is printed to order. delivery options, costs and estimated dates are shown at checkout before you pay, and tracking is emailed once it ships.</p>",
+            "icon": "truck"
+          }
+        },
+        "care": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "care",
+            "content": "<p>wash cold, inside out. tumble dry low or hang dry. do not iron directly on the print.</p>",
+            "icon": "washing"
+          }
+        }
+      },
+      "block_order": [
+        "label",
+        "title",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "description",
+        "print",
+        "fit",
+        "shipping",
+        "care"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": true,
+        "disable_prepend": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "desktop_thumbnails_count": 5,
+        "video_player": "play_btn",
+        "enable_video_looping": false,
+        "autoplay_videos_pause_btn": true,
+        "play_btn_color_scheme": "background-2",
+        "mobile_thumbnails": "show",
+        "mobile_media_corner_radius": 0,
+        "mobile_spacing": true,
+        "mobile_preview_media": true,
+        "mobile_thumbnails_count": 5,
+        "mobile_pagination": "dots_under",
+        "hide_arrows": false,
+        "dots_color_scheme": "inverse",
+        "trust_badge_position": "top-right",
+        "trust_badge_size": "small",
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 20,
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 56
+      }
+    },
+    "related": {
+      "type": "related-products",
+      "settings": {
+        "heading": "more from the series",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 48,
+        "padding_bottom": 96
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related"
+  ]
+}

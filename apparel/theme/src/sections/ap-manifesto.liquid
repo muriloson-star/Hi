@@ -1,0 +1,29 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="ap ap--grain ap-manifesto color-{{ section.settings.color_scheme }} gradient" style="--ap-pt:{{ section.settings.padding_top }}px;--ap-pb:{{ section.settings.padding_bottom }}px;">
+  <div class="ap__inner">
+    {%- if section.settings.mark != blank -%}
+      {{ section.settings.mark | image_url: width: 300 | image_tag: loading: 'lazy', class: 'ap-manifesto__mark', width: section.settings.mark_width, alt: '' }}
+    {%- endif -%}
+    {%- assign lines = section.settings.quote | newline_to_br | split: '<br />' -%}
+    <p class="ap-quote">{%- for line in lines -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{%- endif -%}{%- endfor -%}</p>
+    {%- if section.settings.text != blank -%}<div class="ap-manifesto__sub">{{ section.settings.text }}</div>{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apparel · Manifesto",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "image_picker", "id": "mark", "label": "Mark" },
+    { "type": "range", "id": "mark_width", "label": "Mark width", "min": 40, "max": 200, "step": 10, "unit": "px", "default": 90 },
+    { "type": "textarea", "id": "quote", "label": "Quote (one line per row)", "default": "quote" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 144 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 144 }
+  ],
+  "presets": [ { "name": "Apparel · Manifesto" } ]
+}
+{% endschema %}

@@ -1,0 +1,55 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="ap ap--grain ap-hero color-{{ section.settings.color_scheme }} gradient" style="--ap-pt:{{ section.settings.padding_top }}px;--ap-pb:{{ section.settings.padding_bottom }}px;">
+  <div class="ap__inner">
+    <div class="ap-hero__grid">
+      <div class="ap-hero__copy">
+        {%- if section.settings.label != blank -%}<p class="ap-label">{{ section.settings.label | escape }}</p>{%- endif -%}
+        {%- assign lines = section.settings.quote | newline_to_br | split: '<br />' -%}
+        <h1 class="ap-quote">
+          {%- for line in lines -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{%- endif -%}{%- endfor -%}
+        </h1>
+        {%- if section.settings.text != blank -%}<div class="ap-hero__text">{{ section.settings.text }}</div>{%- endif -%}
+        <div class="ap-hero__buttons">
+          {%- if section.settings.button_label != blank -%}
+            <a class="button" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label | escape }}</a>
+          {%- endif -%}
+          {%- if section.settings.button_label_2 != blank -%}
+            <a class="button button--secondary" href="{{ section.settings.button_link_2 | default: '#' }}">{{ section.settings.button_label_2 | escape }}</a>
+          {%- endif -%}
+        </div>
+      </div>
+      <figure class="ap-hero__figure">
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 2000 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 52vw, 100vw', widths: '700, 1000, 1400, 2000', alt: section.settings.image.alt }}
+        {%- else -%}
+          {{ 'collection-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+        {%- endif -%}
+        <div class="ap-hero__marks" aria-hidden="true"><span class="ap-frame">01</span><span class="ap-frame">02</span><span class="ap-frame">03</span></div>
+        {%- if section.settings.caption != blank -%}<figcaption class="ap-hero__caption">{{ section.settings.caption | escape }}</figcaption>{%- endif -%}
+      </figure>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apparel · Hero",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "text", "id": "label", "label": "Small label", "default": "drop 02 · the quote series" },
+    { "type": "textarea", "id": "quote", "label": "Headline (one line per row)", "default": "some days i disappear\ninto the fog on purpose." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "caption", "label": "Image caption" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "shop the quote series" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "text", "id": "button_label_2", "label": "Second button label" },
+    { "type": "url", "id": "button_link_2", "label": "Second button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 96 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 96 }
+  ],
+  "presets": [ { "name": "Apparel · Hero" } ]
+}
+{% endschema %}

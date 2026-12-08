@@ -1,0 +1,31 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="ap ap-notes color-{{ section.settings.color_scheme }} gradient" style="--ap-cols:{{ section.blocks.size | at_least: 1 | at_most: 4 }};--ap-pt:{{ section.settings.padding_top }}px;--ap-pb:{{ section.settings.padding_bottom }}px;">
+  <div class="ap__inner">
+    {%- if section.settings.label != blank -%}<p class="ap-label">{{ section.settings.label | escape }}</p>{%- endif -%}
+    <div class="ap-notes__grid">
+      {%- for block in section.blocks -%}
+        <div class="ap-note" {{ block.shopify_attributes }}>
+          <span class="ap-frame">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+          <h3 class="ap-note__title">{{ block.settings.title | escape }}</h3>
+          <div class="ap-note__text">{{ block.settings.text }}</div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apparel · Notes",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "text", "id": "label", "label": "Small label" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 96 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 192, "step": 8, "unit": "px", "default": 96 }
+  ],
+  "blocks": [ { "type": "note", "name": "Note", "limit": 4, "settings": [ { "type": "text", "id": "title", "label": "Title", "default": "note" }, { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Text</p>" } ] } ],
+  "presets": [ { "name": "Apparel · Notes", "blocks": [ { "type": "note" }, { "type": "note" }, { "type": "note" } ] } ]
+}
+{% endschema %}
