@@ -175,6 +175,24 @@ DESIGNS = {
         text=(["love it while it blooms.", "keep it when it doesn't."], 88, 620, 2720, 'left')),
 }
 
+# --- layouts: same kit, different compositions so a drop doesn't look templated -----------------
+# each photo: (file, (x0, y0, cw) crop, tone kwargs)
+SLOTS = [(330, 2820), (560, 2700), (300, 2860)]           # staggered band x / width
+LAYOUTS = {
+    # 2 bands, text, 1 band (fog-mountains / night-roses)
+    'split':       dict(ys=[240, 1520, 3330], hs=[940, 860, 940], text_y=2640, text_x=620, align='left'),
+    # text first, then three bands
+    'text-top':    dict(ys=[960, 2120, 3290], hs=[900, 860, 900], text_y=230, text_x=3260, align='right'),
+    # three bands, text at the bottom
+    'text-bottom': dict(ys=[220, 1360, 2500], hs=[900, 860, 900], text_y=3720, text_x=600, align='left'),
+}
+
+def build(key, photos, lines, layout='split', size=84, seed0=0):
+    L = LAYOUTS[layout]
+    bands = [(f, crop, SLOTS[i][1], L['hs'][i], SLOTS[i][0], L['ys'][i], seed0 + 11 + 12 * i, kw)
+             for i, (f, crop, kw) in enumerate(photos)]
+    return dict(bands=bands, text=(lines, size, L['text_x'], L['text_y'], L['align']))
+
 if __name__ == '__main__':
     import sys
     only = sys.argv[1:] or list(DESIGNS)
