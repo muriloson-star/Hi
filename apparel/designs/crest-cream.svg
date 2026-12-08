@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="3600" viewBox="0 0 3600 3600"><style>@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Graduate&family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Alfa+Slab+One&display=block');</style><circle cx="1800.0" cy="1800.0" r="1640" fill="none" stroke="#EFE6D2" stroke-width="36"/>
+<circle cx="1800.0" cy="1800.0" r="1560" fill="none" stroke="#EFE6D2" stroke-width="12"/>
+<path id="a9057865" d="M460.0,1800.0 A1340,1340 0 0 1 3140.0,1800.0" fill="none"/>
+<text font-family="Graduate" font-size="300" fill="#EFE6D2" letter-spacing="40" font-weight="400" text-anchor="middle" dominant-baseline="auto"><textPath href="#a9057865" startOffset="50%">LAMPLIGHT CLUB</textPath></text>
+<path id="a95345079" d="M500.0,1800.0 A1300,1300 0 0 0 3100.0,1800.0" fill="none"/>
+<text font-family="IM Fell English" font-size="170" fill="#EFE6D2" letter-spacing="30" font-weight="400" text-anchor="middle" dominant-baseline="hanging"><textPath href="#a95345079" startOffset="50%">FOR THE OFFLINE HOURS</textPath></text>
+<g fill="none" stroke="#EFE6D2" stroke-width="32.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1671.2,1200.0 Q1800.0,1039.0 1928.8,1200.0"/>
+  <path d="M1698.8,1200.0 L1901.2,1200.0 L1882.8,1301.2 L1717.2,1301.2 Z"/>
+  <path d="M1717.2,1301.2 C1478.0,1430.0 1478.0,1844.0 1662.0,1982.0 L1938.0,1982.0 C2122.0,1844.0 2122.0,1430.0 1882.8,1301.2"/>
+  <path d="M1800.0,1798.0 C1726.4,1706.0 1772.4,1568.0 1800.0,1485.2 C1827.6,1568.0 1873.6,1706.0 1800.0,1798.0 Z" fill="#EFE6D2"/>
+  <path d="M1616.0,1982.0 L1984.0,1982.0 L2020.8,2074.0 L1579.2,2074.0 Z"/>
+  <path d="M1579.2,2074.0 C1432.0,2166.0 1432.0,2396.0 1570.0,2465.0 L2030.0,2465.0 C2168.0,2396.0 2168.0,2166.0 2020.8,2074.0"/>
+  <path d="M1514.8,2465.0 L2085.2,2465.0"/>
+  <path d="M2122.0,2212.0 C2306.0,2212.0 2306.0,2396.0 2122.0,2405.2"/>
+  <path d="M1514.8,2267.2 L2085.2,2267.2" stroke-dasharray="13.8 41.4"/>
+</g>
+<text x="720.0" y="1870.0" font-family="IM Fell English" font-size="210" fill="#D9A441" text-anchor="middle">EST.</text>
+<text x="2880.0" y="1870.0" font-family="IM Fell English" font-size="210" fill="#D9A441" text-anchor="middle">2027</text>
+</svg>
