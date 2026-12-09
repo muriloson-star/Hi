@@ -1,0 +1,1108 @@
+{
+ "note": "Raw sourcing research, 2026-12-09. Figures are from search-engine excerpts; pages could not be opened. Treat as reported, unconfirmed.",
+ "sweeps": [
+  {
+   "key": "ls-blanks",
+   "notes": "I could only use web search for this. Both WebFetch and curl failed (DNS refused) for losangelesapparel.net, shakawear.com, ascolour.com, blankstyle.com, ssactivewear.com, comfortcolors.com and independenttradingco.com. Every figure therefore comes from search-engine summaries of the URL cited, not from my own reading of the live page. \"Seen\" means the summary came from the brand's own page; everything else is \"reported\". To check prices and size charts directly, the session network needs those hosts allowed.\n\nRanking for the brief (heavy, relaxed, white/natural and black, US):\n1. AS Colour 5081: 8.2 oz (about 280 GSM), relaxed fit, White, Ecru and Black. $25.50/pc at 10+ or $22.10/pc at 50+ on ascolour.com.\n2. Shaka Wear SHMHLS: 7.5 oz (245-255 GSM), boxy fit, about $9-14.\n3. Los Angeles Apparel 1807GD: made in the USA, garment dyed, 6.5 oz (220 GSM), $19-32.\n4. Next Level 7211: 6.8 oz, oversized fit, and the only premium-ish option with a confirmed tear-away label. Price not verified.\n\nComfort Colors 6014, Bella+Canvas 3511 and Gildan H400 are lighter (6-6.1 oz). They are fallbacks.\n\nBudget example (my arithmetic, not sourced): 2 AS Colour sample tees at $34 = $68. A 20-piece run at $25.50 = $510. Blanks total about $578 before shipping and printing.\n\nDropped or not verified:\n- Lane Seven LS15009: real, but 5.3-5.6 oz, so below the weight range.\n- Champion CP15: 5.5 oz.\n- Bella+Canvas 4851GD (6.5 oz garment dye): the B+C site lists it as unavailable.\n- Independent Trading: no heavyweight long-sleeve tee found.\n- Gildan \"Hammer Maxweight long sleeve\": no such product found; Maxweight seems to be short-sleeve only.\n- Cotton Heritage MC1186: SKU and weight inconsistent across sources.\n\nNo OEKO-TEX or other certifications were confirmed for any candidate. Label type is confirmed only for Next Level 7211 and Gildan H400 (tear-away). Assume the others need the label unpicked, or ask the supplier.\n\nNothing here came from user memory."
+  },
+  {
+   "key": "hood-blanks",
+   "notes": "Method caveat: WebFetch failed for losangelesapparel.net and independenttradingco.com (DNS refused). Those hosts are outside this session's allowed network, so I stopped fetching pages directly. Every figure above therefore comes from WebSearch result text. \"Seen\" means the text came from the brand's own domain as indexed by search. \"Reported\" means a third-party retailer or decorator. Re-check live prices before ordering. Official size charts on these sites are mostly images or PDFs, and I could not read any of them. The only measurements here are partial reseller numbers for the IND5000P. To read the charts, allow losangelesapparel.net, independenttradingco.com, ascolour.com, shakawear.com and fullsource.com in the session's network settings, or open the pages in a browser.\n\nRanking for the brief (white or natural plus black, premium heavyweight, unbranded, under $1,000):\n(1) IND5000P: best verified fit at 450 GSM, with White, Bone and Black, a tear-away label and about $50 per unit at quantity 1. Its one drawback is the drawcord with silver tips and metal eyelets.\n(2) LAA HF09: heaviest at 14 oz, reported 100% cotton and made in LA, but expensive at $74 retail.\n(3) AS Colour 5146: 400 GSM in Ecru/Bone and Black, but no White, it has drawcords and I found no US price.\n(4) Shaka Wear Max 13.5 oz: no drawcord and reported 100% cotton, but White and Black are not confirmed for this hoodie.\n(5) Lane Seven LS19001: budget pick at 340 GSM.\n(6) IND280SL: right construction, but only 280 GSM.\n\nBudget check: about $50 per unit for IND5000P, plus about 2 samples, leaves room for roughly 15-17 blanks before printing and relabel costs. This is my arithmetic, not a quote.\n\nExcluded after checking:\n- Champion Reverse Weave S101: 12 oz, 82/18, two-ply hood, but it has an embroidered \"C\" logo on the left sleeve, which breaks the no-visible-brand rule. White was also not confirmed. Fullsource Black is $56.99 each (reported, https://www.fullsource.com/champion-b20484503/).\n- Comfort Colors 1567: only 9.5 oz, 80/20, and no Black in the colour list found. It comes in White (reported, https://www.blankstyle.com/files/specs/11050/SpecSheetMeasurements_1567.pdf; alphabroder MSRP $49.98).\n- AS Colour Relax Hood 5161: only about 320 GSM, though it has no drawstring and a tear-out label (reported, bluecotton/printify).\n- Shaka Wear SHHFP: found only as a name with a price from about $22.08 on Blankstyle. Weight, blend and colours are unconfirmed.\n- Shaka Wear Essential Super Heavyweight Hoodie: 450 GSM 60/40, but has a logo patch on the pocket (seen, shakawear.com).\n- Cotton Heritage: no product page found in search, so nothing confirmed.\n\nLeads not verified: the AS Colour Made Hood 5151 (500 GSM 100% cotton French terry with a tear-out label, seen on ascolour.com.au/.co.nz) could be the most premium natural/black option if it is sold in the US. US availability and price are unconfirmed."
+  },
+  {
+   "key": "decorators",
+   "notes": "The tool sandbox blocked direct page fetches. WebFetch failed DNS for realthread.com, rushordertees.com and ooshirts.com, so I stopped trying further fetches. Every figure here comes from WebSearch result excerpts of the company's own pages. 'Seen' means the excerpt quotes the company's own domain; I could not open the full page myself. To verify live pages, those hosts must be allowed in the session's network settings. Several excerpts were flagged as months to years old; ages are noted per item.\n\nExcluded or demoted:\n- Custom Ink: setup fees are included and digital is used for 1-23 pcs, but nothing was found on customer blanks or tag printing.\n- ABS Screen Printing, Philadelphia: the contract list is dated 2022. It has a 24-pc minimum (under 24 billed as 24), $250 setup per location plus $50 per colour per location, and water-based/discharge each '+2 column'. The 2020 woven-tag sheet shows $70 setup and pricing from 50 pcs. It is a viable contract printer for your own blanks but stale, and no relabel price was found. Source: absscreenprinting.com/wp-content/uploads/2023/05/ABS-Screen-Printing-2022-Contract-Price-List-20221006.pdf.\n- Battle Born Clothing: water-based/discharge 1-colour light $4.85/pc at 24, $3.79 at 48, plus $20/screen/colour. No relabel info found.\n- Printify: not researched.\n- No Austin or NYC shop with a published relabel price list was found. One expertise.com listing (third party, reported) says The New York Printing Company offers water-based, discharge and relabelling; not verified on its own site.\n\nBest fits for a budget under $1,000 with premium blanks you supply:\n1. Print Renegades (LA): discharge, water-based and DTG, takes your blanks, 10-pc 1-colour minimum, $25 DTG sample on your own blank. Needs tear-away-label blanks because they do not unpick neck taping.\n2. French Press Custom (LA): water-based $8-9/pc at 24-47, +$0.25 discharge, about $65 setup for 1 colour at 24 pcs or fewer, contract printing, label removal plus tagless neck print $0.50-1.25.\n3. Real Thread (Orlando): only if they accept a contract order. Tag print plus removal at 20-49 pcs costs about $7/pc under the tag-page rates; the buyer's guide shows lower rates, so confirm which is current.\n\nProcess note: photographic halftones on BLACK in discharge need dischargeable 100% cotton blanks, and results depend on the dye lot. Ask for a strike-off on the exact blank and colour. White/ecru can use water-based without discharge. For a photo-test sample before committing to screens, DTG (Print Renegades $25 on your blank, or Printful) is the cheapest route.\n\nNo memory facts were used beyond the stated style preference (concise)."
+  },
+  {
+   "key": "labels",
+   "notes": "Method caveat: WebFetch could not resolve dutchlabelshop.com or superlabelstore.com (the session's network allowlist blocked them), so I stopped fetching sites directly. Every figure comes from WebSearch excerpts of the companies' own pages, scoped by domain. I marked them 'seen' because the excerpts quote the vendor's own page, but I did not open the live pages or configurators. Several excerpts are dated (one NYCL page is about 600 days old) and many vendors contradict themselves across pages. Re-check prices in each configurator before committing. Opening these sites needs dutchlabelshop.com, superlabelstore.com and similar hosts allowed in the session's network settings.\n\nNot found anywhere: 250-piece prices for most label vendors (they sit behind configurators), shipping costs, and any vendor using 'high definition' for woven labels except Dutch Label Shop (50 denier = HD).\n\nFit for this brief (relabelling premium blanks, heavyweight tees and hoodies, no outside branding): use a sew-in centre-fold or loop-fold woven neck label. Iron-on is straight-cut only at NYCL and Dutch Label Shop, and iron-on wears faster on heavy garments that get washed often. Indicative round-1 label and packaging spend from the seen prices: about $80 for 100 NYCL woven labels (cheapest row, $0.80/ea), $45 for 100 Super Label Store satin care/content labels, about $31-40 for 50-100 black 32pt 4OVER4 hang tags, and $35-37 for stock EcoEnclose recycled mailers (quantity per that price unconfirmed; the 1,000-case is $209.83). That is roughly $190-200 plus shipping. Custom noissue tissue adds $115 for 250 sheets and is optional.\n\nAlso confirmed to exist but left out of the main list: Monterey Company (Bend, OR) states a 50-piece minimum for custom labels, but pricing is quote-only (montereycompany.com/custom-labels/woven). Clothing Labels 4U (clothinglabels4u.com) mentions a 'New Low Min of 75' and 500 woven labels from $299, but its pages are dated and contradictory. Sticker Mule's 'hang tag' product is a sticker ($60 for 50), not a card tag.\n\nNYCL and customwovenlabels.com share URL patterns and FAQ wording and may be the same operator (unconfirmed). Treat them as one quote source.\n\nNothing in this report came from user memory."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "AS Colour 5081 Heavy L/S Tee (Heavy Long Sleeve Tee)",
+   "category": "Premium heavyweight long-sleeve tee blank",
+   "url": "https://ascolour.com/mens-heavy-l-s-tee-5081/",
+   "details": "Style 5081. 100% carded cotton (heather colours 15% viscose per EU site). 8.2 oz (~277-280 GSM). Construction: wide neck ribbing, ribbed cuffs, side seamed, double-needle hems, preshrunk. Fit: RELAXED (brand says consider sizing down for regular fit; EU site calls it 'Oversized Fit'). Sizes S-3XL. Colours on the US product page: White, Butter, Ecru, Cypress, Midnight Blue, Black (6 colours; 'New Colours Coming Soon'). Label: NOT confirmed tear-away; no source found stating a tear-away label. Country: Bangladesh (reported by Printful, not AS Colour). Certifications: none found for this style. Closest to the brief on weight + fit + White/Ecru/Black.",
+   "prices": "US site ascolour.com (seen via search index of brand page, Dec 2026): tiers $34.00 (1-9 pcs), $25.50 (10-49), $22.10 (50+); page also showed a sale price of $23.80 vs $34.00. Outlet 5081S (seconds) $13.95 (seen, https://ascolour.com/heavy-l-s-tee-5081s/). No minimum stated on US site; AU/NZ wholesale FAQs say no order minimum but accounts are trade-only with monthly spend expectations (AU: ~AUD 1,000/month; NZ: NZD 250/month), US wholesale terms not found. Reseller Joe's USA lists $22.86 'regular' with login required for wholesale price (reported).",
+   "size_chart": "Official size guide on ascolour.com is an image only; numbers could not be read. Third-party (reported, Printify https://printify.com/app/products/10862/as-colour/heavy-l-s-tee): flat body width 20.47 in (S) to 28.35 in (3XL); body length 27.76 in (S) to 33.66 in (3XL); per-size sleeve not captured. Retailer chart (reported, https://store.mollywhite.net/pages/as-colour-5081): length S 27 3/4 in to 3XL 33 1/2 in. Get the official chart/spec sheet from ascolour.com before ordering.",
+   "location": "AS Colour (NZ brand) US online store ascolour.com; product made in Bangladesh (reported)",
+   "moq": "None stated on US retail site (price tiers from 1 pc)",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: heaviest of the shortlist (8.2 oz), relaxed fit, White + Ecru + Black all listed, buy from 1 unit, sub-$25 at 10+ pcs. Cons: label type unconfirmed (likely needs unpicking/relabel), official size chart not readable via search, US wholesale account terms unverified.",
+   "sources": [
+    "https://ascolour.com/mens-heavy-l-s-tee-5081/",
+    "https://ascolour.com/heavy-l-s-tee-5081s/",
+    "https://ascolour.com/men/apparel/longsleeves/",
+    "https://ascolour.eu/heavy-ls-tee-5081",
+    "https://www.ascolour.co.nz/heavy-l-s-tee-5081",
+    "https://www.ascolour.com.au/wholesale-faqs",
+    "https://ascolour.co.nz/wholesale-faqs",
+    "https://www.printful.com/custom/mens/long-sleeve-shirts/unisex-premium-heavyweight-long-sleeve-shirt-as-colour-5081",
+    "https://printify.com/app/products/10862/as-colour/heavy-l-s-tee",
+    "https://joesusa.com/collections/as-colour/products/as-colour-heavy-l-s-tee-5081-as-colour-5081"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "partly",
+    "corrections": "I couldn't load any page directly. The sandbox blocked ascolour.com, ascolour.eu, printify.com, blankstyle.com and store.mollywhite.net (DNS not resolved). Everything below comes from search-index snippets of the brand's own pages, so treat it as \"reported via search\", not \"seen\". To fetch these pages directly, the session's network settings need to allow ascolour.com.\n\nCorrections and additions:\n(1) Weight: the AS Colour pages indexed for AU, NZ and EU give 280 GSM, 26-count, 100% carded cotton. 277 g/m\u00b2 is only a third-party conversion of 8.2 oz (Printify). Quote it as \"8.2 oz / 280 GSM (brand)\".\n(2) Origin: the search summary says AS Colour's own listings also say Made in Bangladesh, not just Printful. I couldn't open a page to confirm which one, so it stays reported.\n(3) US wholesale terms do exist, at https://ascolour.com/wholesale-faqs. From the index:\n- No minimums.\n- Orders paid or credit-approved by 2pm local warehouse time usually ship the same day (not guaranteed).\n- Free shipping over $500 wholesale or $125 retail.\n- Ships to the US and Canada.\n- Warehouse pickup at Carson and Charlotte for businesses within 50 miles.\nReplace \"US wholesale terms not found\" and \"lead time not stated\" with these. US transit times and how to open a US account are still unverified.\n(4) Location: there are US warehouses in Carson and Charlotte, so stock ships from inside the US.\n(5) Fit: \"boxy, dropped shoulders\" comes only from a Vistaprint description. The brand says relaxed fit.\n\nWhat matches the candidate (via search index only):\n- Style 5081 exists.\n- Sizes S-3XL.\n- US colours: White, Butter, Ecru, Cypress, Midnight Blue, Black, plus \"New Colours Coming Soon\". The longsleeve category page says 6 colours.\n- US tiers: $34.00 (1-9), $25.50 (10-49), $22.10 (50+).\n- Outlet 5081S at $13.95, colour-specific; only one colour showed and I couldn't tell which.\n\nNot verified:\n- The $23.80 sale price.\n- All size chart numbers: the official chart is an image, and the third-party charts couldn't be loaded.\n- Joe's USA $22.86.\n- Label type: still no source says tear-away.\n- Certifications.\n\nFit for the brief: White, Ecru and Black are all listed and there is no MOQ, so it can be sampled within a $1,000 budget.",
+    "verified_fields": "The following were seen in search-index snippets only, because direct fetches were blocked:\n- Existence and style number 5081.\n- 100% carded cotton, 26-count, 280 GSM (brand AU/NZ/EU pages) / 8.2 oz.\n- Relaxed fit, wide neck ribbing, ribbed cuffs, double-needle hems.\n- Sizes S-3XL.\n- US colours: White, Butter, Ecru, Cypress, Midnight Blue, Black.\n- US price tiers $34.00 / $25.50 / $22.10.\n- Outlet 5081S at $13.95.\n- Made in Bangladesh (Printful; the search summary says AS Colour too).\n- US wholesale FAQ: no minimums, same-day dispatch if approved by 2pm, free shipping over $500 wholesale / $125 retail, Carson and Charlotte warehouses.\n\nNot verified:\n- Size chart numbers.\n- The $23.80 sale price.\n- Joe's USA price.\n- Label type.\n- Certifications.\n- US transit time.",
+    "sources": [
+     "https://ascolour.com/mens-heavy-l-s-tee-5081/ (search index only; fetch blocked)",
+     "https://ascolour.com/heavy-l-s-tee-5081s/ (search index only)",
+     "https://ascolour.com/men/apparel/longsleeves/ (search index only)",
+     "https://ascolour.com/wholesale-faqs (search index only)",
+     "https://www.ascolour.com.au/heavy-l-s-tee-5081/ (search index only; 280 GSM)",
+     "https://www.ascolour.co.nz/heavy-l-s-tee-5081/ (search index only)",
+     "https://ascolour.eu/heavy-ls-tee-5081/ (search index only; fetch blocked)",
+     "https://www.printful.com/custom/mens/long-sleeve-shirts/unisex-premium-heavyweight-long-sleeve-shirt-as-colour-5081 (search index; Bangladesh, reported)",
+     "https://printify.com/app/products/10862/as-colour/heavy-l-s-tee (search index; 8.2 oz ~277 g/m2, reported; fetch blocked)",
+     "https://www.vistaprint.com/clothing-bags/t-shirts/as-colour-heavy-tee (search index; boxy/dropped shoulder, reported)"
+    ]
+   }
+  },
+  {
+   "name": "Shaka Wear SHMHLS 7.5 oz Max Heavyweight Long Sleeve",
+   "category": "Premium heavyweight long-sleeve tee blank",
+   "url": "https://shakawear.com/products/max-long-sleeve-standard-sizes",
+   "details": "Style SHMHLS. 100% USA cotton (Heather and Charcoal are blends). 7.5 oz / 245-255 GSM, 16 singles (brand page, seen via search index). 2025 catalog: 3.5% Lycra rib collar. Fit: Blankstyle describes 'boxy frame, oversized with slight drop shoulder'. Sizes S-7XL per Shaka site (tall + large sizes sold as separate listings); 2025 catalog lists S-3XL. Colours: Black, White, Heather Grey, Dark Grey, Charcoal, Khaki, Navy, Sky Blue (reported by retailers; Garmentdecor says 8 colours). Label type: NOT confirmed (no source found mentioning tear-away). Country of manufacture: not found. Certifications: not found. Shaka also sells a separate 'Max Heavyweight Oversized Long Sleeve' and a 7.5 oz Garment Dye Long Sleeve (not verified for white/black).",
+   "prices": "Jiffy (reported, https://www.jiffy.com/shakawear-SHMHLS.html): White from $10.42, colours from $12.50; MSRP S-XL $13.98, 2XL $17.12, 3XL/4XL $19.46. Blankstyle (reported): wholesale from $8.76 S-XL at quantity tiers. Garmentdecor (reported): from $9.14/pc. Walmart XL Black $13.57 (reported). Shaka's own price not captured. Shaka site: $5 flat US shipping, free over $75 (reported via search).",
+   "size_chart": "Jiffy chart (reported, inches): chest width flat S 18 3/7, M 20 3/7, L 22 3/7, XL 24 3/7, 2XL 26 1/2, 3XL 28, 4XL 30, 5XL 32, 7XL 34; body length S 28, M 29, L 30, XL 30 1/2, 2XL 32, 3XL 34, 4XL 36, 5XL 38, 7XL 40; sleeve (likely center-back) S 31 1/2, M 33 1/2, L 35 1/2, XL 37, 2XL 39, 3XL 40 1/2, 4XL 41 3/4, 5XL 43, 7XL 44 1/2. Blankstyle gives same body lengths but sleeve 22 (S) to 27.5 (5XL), likely shoulder-seam measurement. Official Shaka 'Fit Guide' not captured.",
+   "location": "Shaka Wear, US brand (Los Angeles area); sold via shakawear.com, Jiffy, Blankstyle, S&S",
+   "moq": "None found (retail single units on Jiffy/Walmart)",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: cheapest true heavyweight (~$9-14), 7.5 oz, boxy/drop-shoulder streetwear fit, White + Black, huge size range. Cons: Shaka branding inside, label type unconfirmed, 16-singles open feel is less refined than AS Colour/LAA, size-chart sources conflict on sleeve.",
+   "sources": [
+    "https://shakawear.com/products/max-long-sleeve-standard-sizes",
+    "https://www.jiffy.com/shakawear-SHMHLS.html",
+    "https://www.blankstyle.com/shaka-wear-shmhls-adult-75-oz-max-heavyweight-long-sleeve-t-shirt",
+    "https://garmentdecor.com/product/shaka-wear-shmhls",
+    "https://www.rushordertees.com/catalog/shaka-wear/max-heavyweight-long-sleeve-t-shirt/",
+    "https://indd.adobe.com/view/publication/a85292b1-1f84-4d64-b560-4efce0a9228f/1/publication-web-resources/pdf/2025_Shakawear_Catalog.pdf",
+    "https://www.walmart.com/ip/630454667"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any primary page. shakawear.com and jiffy.com both failed DNS in this session, so neither host is on the session's allowed network list. Once two hosts had failed I stopped trying to fetch pages. Everything below comes from search-engine snippets, which count as \"reported\", not \"seen\". Nothing on Shaka's own page was seen.\n\nThe product exists. Several independent listings name it as Shaka Wear SHMHLS / \"7.5oz Max Heavyweight Long Sleeve\" at that shakawear.com URL: Walmart, Target, Rush Order Tees, Printify, Blankstyle, Jiffy and Urban Outfitters. The 7.5 oz weight appears in several places, including 7.5 oz/yd\u00b2 on Printify (reported). The S-7XL size range appears on Jiffy and Rush Order Tees (reported).\n\nCorrections and additions:\n1) MOQ: Blankstyle splits the product into a \"Retail Version\", sold as single pieces with no minimum, and a \"Wholesale Version\" sold in 6-packs (reported, blankstyle.com retail and wholesale SHMHLS pages). The low wholesale tiers (~$8.76) may therefore need 6-pack multiples per size/colour. The candidate's \"MOQ: none\" is only true at retail pricing.\n2) Blend percentages per Jiffy, via search snippet (reported): Heather Grey 90/10, Charcoal 50/50.\n3) Country of manufacture: Target and Urban Outfitters listings say \"imported\" (reported), with no country named. \"100% USA cotton\" refers to where the fibre is from, not where the shirt is sewn.\n4) Label type: sources conflict. One search summary said Rush Order Tees lists a \"satin/woven label\", but a second search found no source for that. The only woven-label mention it found was Printify's listing for a different Shaka product, a garment-dyed fleece crewneck sourced from China. Label type is still unconfirmed, and tear-away is not shown anywhere. For a relabel plan the owner should assume a sewn-in label that has to be cut out until a sample proves otherwise.\n5) Other prices seen in search (reported): Walmart XL White $12.32, Walmart XL Black $13.57, Target tall-size listings $26.99. Shaka's own price was not captured.\n6) Shaka's $5.00 flat domestic shipping was seen only in a search snippet (reported). The \"free over $75\" claim was not re-confirmed.\n\nNot re-verified at all: the Jiffy size-chart numbers, the Jiffy MSRP and price ladder, the 245-255 GSM and 16-singles figures, the 3.5% Lycra rib in the 2025 catalog, lead time, and the Garmentdecor price. All of these need shakawear.com, jiffy.com, blankstyle.com and indd.adobe.com added to the session's allowed network domains before they can be checked.",
+    "verified_fields": "Existence: confirmed across several retailers (reported). Style number SHMHLS: confirmed (reported, Jiffy/Blankstyle/search). 7.5 oz weight: confirmed (reported, Printify/retailers). Composition (100% USA cotton; Heather Grey 90/10, Charcoal 50/50): reported. Colours: White and Black both confirmed via Walmart listings (reported). Sizes S-7XL: reported (Jiffy, Rush Order Tees). Price points: Walmart $12.32 White XL and $13.57 Black XL, Target $26.99 tall (reported). MOQ: none at retail, 6-packs at wholesale on Blankstyle (reported). Shaka $5 flat shipping (reported via snippet). Origin \"imported\" (reported, Target/UO). NOT verified: GSM 245-255, 16 singles, size chart numbers, Jiffy prices/MSRP, label type, lead time, Lycra rib, LA location.",
+    "sources": [
+     "https://shakawear.com/products/max-long-sleeve-standard-sizes (not loadable, ENOTFOUND)",
+     "https://www.jiffy.com/shakawear-SHMHLS.html (not loadable, ENOTFOUND)",
+     "https://jiffy.com/shakawear-SHMHLS.html?ac=Black (search snippet)",
+     "https://www.blankstyle.com/shaka-wear-retail-shmhls-adult-max-heavyweight-long-sleeve-t-shirt (search snippet)",
+     "https://www.blankstyle.com/shaka-wear-shmhls-adult-75-oz-max-heavyweight-long-sleeve-t-shirt (search snippet)",
+     "https://www.rushordertees.com/catalog/shaka-wear/max-heavyweight-long-sleeve-t-shirt/ (search snippet)",
+     "https://printify.com/app/products/7450/shaka-wear/unisex-max-heavyweight-long-sleeve-t-shirt (search snippet)",
+     "https://www.walmart.com/ip/630454667 (search snippet)",
+     "https://www.walmart.com/ip/Adult-7-5-oz-Max-Heavyweight-Long-Sleeve-T-Shirt-WHITE-M/427239094 (search snippet)",
+     "https://www.target.com/p/shaka-wear-7-5oz-max-heavyweight-long-sleeve-large-tall-sizes/-/A-1001738422 (search snippet)",
+     "https://www.urbanoutfitters.com/shop/shaka-wear-75oz-max-heavyweight-long-sleeve-tee (search snippet)"
+    ]
+   }
+  },
+  {
+   "name": "Los Angeles Apparel 1807GD 6.5oz Long Sleeve Garment Dye Crew Neck",
+   "category": "Premium heavyweight long-sleeve tee blank (garment dyed, made in USA)",
+   "url": "https://losangelesapparel.net/products/1807gd-unisex-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt",
+   "details": "Style 1807GD. 100% USA cotton, garment dyed, 'virtually shrink free' (Ash is 98/2 cotton/poly per Blankstyle). 6.5 oz/yd2 / 220 g/m2, 18/1 open-end cotton jersey. Fit: unisex, relaxed (described as the heavier relaxed version of LAA's crew). Sizes XS-3XL. Colours: White and Black listed on LAA site (plus Vintage Black, Off-Black etc.); some LAA pages showed 'Sold out' at time of indexing. Made in Los Angeles, CA. Label: not confirmed (LAA uses its own printed/sewn label; no tear-away found). Certifications: none found. 'Imperfect' seconds version also sold (final sale).",
+   "prices": "LAA site: $32.00 retail (seen via search index of brand page). Blankstyle (reported): bulk tiers $30.48 at 12 pcs down to $18.92 at 96 pcs; White page $19.35; earlier snippet $20.16. Fresh Prints (reported) $31-39. Imperfect 1807 Black Friday 2025 $18.07 (seen, seconds). LAA wholesale pricing not public.",
+   "size_chart": "Official LAA chart (seen via search index, partial): M body length 27 7/8 in (70.80 cm), M chest width 21 in (53.34 cm); covers XS-3XL in in/cm but other rows not captured. Blankstyle (reported, inches; across shoulder / chest width / front body length / sleeve): S - /19/27 5/8/24 1/4; M - /21/28 5/8/24 1/2; L - /23/29 5/8/24 7/8; XL 23 1/8/25/30 5/8/25 1/8; 2XL 24 3/4/27/31 5/8/25 3/8; 3XL 26 3/8/29/32 5/8/25 1/2 (sleeve = from shoulder seam). Note body-length conflict vs official (M 27 7/8 vs 28 5/8).",
+   "location": "Los Angeles, California, USA (made in LA)",
+   "moq": "None at retail; Blankstyle tiers start at 12",
+   "lead_time": "Not stated; stock shown as sold out on some pages",
+   "pros_cons": "Pros: Made in USA, garment-dyed premium hand, relaxed fit, White + Black, low shrink. Cons: lightest of the 'premium' group (6.5 oz/220 GSM), $19-32/unit, stock outs, label removal effort unknown, conflicting body-length data.",
+   "sources": [
+    "https://losangelesapparel.net/products/1807gd-unisex-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt",
+    "https://losangelesapparel.net/products/long-sleeve-garment-dye-crew-neck-shirt",
+    "https://losangelesapparel.net/products/the-1807-imperfect",
+    "https://losangelesapparel.net/products/black-friday-giveaway-imp1807gd-6-5oz-garment-dye-crew-neck-unisex-long-sleeve-t-shirt",
+    "https://www.blankstyle.com/los-angeles-apparel-1807gd-ls-grmnt-dye-crew-neck-65oz",
+    "https://www.freshprints.com/products/los-angeles-apparel-1807gd-l-s-grmnt-dye-crew-neck-65oz"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "partly",
+    "corrections": "I could not load the pages themselves. Fetches to losangelesapparel.net and blankstyle.com both failed because those domains are not allowed in this session's network settings. They must be allowed before the pages can be read directly. I stopped trying other hosts after that, as the tool told me to. All checks below come only from search-engine index snippets, so treat every number as \"reported (search index)\", not \"seen\".\n\nCorrections and caveats:\n1) Sizes: Fresh Prints' snippet says XS-2XL, while the candidate says XS-3XL. The only 3XL rows come from Blankstyle's chart, which I could not load. Treat 3XL as unconfirmed.\n2) MOQ: the Blankstyle snippet mentions \"minimum order quantity of 300 pieces per color for custom orders\". That probably refers to LAA custom or private-label work, not blank stock, but it means the candidate's \"no MOQ / tiers from 12\" needs that qualifier. Fresh Prints' 12-piece minimum shown in the snippet is for the short-sleeve 1801GD, not the 1807GD.\n3) Colours: no snippet I saw confirmed White or Black for the 1807GD. The only Blankstyle colour named in the index was \"Cement\". White and Black stock status is unverified.\n4) Size chart: I could not reproduce any rows. Neither the official chart nor Blankstyle's came up in search. The one snippet that mentioned the Blankstyle chart gave XL chest width 25 in, which matches the candidate's XL row. The body-length conflict (M 27 7/8 vs 28 5/8) is still unresolved.\n5) Composition: one LAA \"imperfect 1807GD\" page in the index lists 85% polypropylene / 13% nylon / 2% elastane. That is almost certainly a listing error, but check before buying seconds.\n6) Blankstyle bulk tiers ($30.48 at 12 down to $18.92 at 96) and the $19.35 White price: not confirmed. Only an unqualified $20.16 appeared.\n7) Turnaround and lead time: not found anywhere. LAA wholesale pricing: not public or not found.\n8) Care note from the LAA index: wash separately in cold water, colour transfer may occur. This matters for white and black garment-dyed pieces.",
+    "verified_fields": "Reported via the search-engine index of LAA's own product page (https://losangelesapparel.net/products/1807gd-unisex-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt), which I could not fetch:\n- Style 1807GD exists\n- 6.5 oz/yd2 / 220 g/m2, 18/1 open-end cotton, 100% cotton, \"shrink-free\" garment dye\n- Made in Los Angeles\n- Roughly 1 inch wider on the flat than a contemporary tee, with a higher neckline\n- Price $32.00\n\nReported via Fresh Prints (https://www.freshprints.com/products/los-angeles-apparel-1807gd-l-s-grmnt-dye-crew-neck-65oz):\n- $31.00-$39.00, sizes XS-2XL\n\nReported via Blankstyle (https://www.blankstyle.com/los-angeles-apparel-1807gd-ls-grmnt-dye-crew-neck-65oz):\n- A $20.16 price, quantity not stated\n- XL chest width 25 in\n- \"Unisex Made In U.S.A.\"\n- Colour \"Cement\"\n- A 300 pcs/colour minimum for custom orders\n\nThe imperfect/seconds version exists (https://losangelesapparel.net/products/the-1807-imperfect). I could not confirm White or Black availability, any other size-chart rows, the Blankstyle tiers, MOQ for blanks, or turnaround.",
+    "sources": [
+     "https://losangelesapparel.net/products/1807gd-unisex-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt",
+     "https://losangelesapparel.net/products/1807gd-mix-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt",
+     "https://losangelesapparel.net/products/the-1807-imperfect",
+     "https://www.freshprints.com/products/los-angeles-apparel-1807gd-l-s-grmnt-dye-crew-neck-65oz",
+     "https://www.blankstyle.com/los-angeles-apparel-1807gd-ls-grmnt-dye-crew-neck-65oz",
+     "https://www.freshprints.com/products/los-angeles-apparel-1801gd-ss-grmnt-dye-crew-neck-65oz"
+    ]
+   }
+  },
+  {
+   "name": "Next Level 7211 Heavyweight Long Sleeve Tee",
+   "category": "Heavyweight long-sleeve tee blank",
+   "url": "https://www.blankstyle.com/next-level-apparel-7211-heavyweight-long-sleeve-t-shirt",
+   "details": "Style 7211 (NL7211). 6.8 oz 100% combed ring-spun (US) cotton, 16 singles (Next Level spec sheet hosted by Blankstyle). Fit: Stedman EU lists it as oversized fit. TEAR-AWAY label (Blankstyle + Stedman; size/care label in neckline). Sizes XS-3XL. Colours: Black, Bone, Clay, Graphite Black, Light Olive, Midnight Navy, Red, Shiitake, Tan, White (Blankstyle). Country of manufacture and certifications not found.",
+   "prices": "No reliable US blank price confirmed. Blankstyle shows 'Low as $3.97' with no tier/colour stated (reported, treat as unreliable). Printify DTG from $23.08 (decorated, reported). A wholesale PDF appeared to show $22.27-$12.93 for 12-576 pcs but table was garbled (unverified). Get a quote/login at S&S, Blankstyle or Jiffy.",
+   "size_chart": "Next Level spec sheet via Blankstyle (reported, inches, flat): XS body length ~27.75, chest 19.5, sleeve 23; 3XL ~33.75 / 30 / 26 (intermediate sizes not captured; PDF vs page sleeve figures differ slightly). Stedman EU (reported): width 49.5-76 cm, length 70-85.5 cm XS-3XL. Spec sheet: https://www.blankstyle.com/files/specs/24570/SpecSheetMeasurements_NL7211.pdf",
+   "location": "Next Level Apparel (US brand); origin not found",
+   "moq": "None found",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: tear-away label (easiest relabel), 6.8 oz 16s, oversized fit, White + Bone + Black. Cons: price not verified, size chart incomplete.",
+   "sources": [
+    "https://www.blankstyle.com/next-level-apparel-7211-heavyweight-long-sleeve-t-shirt",
+    "https://www.blankstyle.com/files/specs/24570/SpecSheetMeasurements_NL7211.pdf",
+    "https://www.stedman.eu/en/nla/unisex-heavyweight-long-sleeve",
+    "https://cdn.shopify.com/s/files/1/0684/2803/8446/files/LONG_SLEEVES-2_compressed.pdf"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any page directly. Both blankstyle.com (the candidate URL and its spec-sheet PDF) and nextlevelapparel.com failed to resolve because this session's network does not allow them. Both hosts need to be allowed before the details can be checked against the real pages. Everything below comes from search-engine snippets, so it counts as \"reported\", not \"seen\".\n\nWhat two or more independent snippets support:\n- The product exists as Next Level 7211 Heavyweight Long Sleeve Tee. It turns up on Blankstyle, Printify (product 3105), Stedman EU and listingview.io.\n- 6.8 oz, 100% combed ring-spun cotton, 16 singles, 1x1 rib crewneck, shoulder-to-shoulder taping. Source: a snippet of the Next Level spec sheet hosted on Blankstyle (reported).\n- Blankstyle's snippet says tear-away label, 3-inch ribbed cuffs, relaxed fit with drop shoulders and \"streetwear inspired\" (reported).\n- Printify and Stedman call it oversized; Stedman lists sizes XS-3XL (reported). The candidate says only \"oversized\", but Blankstyle says \"relaxed fit, drop shoulders\". Fit wording differs between sellers, so check it with a sample.\n- Colours: Stedman's snippet lists Bone, White, Black, Midnight Navy and Tan (reported). The candidate's full 10-colour Blankstyle list could not be checked. White and Black are supported. Bone is the natural/ecru option.\n\nCorrections and warnings:\n1. Price: none confirmed. Blankstyle \"Low as $3.97\" has no tier or colour attached. Printify \"From $23.08\" is a print-on-demand price for a decorated shirt. The Shopify-hosted PDF (LONG_SLEEVES-2_compressed.pdf) shows $22.27 / $18.71 / $15.69 / $14.48 / $12.93 across 12-576 pcs. Its search snippet also describes the 7211 as \"100% organic combed ring-spun cotton, 5.3-ounce\", which contradicts the 6.8 oz spec. The PDF is likely a decorator's price list for printed shirts with rows mixed up, so do not use it for blank cost. Get a real price by logging in at S&S Activewear, Jiffy or Blankstyle.\n2. Size chart: not verified. The candidate's XS/3XL figures (27.75/19.5/23 to 33.75/30/26 in) and Stedman's centimetre ranges could not be loaded. Treat them as unconfirmed.\n3. MOQ: none was found. Blank distributors usually sell single pieces, but that is an assumption, not something verified.\n4. Lead time and country of origin: not found.\n5. Location: Next Level Apparel is a US brand, which is commonly known but not confirmed on a loaded page this round.",
+    "verified_fields": "Every field rests on search snippets (reported); no page was loaded directly.\n- Existence and style number 7211: reported by 4 independent sources.\n- 6.8 oz / 100% combed ring-spun / 16 singles: reported via a snippet of the Blankstyle-hosted spec sheet.\n- Tear-away label: reported by the Blankstyle snippet.\n- Oversized/relaxed fit and XS-3XL: reported by Stedman and Printify.\n- White, Black and Bone: reported by Stedman.\n\nNot verified: GSM conversion, the full colour list, all size-chart numbers, every price, MOQ, turnaround, origin.",
+    "sources": [
+     "https://www.blankstyle.com/next-level-apparel-7211-heavyweight-long-sleeve-t-shirt (not loadable: host not in allowed network; snippet only)",
+     "https://www.blankstyle.com/files/specs/24570/SpecSheetMeasurements_NL7211.pdf (not loadable; snippet only)",
+     "https://www.nextlevelapparel.com/7211 (not loadable: host not in allowed network)",
+     "https://printify.com/app/products/3105/next-level/heavyweight-long-sleeve-tee (snippet: oversized, from $23.08 decorated)",
+     "https://www.stedman.eu/en/nla/unisex-heavyweight-long-sleeve (snippet: oversized, XS-3XL, Bone/White/Black/Midnight Navy/Tan)",
+     "https://listingview.io/products/heavyweight-long-sleeve-tee-3105-3271 (snippet: existence only)",
+     "https://cdn.shopify.com/s/files/1/0684/2803/8446/files/LONG_SLEEVES-2_compressed.pdf (snippet: garbled tiers, contradictory 5.3 oz organic description)"
+    ]
+   }
+  },
+  {
+   "name": "Comfort Colors 6014 Garment-Dyed Heavyweight Long Sleeve T-Shirt",
+   "category": "Heavyweight long-sleeve tee blank (garment dyed)",
+   "url": "https://alphabroder.com/product/c6014/comfort-colors-adult-heavyweight-long-sleeve-t-shirt.html",
+   "details": "Style 6014 / C6014. 6.1 oz (~207 GSM) 100% US ring-spun cotton, soft-washed, garment-dyed. Relaxed fit, seamless body, ribbed collar + cuffs, twill tape shoulder-to-shoulder, double-needle neck/armholes/hem. Sizes S-3XL (4XL not confirmed). Colours include Black (PMS 426C) and White plus a wide garment-dye range. Label: twill/sewn label with joker label (reported) - NOT tear-away. Country of manufacture and OEKO-TEX not found.",
+   "prices": "Alphabroder MSRP $19.78 (reported via search; distributor wholesale needs login). Transfer Express $15.18/unit S-XL at lowest tier (reported). Zip's (S&S SKU) $17.89-$23.69 (reported). Walmart resellers ~$14.55-$23 (reported).",
+   "size_chart": "Blankstyle-hosted spec sheet (reported, inches): chest 17 1/2 (S) to 27 (3XL); body length 26 5/8 (S) to 32 1/2 (3XL); no sleeve data. Merchloop/Blue Cotton (reported): width 18.25-27.75, sleeve from center back 31.87-39.75 S-3XL. Spec: https://www.blankstyle.com/files/specs/2552/SpecSheetMeasurements_6014.pdf",
+   "location": "Comfort Colors (Gildan brand), US distribution",
+   "moq": "None found",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: well-known vintage garment-dye hand, relaxed fit, White + Black, widely stocked. Cons: below 200 GSM brief edge (6.1 oz), sewn twill label must be unpicked, reads less 'premium' than AS Colour/LAA.",
+   "sources": [
+    "https://alphabroder.com/product/c6014/comfort-colors-adult-heavyweight-long-sleeve-t-shirt.html",
+    "https://www.blankstyle.com/files/specs/2552/SpecSheetMeasurements_6014.pdf",
+    "https://www.transferexpress.com/apparel/item?id=6014",
+    "https://outfitters.zips.com/parts-detail/comfort-colors-garment-dyed-heavyweight-ss-6014",
+    "https://merchloop.com/products/comfort-colors-6014",
+    "https://www.walmart.com/ip/358198930"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "partly",
+    "corrections": "I could not open any page directly. alphabroder.com and www.comfortcolors.com both failed to resolve because they are outside this session's allowed network, and per the harness I stopped trying more hosts. Both need to be allowed before the brand's or distributor's own pages can be checked. Web search did work, so everything below comes from search-result snippets only. All of it is \"reported\"; nothing was \"seen\" on Comfort Colors' or Alphabroder's own page.\n\nWhat the search snippets back up:\n(1) The style exists as 6014 / C6014, sold as \"Garment-Dyed Heavyweight Long Sleeve T-Shirt\" and \"Adult Heavyweight RS Long-Sleeve T-Shirt\".\n(2) Weight and fabric: 6.1 oz, 100% US ring-spun cotton, soft-washed and garment-dyed. Sources are the Blankstyle-hosted spec sheet and CustomInk. Printful gives 6.1 oz/yd2 = 206.8 g/m2, so \"~207 GSM\" is right.\n(3) Construction: relaxed fit, ribbed collar and cuffs, double-needle neck/sleeves/hem, twill tape, twill label.\n(4) Sizes run S-3XL. No 4XL turned up.\n(5) The spec sheet chest is about 17.5 in (S) to 27 in (3XL), matching the candidate. Body length and sleeve figures were not visible in the snippets, so they stay unconfirmed.\n(6) Black (PMS 426C) appears in the spec sheet's colour list.\n\nCorrections and gaps:\n(a) White was not confirmed on any brand or spec source. Its only trace is one Walmart reseller listing whose colour options show White at $16.83 (S), with the page price at $17.62 (https://www.walmart.com/ip/1926458481 or the listing returned with it). Walmart also has an \"Ivory\" colourway listing (https://www.walmart.com/ip/748770992), which may suit the natural/ecru brief. Confirm White and Ivory with a distributor.\n(b) None of the candidate's other prices could be verified: Alphabroder MSRP $19.78, Transfer Express $15.18, Zip's $17.89-$23.69. Treat them as unverified. Wholesale pricing needs a distributor login.\n(c) The Walmart reseller range in the snippets was about $16.29-$19.56 (some listings struck through from $22.00), not the candidate's ~$14.55-$23. All reported; reseller prices change and some listings were out of stock.\n(d) MOQ, lead time, country of manufacture, OEKO-TEX status and whether the label is tear-away or sewn were not found. The \"joker label\" claim remains unverified, and the only label evidence is the snippet mentioning a twill label.\n(e) The candidate's own pros and cons still stand: 6.1 oz is below a 200+ GSM \"premium heavyweight\" bar only if that bar is in oz-equivalent terms (207 GSM technically clears 200), and the sewn label has to be removed for relabelling.",
+    "verified_fields": "Reported (search snippets, third party only):\n- Existence, style 6014/C6014 and names: Walmart, Printful, CustomInk, Blue Cotton and the Blankstyle spec sheet.\n- 6.1 oz, 100% US ring-spun cotton, garment-dyed, soft-washed: Blankstyle spec sheet and CustomInk.\n- 206.8 g/m2: Printful.\n- Relaxed fit, ribbed collar and cuffs, double-needle, twill label: Walmart and Printful snippets.\n- Sizes S-3XL and chest 17.5-27 in: Blankstyle spec sheet.\n- Black PMS 426C: spec sheet colour list.\n- White $16.83-$17.62 and Ivory colourway: Walmart reseller listings.\n- Walmart range ~$16.29-$19.56: Walmart.\n\nNOT verified:\n- White on a brand source; body length and sleeve measurements.\n- Alphabroder, Transfer Express and Zip's prices.\n- MOQ, lead time, origin, OEKO-TEX, label type beyond \"twill\".\n- The brand's own site and the Alphabroder page, which were unreachable (network-blocked).",
+    "sources": [
+     "https://www.blankstyle.com/files/specs/2552/SpecSheetMeasurements_6014.pdf",
+     "https://www.printful.com/custom/collections/embroidery/unisex-garment-dyed-heavyweight-long-sleeve-shirt-comfort-colors-6014",
+     "https://www.customink.com/products/styles/comfort-colors-100-cotton-long-sleeve-shirt/208000",
+     "https://www.bluecotton.com/brands/comfort-colors/garment-dyed-long-sleeve-t-shirt-cc6014",
+     "https://www.walmart.com/ip/1926458481",
+     "https://www.walmart.com/ip/748770992",
+     "https://www.walmart.com/ip/358198930",
+     "https://alphabroder.com/product/c6014/comfort-colors-adult-heavyweight-long-sleeve-t-shirt.html (unreachable - host blocked)",
+     "https://www.comfortcolors.com/en-us/product/6014 (unreachable - host blocked)"
+    ]
+   }
+  },
+  {
+   "name": "Bella+Canvas 3511 Unisex 6 oz Heavyweight Long Sleeve Tee",
+   "category": "Heavyweight long-sleeve tee blank",
+   "url": "https://www.blankstyle.com/bellacanvas-3511-unisex-heavyweight-long-sleeve-t-shirt",
+   "details": "Style 3511 (BC3511). 6 oz 100% Airlume combed ring-spun cotton (Athletic Heather 90/10). Boxy, relaxed fit (reported). Sizes XS-3XL. Colours include White, Black, Vintage White, Vintage Black, Navy, Athletic Heather (FullSource). Label: tear-away confirmed only for youth 3511Y spec sheet, adult NOT confirmed. Country/certifications not found. Note: B+C's 6.5 oz 4851GD Heavyweight Garment Dye LS shows as unavailable on bellacanvas.com ('new style coming soon').",
+   "prices": "FullSource $13.09 (reported); Joe's USA $9.76 regular, login for wholesale (reported); DIY Printz $9.84-$12.79 (reported). No brand price.",
+   "size_chart": "Blankstyle spec (reported, inches, flat): XS body length 26.5 / chest 19.5; S 27.5/20.5; M 28/21.5; L 29/23.5 (XL-3XL and sleeve not captured). Spec: https://www.blankstyle.com/files/specs/23014/SpecSheetMeasurements_BC3511.pdf",
+   "location": "Bella+Canvas, Los Angeles-based brand; origin not found",
+   "moq": "None found",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: cheap (~$10-13), boxy fit, Vintage White/Black options. Cons: only 6 oz (~203 GSM), adult label type unconfirmed, incomplete chart.",
+   "sources": [
+    "https://www.blankstyle.com/bellacanvas-3511-unisex-heavyweight-long-sleeve-t-shirt",
+    "https://www.blankstyle.com/files/specs/23014/SpecSheetMeasurements_BC3511.pdf",
+    "https://www.fullsource.com/bella---canvas-bc3511-white/",
+    "https://www.fullsource.com/bella---canvas-bc3511-black/",
+    "https://joesusa.com/products/bella-canvas-6-oz-heavyweight-long-sleeve-tee-bella-canvas-3511",
+    "https://www.bellacanvas.com/product/4851GD/Unisex-Heavyweight-Garment-Dye-Long-Sleeve-Tee.html"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "partly",
+    "corrections": "I could not load any page directly. The proxy blocked every fetch (blankstyle.com, bellacanvas.com, fullsource.com, printify.com), and the turn's web-search budget ran out after 4 searches. All the evidence below comes from search-result snippets and summaries, so every item counts as \"reported\", not \"seen\". To check it properly, these hosts need to be allowed in the session's network settings.\n\nCorrections and additions:\n1) Brand price is wrong. The candidate says \"No brand price\", but a bellacanvas.com category listing in the search results showed \"12 colors $22.90\" (reported, https://www.bellacanvas.com/Unisex-Categories/Long-Sleeves/). That is the brand's own retail price. Wholesale prices from distributors are lower.\n2) Label: the adult tear-away label is reported, not unconfirmed. A search summary covering the Printify and Thread Logic listings said \"tear-away label\". A corporatecasuals.com listing for the adult 3511 also lists a tear-away label among its features. I have not seen this on the brand's own page.\n3) Size chart extended (reported): the brand spec PDF https://www.bellacanvas.com/spec/3511.pdf is indexed with \"Body Length From HPS 26 1/2, 27 1/2, 28, 29, 30 1/4, 31 3/4\". That gives XL = 30.25\" and 2XL = 31.75\", and it matches the candidate's XS to L numbers. I did not capture the 3XL length, any chest numbers past L, or sleeve length.\n4) Colours: the brand listing says 12 colours. The Blankstyle spec sheet colour list (via search summary) includes Black, Dark Grey, Forest, Maroon, Natural, Navy and Vintage White. FullSource has a BC3511 Natural page (https://www.fullsource.com/bella---canvas-bc3511-natural/). I found no explicit adult \"White\" in my sources; White shows up on the youth 3511Y. Adult White comes only from the candidate's FullSource URL, which I could not load. Black, Natural and Vintage White are reported.\n5) Third-party prices: corporatecasuals.com shows $9.45 to $15.12 for the adult 3511, with sign-in needed for some pricing (reported). I could not re-check the candidate's prices from FullSource ($13.09), Joe's USA ($9.76) or DIY Printz.\n6) Pre-shrunk and side-seamed are reported (Thread Logic, and the bellacanvas.com page summary). Drop shoulder is reported via the search summary.\n7) Unchanged or unverified: MOQ (none found; retail-style ordering at distributors), turnaround (not stated), country of origin and certifications (not found). The 4851GD \"coming soon\" claim is unverified because bellacanvas.com would not load. Search results show a separate B+C Heavyweight Garment-Dyed LS at 6.5 oz on Rush Order Tees and CustomInk.",
+    "verified_fields": "Reported, from search snippets only (no page loaded): exists; style 3511 / BC3511; 6 oz/yd2 = 203.4 g/m2 (Printify); 100% Airlume combed ring-spun cotton, Athletic Heather 90/10 cotton/poly; 20 singles jersey (Blankstyle spec); boxy relaxed fit (bellacanvas.com); side-seamed; sizes XS-3XL; body length XS 26.5 / S 27.5 / M 28 / L 29 / XL 30.25 / 2XL 31.75 in (bellacanvas.com/spec/3511.pdf index text); Black, Natural and Vintage White available; 12 colours at $22.90 brand retail; tear-away label (third-party). Not verified: adult White, chest numbers past L, sleeve length, the FullSource, Joe's USA and DIY Printz prices, origin, MOQ, lead time, 4851GD status.",
+    "sources": [
+     "https://www.bellacanvas.com/product/3511/Unisex-6-oz-Heavyweight-LS-T.html",
+     "https://www.bellacanvas.com/Unisex-Categories/Long-Sleeves/",
+     "https://www.bellacanvas.com/spec/3511.pdf",
+     "https://www.blankstyle.com/files/specs/23014/SpecSheetMeasurements_BC3511.pdf",
+     "https://printify.com/app/products/2747/bella-canvas/unisex-heavyweight-long-sleeve-tee",
+     "https://threadlogic.com/products/bella-canvas-6-oz-heavyweight-long-sleeve-tee",
+     "https://www.fullsource.com/bella---canvas-bc3511-natural/",
+     "https://www.fullsource.com/bella---canvas-bc3511-black/",
+     "https://www.corporatecasuals.com/embroidered/cotton-blend/tear-away-tag/page8",
+     "https://www.rushordertees.com/catalog/bella-canvas/unisex-heavyweight-garment-dyed-long-sleeve-tee"
+    ]
+   }
+  },
+  {
+   "name": "Gildan Hammer H400 Long Sleeve T-Shirt",
+   "category": "Budget heavyweight long-sleeve tee blank (sampling/backup)",
+   "url": "https://www.blankstyle.com/gildan-h400-hammer-long-sleeve-t-shirt",
+   "details": "Style H400. 6.0 oz 100% combed ring-spun cotton (Graphite Heather 50/50, Sport Grey 90/10). Classic fit (not relaxed), rib cuffs. TEAR-AWAY label (Jiffy, Dharma). Sizes S-5XL. White and Black available. Country/certifications not found.",
+   "prices": "Dharma Trading (reported): S-XL $9.65 at 1-11 pcs, $7.79 at 60+. Ninja POD from $16.46 (decorated, reported). Walmart white $17.62 / black $19.17 (reported, out of stock).",
+   "size_chart": "Ninja Transfers (reported, inches) S/M/L/XL/2XL/3XL/4XL: body length 28/29/30/31/32/33/34; chest flat 18/20/22/24/26/28/30; sleeve from center back 33 1/2/35/35 1/2/38/39 1/2/39 1/2/40. Jiffy adds 5XL (width 32, sleeve 40.5). Spec: https://www.blankstyle.com/files/specs/13610/SpecSheetMeasurements_H400.pdf",
+   "location": "Gildan, US distribution",
+   "moq": "None (from 1 pc at Dharma)",
+   "lead_time": "Not stated",
+   "pros_cons": "Pros: cheapest, tear-away label, White + Black. Cons: classic not relaxed fit, 6 oz, Gildan hand feel less premium.",
+   "sources": [
+    "https://www.blankstyle.com/gildan-h400-hammer-long-sleeve-t-shirt",
+    "https://dharmatrading.com/clothing/gildan-long-sleeve-hammer-tees.html",
+    "https://ninjatransfers.com/products/gildan-h400",
+    "https://jiffy.com/gildan-H400.html?ac=White",
+    "https://www.walmart.com/ip/17170866500"
+   ],
+   "sweep": "ls-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check anything independently in this session. Fetches to www.blankstyle.com and dharmatrading.com both failed with ENOTFOUND, which means those hosts are not allowed in this session's network settings. After two hosts failed that way, I stopped trying the other source URLs (ninjatransfers.com, jiffy.com, walmart.com) as the error message told me to. WebSearch was also refused because the workflow's shared 200-search limit for this turn was used up. So no style number, weight, composition, colour, size chart, price, MOQ, turnaround or location could be checked against a live page. The candidate's claims are still unconfirmed and unrefuted.\n\nNotes from general knowledge, not checked against any page:\n(1) Gildan Hammer is a real Gildan line, and H400 is its long-sleeve tee. \"Exists\" is set to true on that basis only.\n(2) The size chart has an internal error. The sleeve run 33.5/35/35.5/38/39.5/39.5/40 shows 2XL and 3XL both at 39.5, and the step from L to XL (35.5 to 38) is uneven. This looks like a transcription mistake. Check it against Gildan's own spec sheet before using it.\n(3) The Dharma prices and the Walmart prices (\"out of stock\") are point-in-time third-party prices and may be stale.\n\nTo re-verify, someone needs to allow these hosts in the environment's network settings: www.blankstyle.com, dharmatrading.com, jiffy.com, ninjatransfers.com, and ideally gildan.com or gildanbrands.com as the manufacturer source. Then run the check again in a new session or turn so the search limit resets.",
+    "verified_fields": "None verified. Not checked: style number H400, 6.0 oz weight, 100% combed ring-spun cotton and the heather blends, classic fit, tear-away label, sizes S-5XL, White and Black availability, size chart numbers, Dharma, Ninja and Walmart prices, MOQ, lead time, location. All fetch and search attempts were blocked.",
+    "sources": [
+     "https://www.blankstyle.com/gildan-h400-hammer-long-sleeve-t-shirt (fetch failed: host not allowed in session network)",
+     "https://dharmatrading.com/clothing/gildan-long-sleeve-hammer-tees.html (fetch failed: host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "Independent Trading Co. IND5000P Legend - Premium Heavyweight Cross-Grain Hoodie",
+   "category": "Premium heavyweight pullover hoodie (fleece)",
+   "url": "https://www.independenttradingco.com/products/ind5000p",
+   "details": "Weight 13.5 oz / 450 GSM (manufacturer page title 'legend 13.5oz 450gm heavyweight cross grain hood', seen in search index: https://www.independenttradingco.com/products/legend-13-5oz-450gm-heavyweight-cross-grain-hood). Fabric: 3-end brushed-back fleece, 20-singles 100% ring-spun cotton face yarn, body panels cut cross-grain to reduce vertical shrinkage (seen, independenttradingco.com/products/ind5000p via search index). Blend 70% cotton / 30% polyester, 100% cotton face on solids (reported: jiffy.com, rushordertees.com). Ribbing: 520 GSM 100% cotton at cuffs, waistband and side panels; all seams reverse coverstitched; double ribbed side panels (seen, independenttradingco.com; also fullsource.com). Hood: double fleece-lined; antique silver eyelets; heavy 100% cotton shoestring drawcord with silver tips (no logo mentioned) (seen, Sales Sheet PDF on IND's Shopify CDN). Label: tear-away woven neck label (seen, sales sheet). Sizes XS-3XL (seen, sales sheet). Colours include White, Bone and Black plus Royal, Gold, Charcoal Heather, Olive, Dusty Pink, Classic Navy, Maroon, Alpine Green, Red (seen, sales sheet). Fit: not stated as boxy in sources found; chest widths suggest a generous standard fit. Country of manufacture: NOT confirmed for this style; IND's social-responsibility page says its Pakistan factories are WRAP Gold and OEKO-TEX Standard 100 certified (seen, https://www.independenttradingco.com/pages/social-responsibility), but this was not tied to IND5000P. Drawcord can be pulled out if you want a clean look; the eyelets stay.",
+   "prices": "US$59.00 regular price on the manufacturer site (seen via search index, independenttradingco.com/products/ind5000p, Dec 2026). Fullsource Bone: XS-XL $49.49 each, 2XL-3XL $55.29 each, qty 1 (reported, fullsource.com/independent-trading-co--ind5000p-bone/). Walmart marketplace Bone $49.82 / Black $49.81 (reported). eGrandstand decorated bulk: $67.93 at 24+ down to $46.60 at 288+ (reported, includes decoration context; not blank-only). Jiffy shows 'From $199' and MSRP $93.50, which do not look like blank per-unit prices (reported). No minimum for blanks at Fullsource (qty 1 price shown).",
+   "sources": [
+    "https://www.independenttradingco.com/products/ind5000p",
+    "https://cdn.shopify.com/s/files/1/0055/1242/files/Sales-Sheet-IND5000P.pdf",
+    "https://www.independenttradingco.com/products/legend-13-5oz-450gm-heavyweight-cross-grain-hood",
+    "https://www.independenttradingco.com/pages/social-responsibility",
+    "https://www.fullsource.com/independent-trading-co--ind5000p-bone/",
+    "https://www.fullsource.com/independent-trading-co--ind5000p-black/",
+    "https://jiffy.com/independenttradingco-IND5000P.html?ac=Red",
+    "https://www.rushordertees.com/catalog/independent-trading-co/legend-premium-heavyweight-cross-grain-hoodie",
+    "https://t-shirt.ca/ind5000p-independent-premium-heavyweight-cross-grain-hoodie",
+    "https://ninjatransfers.com/products/independent-trading-co-ind5000p",
+    "https://egrandstand.com/independent-legend-hoodie-premium-heavyweight-cross-grain-ind5000p"
+   ],
+   "lead_time": "In stock at US distributors (Fullsource/S&S item # SS-IND5000P); ship time not confirmed.",
+   "location": "Independent Trading Co., USA (brand); distributed via S&S Activewear/Fullsource and others",
+   "moq": "None for blanks at Fullsource (single-unit prices shown, reported).",
+   "pros_cons": "Pros: strongest verified match - 450 GSM, White AND Bone AND Black, tear-away label, double-lined hood, cross-grain shrink control, ~$50/unit at qty 1, budget allows ~15-18 units. Cons: has a drawcord with silver tips and metal eyelets (no logo reported, but not a clean no-drawcord look); 70/30 blend not 100% cotton; country of manufacture not confirmed; official size chart not read directly.",
+   "size_chart": "Official chart (linked on independenttradingco.com IND5000P page) could not be fetched - host blocked in this session. Reported only: chest width laid flat XS 22\", S 23\", M 24\", L 25\", XL 26\", 2XL 27.5\"; body length XS 27\", S 28\", M 29\", L 30\", XL 31\", 2XL 32\" (t-shirt.ca, reported). 3XL body length 33\" (ninjatransfers.com, reported). A third-party summary gave 3XL chest ~29\" (jiffy.com, reported). Sleeve length: not found.",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any evidence this session, so nothing in the candidate is independently confirmed. Both fetches failed with DNS errors (ENOTFOUND) because the hosts are outside this session's allowed network domains: www.independenttradingco.com and www.fullsource.com. The shared web-search budget for this turn was also used up, so I could not reach a second source. To re-check, those two hosts need to be allowed in the session's network settings, or the search needs to be run in a follow-up turn.\n\nOn 'exists': I set it to true only because, as far as I know, IND5000P (Legend Premium Heavyweight Cross-Grain Hoodie) is a real Independent Trading Co. style. I did not confirm that this session. Treat it as reported, not seen.\n\nProblems in the candidate's own claims that hold even without new evidence:\n1) Its 'seen' labels are overstated. The candidate says the manufacturer page and the size chart host were blocked, and it got the weight, construction and the $59 price from a 'search index'. A search snippet is not a loaded page, so these should be 'reported'. The only items that might count as 'seen' are the sales-sheet PDF items, and only if that PDF actually loaded.\n2) The 70/30 cotton/poly blend comes only from resellers (jiffy, rushordertees). It is not confirmed on the manufacturer page.\n3) The size chart is reported only (t-shirt.ca, ninjatransfers, jiffy). The official chart was never read, and sleeve length is missing.\n4) Country of manufacture is unconfirmed. The Pakistan WRAP/OEKO-TEX statement is general to the company and not tied to this style.\n5) Lead time and turnaround are unconfirmed.\n6) 'No MOQ' rests on qty-1 prices shown at Fullsource (reported). Fullsource was not loadable here.\n7) The budget claim of '~15-18 units' counts blanks only (about $50 x 15-18 = $750-900). It leaves out shipping, the photo printing, and relabelling (removing the tear-away label and adding a custom label). With those included, the under-$1,000 first round (samples plus run) probably fits closer to 8-12 hoodies. That figure is my own estimate, not a sourced number.\n8) The eGrandstand prices include decoration and the Jiffy 'From $199' / MSRP $93.50 figures are not blank unit prices. The candidate already flags this, and those figures should not be used for costing.",
+    "verified_fields": "None verified this session. Attempted: the manufacturer product page (independenttradingco.com/products/ind5000p), which failed with DNS ENOTFOUND because the host is not in the allowed domains. Attempted: the Fullsource Black listing, which failed the same way. Attempted: a web search for IND5000P, which was blocked because the per-turn search budget was used up. Unchecked fields: style number, 13.5 oz/450 GSM weight, composition, colours (White/Bone/Black), size chart numbers, prices ($59 manufacturer; $49.49/$55.29 Fullsource), MOQ, turnaround, location/country of manufacture.",
+    "sources": [
+     "https://www.independenttradingco.com/products/ind5000p (fetch failed: host not in allowed network domains)",
+     "https://www.fullsource.com/independent-trading-co--ind5000p-black/ (fetch failed: host not in allowed network domains)"
+    ]
+   }
+  },
+  {
+   "name": "Los Angeles Apparel HF09 Heavy Fleece Hoodie 14oz (piece dye; also HF09GD garment dye, HF09MW mineral wash)",
+   "category": "Premium heavyweight pullover hoodie (fleece), USA-made",
+   "url": "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-piece-dye",
+   "details": "Weight: 14 oz fleece (seen, losangelesapparel.net product page text 'luxurious 14oz fleece', via search index); 14 oz is roughly 475 GSM if oz/yd2 (conversion, not a published GSM). Composition: 100% cotton (reported, rushordertees.com 14 oz heavy fleece hood listing; not confirmed on LAA's own page). Made in USA: knitted, cut, sewn and dyed in Los Angeles, California (seen, LAA piece-dye page via search index; also realthread.com). Colours for piece-dye: Black, White, Ash (seen, LAA piece-dye pages via search index); garment-dye/mineral-wash variants in Vintage Black, Rose Quartz, Ice Grey etc. No cream/ecru found. Sizes: XS-3XL (reported, rushordertees.com); one mineral-wash listing shows S-2XL (reported). Fit: reviewers disagree - 'great regular fit' vs 'too short' vs 'super long with narrow chest' (customer reviews, reported). Hood lining, drawcord and label type: NOT confirmed in any source found. Certifications: none found.",
+   "prices": "Retail on LAA's own site: piece dye $74.00, pigment dye $78.00, mineral wash $76.00, garment dye $68.40 sale vs $76.00 regular (seen via search index of losangelesapparel.net, Dec 2026 - live page could not be fetched). Blank reseller Blankstyle: HF09MW $44.50, HF09GD $49.54, quantity tier not stated (reported). Rush Order Tees mentions custom colours at a 300-piece minimum (reported, decorator listing).",
+   "sources": [
+    "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-piece-dye",
+    "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-pigment-dye",
+    "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-mineral-wash",
+    "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-garment-dye-2",
+    "https://www.realthread.com/products/los-angeles-apparel-hf09gd-heavy-fleece-hood",
+    "https://www.rushordertees.com/catalog/los-angeles-apparel/heavy-fleece-hood-po-14-oz-l-s/",
+    "https://www.blankstyle.com/los-angeles-apparel-pullover"
+   ],
+   "lead_time": "Not found.",
+   "location": "Los Angeles, California, USA",
+   "moq": "No blank MOQ published; single units sold at retail on LAA site. Custom colours 300 pcs (reported, Rush Order Tees).",
+   "pros_cons": "Pros: heaviest verified option (14 oz), reported 100% cotton, made in LA (strong premium story), White and Black available in piece-dye. Cons: retail price $74+ eats budget (~12 units max at retail); wholesale terms not published; fit complaints in reviews; label type and hood construction unconfirmed; size chart exists only as an image on LAA's page.",
+   "size_chart": "Official chart is an image on the LAA product page; numbers not retrievable here (losangelesapparel.net blocked in this session for direct fetch). No verified measurements.",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I couldn't load any evidence for this re-check. Fetching losangelesapparel.net and www.realthread.com both failed with ENOTFOUND, because those hosts aren't on this cloud session's allowed network list. WebSearch was also out of budget: the 200-search limit per turn is shared by every agent in it. Following the tool guidance, I stopped trying other sites after two hosts failed.\n\nSo none of the claimed figures are independently confirmed:\n- style HF09, HF09GD and HF09MW\n- 14 oz weight (about 475 GSM is only a conversion, not a published number)\n- 100% cotton\n- Black, White and Ash in piece dye\n- sizes XS-3XL\n- prices $74, $78, $76 and $68.40/$76 on LAA's site\n- Blankstyle $44.50 and $49.54\n- 300-piece custom-colour minimum\n- made in Los Angeles\n\nI'm marking existence as true only because the candidate's own notes cite several separate sources for it. I did not confirm it myself.\n\nProblems with the candidate as written:\n1. Its LAA prices and the 14 oz text were labelled \"seen\", but they came through a search index, not a live page. They should be treated as \"reported\" until the live page is loaded.\n2. Composition comes only from a decorator listing (rushordertees), not from LAA.\n3. There are no size chart numbers.\n4. There is no lead time and no blank MOQ.\n5. Label type and hood lining are unconfirmed. That matters because the plan is to relabel these blanks.\n\nTo finish this check, someone needs to allow losangelesapparel.net (and ideally realthread.com, rushordertees.com and blankstyle.com) in the session's network settings, or the user can send a follow-up so the search budget resets.\n\nBudget note: at a retail price of $74 or more, $1,000 buys at most about 13 hoodies, before samples, printing or shipping.",
+    "verified_fields": "None verified in this pass. Tried: the LAA piece-dye product page (fetch failed, host not allowed) and the Realthread HF09GD page (fetch failed, host not allowed). WebSearch was not available (turn budget used up).",
+    "sources": [
+     "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-piece-dye (fetch failed: ENOTFOUND, host not on the allowed list)",
+     "https://www.realthread.com/products/los-angeles-apparel-hf09gd-heavy-fleece-hood (fetch failed: ENOTFOUND, host not on the allowed list)"
+    ]
+   }
+  },
+  {
+   "name": "AS Colour Heavy Hood 5146",
+   "category": "Premium heavyweight pullover hoodie (fleece), relaxed/oversized",
+   "url": "https://ascolour.co.nz/heavy-hood-5146",
+   "details": "Weight 400 GSM, roughly 11.8 oz (400 GSM seen on ascolour.co.nz / ascolour.com.au pages via search index; 11.8 oz reported by Printify). Composition: 80% cotton / 20% recycled polyester CVC fleece (seen, ascolour.co.nz). Fit: relaxed/oversized, dropped shoulders (reported, gocustom.com); Printify instead says relaxed fit with inset sleeves - conflicting (reported). Hood: self-fabric lining with drawcords (reported, Printify) - so not drawcord-free. Label: tear-out label NOT confirmed for 5146 (sibling styles 5148, 5151, 5166 have tear-out labels). Sizes XS-3XL (seen, ascolour.co.nz). Colours: Ecru, Bone, Eucalyptus, Sand, Pine Green, Midnight Blue, Athletic Heather, Coal, Black - no White (seen, AS Colour page via search index). Country of manufacture and certifications: not found. AS Colour has US distribution centres in Carson, CA and Charlotte, NC (seen, info.ascolour.com).",
+   "prices": "No ascolour.com (US) USD price found. NZ site tiers (currency NZD): $65.22 (1-9), $52.17 (10-49), $48.91 (50+) (seen, ascolour.co.nz). AU site: $75.00 list, $68.18 at 1-9 (AUD) (seen, ascolour.com.au). US resellers: Joe's USA shows $37.14 'regular price' but 'Login For Your Price' (reported, joesusa.com); Printify POD from US$52.35, US$38.46 with Premium, includes printing (reported).",
+   "sources": [
+    "https://ascolour.co.nz/heavy-hood-5146",
+    "https://www.ascolour.com.au/heavy-hood-5146",
+    "https://ascolour.eu/heavy-hood-5146",
+    "https://printify.com/app/products/10953/as-colour/heavy-hood",
+    "https://gocustom.com/hoodies/as-colour-heavy-hood",
+    "https://www.joesusa.com/products/as-colour-heavy-hood-5146-as-colour-5146",
+    "https://info.ascolour.com/the-journal/east-and-west-coast-us-warehouses",
+    "https://form.jotform.com/202746644949367"
+   ],
+   "lead_time": "Not found (ships from US warehouses in Carson, CA / Charlotte, NC per AS Colour).",
+   "location": "AS Colour (NZ brand), US warehouses Carson CA and Charlotte NC",
+   "moq": "US wholesale account terms not found; AU site expects ~AUD 1,000/month spend and NZ NZD 250/month to keep an account (seen, not US). Resellers (Joe's USA, Faire) sell without account.",
+   "pros_cons": "Pros: 400 GSM, relaxed/drop-shoulder streetwear cut, Ecru/Bone and Black (natural+black pair fits brief). Cons: no pure White; has drawcords; tear-out label unconfirmed for this style; US price and US wholesale terms not verified; 80/20 blend.",
+   "size_chart": "Official 5146 size guide exists as an image/PDF (5146_SIZE_GUIDE.jpg on ascolour.co.nz) - measurements not retrievable here. No verified numbers.",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check anything independently. Both AS Colour pages failed to load because the hosts are not on this cloud session's allowed network list (ascolour.co.nz and www.ascolour.com.au both returned ENOTFOUND). The web search budget for this turn is also used up. Following the session rule, I stopped fetching other sites after two hosts failed this way, so I got no second source either.\n\nNone of these fields is confirmed or corrected by me: 400 GSM, 11.8 oz, 80/20 composition, fit, drawcords, tear-out label, XS-3XL, colour list (Ecru, Bone, Black, no White), NZD and AUD price tiers, US reseller prices, MOQ and account terms, US warehouses, size chart.\n\nFrom the candidate's own write-up, these points still stand as open issues:\n- No pure White.\n- Fit is reported both ways (dropped shoulder vs inset sleeve).\n- A tear-out label is not confirmed for 5146.\n- There is no US price and no US wholesale terms.\n- There are no size chart numbers.\n\nThe style number 5146 and the product name match across all the URLs the candidate cited, but I did not load those pages. To re-check, either allow ascolour.co.nz, ascolour.com.au and ascolour.com in the session's network settings or raise the search limit, then run it again.",
+    "verified_fields": "None. Both AS Colour site fetches were blocked by the session's network allowlist, and web search was unavailable because the per-turn budget was used up.",
+    "sources": [
+     "https://ascolour.co.nz/heavy-hood-5146 (fetch failed: host not allowed)",
+     "https://www.ascolour.com.au/heavy-hood-5146 (fetch failed: host not allowed)"
+    ]
+   }
+  },
+  {
+   "name": "Shaka Wear 13.5oz Max Heavy Fleece Garment Dye Hoodie (Printify code SHGMH)",
+   "category": "Premium heavyweight pullover hoodie (fleece), garment dyed",
+   "url": "https://shakawear.com/products/13-5oz-max-heavy-fleece-garment-dye-hoodie",
+   "details": "Weight 13.5 oz/yd2 (about 458 GSM by conversion) (seen in product name on shakawear.com; also Printify). Composition: 100% USA cotton (reported, Printify; not confirmed on Shaka's own page snippet). Garment dyed, shrink-free; no drawcord; tight-knit ribbing at cuffs and waistband (reported, Printify). Fit: relaxed, slightly oversized (reported, Printify; Shaka page says 'fits slightly oversized'). Colours: only 'Shadow' confirmed on product page; 2025 Shaka catalog palette includes Black, White, Oatmeal, Mocha, Peach Cream, Shadow but not tied to this hoodie (reported via catalog). Sizes: not confirmed (sibling crewneck S-3XL per catalog). Hood lining, label type, country of sewing, certifications: not found. Note: SHGDH 'Los Angeles Garment Dyed Hooded Sweatshirt' on alphabroder is a different style (MSRP $54.00, reported).",
+   "prices": "shakawear.com shows $66.00 crossed out, $33.00 (seen via search index; appears to be a retail sale, date unknown). Printify POD from US$57.15 including print (reported).",
+   "sources": [
+    "https://shakawear.com/products/13-5oz-max-heavy-fleece-garment-dye-hoodie",
+    "https://printify.com/app/products/10232/shaka-wear/unisex-max-heavy-fleece-garment-dyed-hooded-sweatshirt",
+    "https://indd.adobe.com/view/publication/a85292b1-1f84-4d64-b560-4efce0a9228f/1/publication-web-resources/pdf/2025_Shakawear_Catalog.pdf",
+    "https://alphabroder.com/product/shgdh/shaka-wear-mens-los-angeles-garment-dyed-hooded-sweatshirt.html"
+   ],
+   "lead_time": "Not found.",
+   "location": "Shaka Wear, Los Angeles-based brand (sewing location not confirmed)",
+   "moq": "Not found; single units sold retail on shakawear.com.",
+   "pros_cons": "Pros: very heavy, reported 100% US cotton, no drawcord (clean look), relaxed cut, cheap at current $33 sale. Cons: White and Black availability for this exact hoodie NOT confirmed; garment-dye colours vary lot to lot; label type unknown; size chart not retrieved.",
+   "size_chart": "Shaka product page has a size guide; values not retrievable here. No verified numbers.",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any evidence for this check. WebFetch to shakawear.com and printify.com both failed with DNS errors (ENOTFOUND) because neither host is on this cloud session's network allowlist. WebSearch also returned nothing, because the shared search budget for this turn (200 calls) was already used up. After two blocked hosts I did not try the remaining sources (the indd.adobe.com catalog and alphabroder.com), as the tool guidance says to stop at that point. The exists=false value only means not confirmed by me. It does not mean the product is missing.\n\nNone of the candidate's fields could be confirmed or corrected independently. That covers existence, style code SHGMH, 13.5 oz/yd2 (~458 GSM), 100% USA cotton, colours (only 'Shadow' was claimed on the product page; White and Black are not tied to this hoodie), sizes, size chart, the $66 to $33 price, the Printify US$57.15 price, MOQ, turnaround and the Los Angeles location. Treat every one as unverified.\n\nProblems in the candidate itself:\n(1) The $33 sale price came from a search-index snippet with an unknown date. Treat it as stale until someone sees it live on the page.\n(2) Black and White availability for this exact hoodie is unconfirmed. That is the user's core requirement, so it is a blocking gap.\n(3) The 458 GSM figure is a unit conversion (13.5 x 33.906 = 457.7), not a number the maker published.\n(4) No size chart, MOQ or lead time was ever sourced.\n\nTo re-run this check, add shakawear.com and printify.com (and optionally alphabroder.com and indd.adobe.com) to the session's allowed network hosts, or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION. You can also send a follow-up message to continue once the search budget resets.",
+    "verified_fields": "None. Every field is still unverified because both the product page and the second source were unreachable and web search was unavailable.",
+    "sources": [
+     "https://shakawear.com/products/13-5oz-max-heavy-fleece-garment-dye-hoodie (fetch failed: ENOTFOUND, host not allowlisted)",
+     "https://printify.com/app/products/10232/shaka-wear/unisex-max-heavy-fleece-garment-dyed-hooded-sweatshirt (fetch failed: ENOTFOUND, host not allowlisted)"
+    ]
+   }
+  },
+  {
+   "name": "Lane Seven LS19001 Unisex Heavyweight Pullover Hooded Sweatshirt",
+   "category": "Heavyweight pullover hoodie (fleece) - mid-premium/budget",
+   "url": "https://www.lanesevenapparel.com/static/LaneSeven_2024_Catalog_LoRes.pdf",
+   "details": "Weight 10 oz / 340 GSM, 3-end fleece (seen, Lane Seven 2024 catalog). Composition: catalog 70% cotton / 30% recycled polyester (seen, 2024 catalog); 2025 catalog snippet 70% cotton / 10% poly / 20% recycled poly (seen); retailers report 80/10/10 (reported, fullsource/blankstyle). 100% cotton face (reported). Under 6% shrinkage; double-needle topstitch at sleeve, hem, shoulders, armhole (seen, 2025 catalog). Sizes XS-3XL (reported, freshprints, jiffy). Colours: White (reported, fullsource listing) and Black (reported, Walmart listing). Hood lining, drawcord, label type, country of manufacture: not found. Note: LS19001 is the 'Heavyweight'; 'Premium' is LS14001 (lighter).",
+   "prices": "Alphabroder MSRP (A) $27.14 (reported, alphabroder.com). Fullsource White XS-M $23.29 each, qty 1 (reported). Garment Decor from $19.57/pc (reported). Walmart Black $27.56 (reported). Freshprints $37-45 decorated (reported).",
+   "sources": [
+    "https://www.lanesevenapparel.com/static/LaneSeven_2024_Catalog_LoRes.pdf",
+    "https://lanesevenapparel.com/static/LaneSeven_2025_Catalog_LoRes.pdf",
+    "https://alphabroder.com/product/ls19001/lane-seven-unisex-heavyweight-pullover-hooded-sweatshirt.html",
+    "https://www.fullsource.com/lane-seven-ls19001-white/",
+    "https://www.walmart.com/ip/204916421",
+    "https://jiffy.com/laneseven-LS19001.html?ac=Navy",
+    "https://www.freshprints.com/products/lane-seven-ls19001-heavyweight-hoodie"
+   ],
+   "lead_time": "In stock at US distributors (S&S item # SS-LS19001-...); ship time not confirmed.",
+   "location": "Lane Seven Apparel, USA brand; distributed via alphabroder, S&S/Fullsource",
+   "moq": "None at Fullsource (qty-1 prices shown, reported).",
+   "pros_cons": "Pros: cheapest verified White+Black option (~$23-27), stretches the $1,000 budget to ~30+ units. Cons: 340 GSM is at the bottom of the target range - less 'premium' hand; standard fit, not boxy; label/hood details unconfirmed.",
+   "size_chart": "Not found in text form; Lane Seven catalogs (PDF) may contain spec charts but were not readable here.",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not re-check anything independently in this session. Fetches to lanesevenapparel.com (2024 catalog PDF), alphabroder.com and fullsource.com all failed with \"host not resolvable\", which means those sites are blocked by the session's network allowlist. The shared web-search budget was also used up, so I could not run a search either. Before any of these fields can be confirmed, those hosts need to be allowed in the session's network settings, or the check needs to run in a follow-up turn. Nothing below was seen by me; every value stays \"reported\" by the earlier sweep, not \"seen\".\n\nProblems with the candidate as written:\n(1) Composition contradicts itself. The candidate gives three versions: 70/30 cotton/recycled polyester (2024 catalog), 70/10/20 (2025 catalog) and 80/10/10 (retailers). That needs settling against the current Lane Seven spec sheet before you pay for samples.\n(2) Colours: White and Black are listed only from retailer pages (Fullsource, Walmart), not from Lane Seven's own colour list. Confirm White is a current colour and not being discontinued.\n(3) No size chart numbers were captured. They are still missing.\n(4) Prices come from third parties and some are only search snippets: Alphabroder MSRP $27.14, Fullsource $23.29, Garment Decor $19.57, Walmart $27.56. Distributor wholesale pricing (alphabroder, S&S) normally needs a reseller login, so the real blank cost to a small label is unconfirmed.\n(5) \"No MOQ\" rests on Fullsource showing qty-1 prices. It was not checked here.\n(6) Turnaround, country of manufacture, label type (tear-away or not, which matters for relabelling), hood lining and drawcord are all unconfirmed.\n(7) 10 oz / about 340 GSM is plausible for this style, but it was not re-checked. As noted, it is the light end of a \"premium heavyweight\" target.\nThe style number LS19001 and its \"Unisex Heavyweight Pullover Hooded Sweatshirt\" name match across several retailer URLs in the candidate, so the product very likely exists. That is still an inference; I did not observe it in this session.",
+    "verified_fields": "None verified in this session. All attempted fetches failed: lanesevenapparel.com, alphabroder.com and fullsource.com did not resolve because of the network allowlist, and web search was unavailable because the shared budget was used up. Existence is accepted as likely only because several independent retailer URLs carry the LS19001 style number. Weight, composition, colours, size chart, prices, MOQ, turnaround and location all remain unconfirmed (\"reported\" at best).",
+    "sources": [
+     "https://www.lanesevenapparel.com/static/LaneSeven_2024_Catalog_LoRes.pdf (fetch failed: host blocked)",
+     "https://alphabroder.com/product/ls19001/lane-seven-unisex-heavyweight-pullover-hooded-sweatshirt.html (fetch failed: host blocked)",
+     "https://www.fullsource.com/lane-seven-ls19001-white/ (fetch failed: host blocked)"
+    ]
+   }
+  },
+  {
+   "name": "Independent Trading Co. IND280SL Avenue Pullover Hooded Sweatshirt",
+   "category": "Midweight boxy pullover hoodie (fleece) - below weight target, construction match",
+   "url": "https://www.independenttradingco.com/products/avenue-280gm-midweight-pullover-hood-ind280sl",
+   "details": "Weight 8.5 oz / 280 GSM (seen, manufacturer page title 'avenue 280gm midweight pullover hood'). Composition: solids 80/20 ring-spun cotton/poly, 100% cotton face yarns, 32 singles; Grey Heather 52/48 (reported). Fit: boxy, drop shoulders (seen, IND blog/product via search index); retailers say oversized (reported). Hood: double-layer one-piece hood, NO drawcord; blind-stitch on all seams; 1x1 rib cuffs/waist; pouch pocket; tear-away label (seen, IND product/blog via search index). Colours include Black and Ivory (reported, fullsource listings); White not confirmed. Sizes, country of manufacture, certifications: not confirmed.",
+   "prices": "US$35.00 regular price on manufacturer site (seen via search index). Other resellers higher, one at $59 (reported).",
+   "sources": [
+    "https://www.independenttradingco.com/products/ind280sl",
+    "https://www.independenttradingco.com/products/avenue-280gm-midweight-pullover-hood-ind280sl",
+    "https://www.independenttradingco.com/blogs/news/ind280sl-avenue-280gm-midweight-hood",
+    "https://www.fullsource.com/independent-trading-co--ind280sl-black/",
+    "https://www.fullsource.com/independent-trading-co--ind280sl-ivory/",
+    "https://blankstyle.com/independent-trading-ind280sl-avenue-pullover-hooded-sweatshirt"
+   ],
+   "lead_time": "Not found.",
+   "location": "Independent Trading Co., USA; via S&S/Fullsource",
+   "moq": "None stated (qty-1 listings at Fullsource, reported).",
+   "pros_cons": "Pros: exactly the clean streetwear construction wanted - boxy, no drawcord, double-layer hood, tear-away label, Black + Ivory (natural). Cons: 280 GSM is well under the 350-500 GSM target; not 'heavyweight'. Include only as a fallback if IND5000P's drawcord is a dealbreaker.",
+   "size_chart": "Not retrieved (independenttradingco.com blocked for direct fetch in this session).",
+   "sweep": "hood-blanks",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "Nothing could be checked independently in this pass. All three sites failed DNS in this cloud session's network sandbox: independenttradingco.com, fullsource.com and blankstyle.com (getaddrinfo ENOTFOUND). The session's shared web-search budget (200 calls) was also used up, so no search-index cross-check was possible either. For these hosts to be fetched, they need to be added to the session's allowed network domains.\n\nBecause of this, every field is still unconfirmed by this skeptic pass: existence of style IND280SL, the 8.5 oz / 280 GSM weight, 80/20 composition (Grey Heather 52/48), boxy fit, no-drawcord double-layer hood, tear-away label, Black and Ivory colours, the US$35.00 price, the 'no MOQ' claim, location, size chart and turnaround. The original finding itself said the manufacturer site was blocked and that its 'seen' items came via a search index, not a direct page load. Treat those 'seen' labels as 'reported (search snippet)' until someone loads the page.\n\nFlags to carry forward: (1) White is NOT confirmed. Only Ivory (a natural/ecru option) is reported, so the white requirement may only be met by Ivory. (2) 280 GSM is below the 350-500 GSM heavyweight target, so keep this as a fallback only. (3) Lead time, size chart and country of origin are still missing. 'exists' is set to true only because the candidate cites a manufacturer URL slug that matches the style name. This was not verified here.",
+    "verified_fields": "None verified. Attempted: manufacturer product page (DNS blocked), Fullsource Black listing (DNS blocked), Blankstyle listing (DNS blocked), web search (budget exhausted).",
+    "sources": [
+     "https://www.independenttradingco.com/products/ind280sl (fetch failed: host not allowed in session network)",
+     "https://www.fullsource.com/independent-trading-co--ind280sl-black/ (fetch failed: host not allowed in session network)",
+     "https://blankstyle.com/independent-trading-ind280sl-avenue-pullover-hooded-sweatshirt (fetch failed: host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "Print Renegades",
+   "category": "Boutique contract screen printer (LA, streetwear and brand finishing)",
+   "url": "https://www.printrenegades.com/",
+   "location": "Downtown LA, Arts District warehouse; phone (213) 536-5233 (seen, printrenegades.com/post/break-the-rules-a-renegades-guide-to-screen-printing-inks and /about/current-shop-info-and-equipment)",
+   "details": "Services: screen printing with plastisol, water-based and discharge inks (their guide says discharge needs testing per dye lot and that this can change the price), DTG, embroidery, finishing and fulfillment. Accepts customer-supplied shirts ('you can provide us with shirts of your own to print on', /services/services2). Relabel: their main finishing service is screen-printing an inside size tag where the original tear-away tag was. They can sew in woven or printed labels you supply if the garment does not have to be taken apart. They CANNOT unpick and re-sew neck taping, so cut-out tags leave remnants trapped in the taping. Tear-away removal damage is excluded under their terms (/services/finishing, /terms-and-conditions). You must supply neck-label art for every size, otherwise they print without a size and add a size sticker.",
+   "moq": "MOQ article (/post/moqs): 1-colour screen print from 10 pieces; 7-8 colours need 50 pieces on the automatic press. Standard price breaks at 10/25/50/100/250/500/1000 (/pricing). DTG has no stated minimum. Finishing minimums not published.",
+   "prices": "DTG sample: $25 per print location if you supply the garment (seen, printrenegades.com FAQ/DTG page, via search excerpt, Dec 2026). Screen-print, tag and label per-piece prices sit behind a quote calculator on /pricing; the figures were not in the excerpts, so run the calculator or ask for a quote. Screen fees: not published in the excerpts.",
+   "lead_time": "Not published in the pages found. Ask when quoting.",
+   "pros_cons": "PRO: discharge, water-based and DTG all in-house, accepts premium blanks you supply, 10-pc minimum for 1 colour, an affordable $25 DTG sample on your own blank to test the photo print. CON: no unpick/re-sew of neck taping, so buy tear-away-label blanks. No public price figures. Discharge pricing depends on dye-lot testing.",
+   "size_chart": "N/A (decorator, customer-supplied blanks)",
+   "sources": [
+    "https://www.printrenegades.com/services/finishing",
+    "https://www.printrenegades.com/post/moqs",
+    "https://www.printrenegades.com/pricing",
+    "https://www.printrenegades.com/faq",
+    "https://www.printrenegades.com/services/direct-to-garment",
+    "https://www.printrenegades.com/services/services2",
+    "https://www.printrenegades.com/post/break-the-rules-a-renegades-guide-to-screen-printing-inks",
+    "https://www.printrenegades.com/screen-printing-hints",
+    "https://www.printrenegades.com/terms-and-conditions"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check this candidate again, so every claim stays unconfirmed. I tried three pages on www.printrenegades.com (/services/finishing, /post/moqs and /pricing), and all three failed with ENOTFOUND. The host is not on this session's allowed network list, so it has to be added before the site can be loaded. I tried two third-party searches next, but the shared web-search limit for this turn had been reached and neither one ran. I did not get around these blocks another way.\n\nExistence is set to true only because the earlier sweep cited many specific pages on the company's own site. I did not confirm that myself, so treat it as \"reported, not re-verified\".\n\nNone of these were re-checked: the address (Downtown LA Arts District), the phone number (213) 536-5233, the 10-piece minimum for a 1-colour print, the 50-piece minimum for 7-8 colours, the price breaks at 10/25/50/100/250/500/1000, the $25 DTG sample per location, the finishing limits (no unpicking of neck taping, sewing in labels only when the garment does not have to be taken apart, the size-sticker fallback), the discharge dye-lot testing, and the tear-away exclusion in the terms.\n\nIssues in the candidate record:\n(1) The $25 DTG price came from a search excerpt, not a loaded page. That makes it \"reported\", not \"seen\" as the record says.\n(2) The phone number and address are marked \"seen\", but they also seem to come from search excerpts. They should be \"reported\" until a page is loaded.\n(3) The record gives no screen-print, screen-fee, tag-printing or label-sewing prices, and no turnaround. That is correct: say quote required and do not estimate.\n(4) The record has no style number, GSM, composition, colour or size chart. That is right for a decorator that prints on blanks you supply.\n\nNext steps: allow printrenegades.com in the session's network settings, then load /pricing, /services/finishing, /post/moqs and /faq. Also confirm the address and phone on Google Business or Yelp as the second source.",
+    "verified_fields": "None. All fetches of the company's site failed because the host is outside the allowed network, and no third-party search ran because the search limit was used up. Not verified: existence, address, phone, services (plastisol, water-based, discharge, DTG, embroidery, finishing, fulfillment), whether they accept blanks you supply, finishing and relabel limits, MOQs (10 pieces for 1 colour, 50 for 7-8 colours), price breaks, the $25 DTG sample price, and lead time (not published, per the earlier sweep). Style, GSM, composition, colours and size chart do not apply to a decorator.",
+    "sources": [
+     "https://www.printrenegades.com/services/finishing (fetch failed: ENOTFOUND, host not on the session's allowed network)",
+     "https://www.printrenegades.com/post/moqs (fetch failed: ENOTFOUND)",
+     "https://www.printrenegades.com/pricing (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "French Press Custom",
+   "category": "Boutique contract screen printer (LA area, water-based/discharge specialist)",
+   "url": "https://www.frenchpresscustom.com/services/screen-printing/water-based-discharge",
+   "location": "Santa Fe Springs, CA (LA County) (seen, frenchpresscustom.com/services/screen-printing)",
+   "details": "Services: plastisol, water-based and discharge screen printing, DTG (no minimum), DTF (from 12), embroidery (from 24), plus finishing. Accepts customer-supplied blanks as 'contract printing', where you pay for decoration only. Blanks must be clean, pressed and sorted by size. Finishing page lists 'tagless printing' (heat-transferred neck label in place of the maker's tag) and 'label removal' for relabelling existing garments. Woven labels are also offered with a 2-4 week lead time. Hang tags take 5-7 business days.",
+   "moq": "Screen print minimum conflicts: newer pages say 36 pcs per design, the company-facts page says 24. DTG no minimum. DTF 12.",
+   "prices": "Water-based: $8.00-$9.00/pc at 24-47 pcs for 1-3 colours, decoration only, blank extra (seen, /services/screen-printing/water-based-discharge, via search excerpt, Dec 2026). Discharge surcharge +$0.25/pc (seen, same page). About $7.73/pc at 36 pcs down to $1.44 at 1000+ for a 1-colour front (seen, 2026 pricing-guide blog). Setup (conflicting): $25/colour/screen plus film and press setup, billed only on runs of 24 pcs or fewer ($65 for 1 colour, $145 for 3 colours), versus a 2026 guide that says no separate screen fee (both seen on company pages). Tagless neck print $0.50-$1.25 each (seen, packaging blog). CA sales tax 10.5% applies to blanks only.",
+   "lead_time": "Screen print 2-3 weeks after art approval (pricing guide) vs 7-10 business days, rush 3-5 (company facts). Woven labels 2-4 weeks.",
+   "pros_cons": "PRO: published water-based/discharge price grid, explicit contract printing on your blanks, label removal plus tagless relabel in-house, DTG available for photo samples. CON: minimum and setup fee conflict across their own pages. Not confirmed that tagless printing is offered on customer-supplied blanks. No published sample/strike-off price.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.frenchpresscustom.com/services/screen-printing/water-based-discharge",
+    "https://www.frenchpresscustom.com/services/screen-printing",
+    "https://www.frenchpresscustom.com/company-facts",
+    "https://www.frenchpresscustom.com/blog/how-much-does-custom-screen-printing-cost-in-2026-pricing-guide",
+    "https://www.frenchpresscustom.com/blog/screen-printing-minimum-orders-what-you-need-to-know",
+    "https://www.frenchpresscustom.com/services/finishing",
+    "https://www.frenchpresscustom.com/blog/custom-packaging-for-apparel-polybags-labels-hang-tags-and-boxes",
+    "https://www.frenchpresscustom.com/quote"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any of this. exists=false means \"not confirmed\", not \"confirmed not to exist\". Both www.frenchpresscustom.com and frenchpresscustom.com failed DNS resolution in this session (ENOTFOUND). That means the host is either outside the session's allowed network domains or does not exist, and I could not tell which. The WebSearch budget for this turn was also used up (200-call limit shared across agents), so I could not find a second, independent source. As a result, none of these claims is verified: existence, the Santa Fe Springs CA location, the services list, contract printing on customer blanks, tagless printing and label removal, the $8.00-$9.00/pc water-based tier, the +$0.25 discharge surcharge, the $7.73-to-$1.44 grid, the conflicting setup fees ($25/colour/screen, $65 or $145 on runs of 24 or fewer, versus no screen fee), the conflicting MOQs (24 vs 36; DTG none; DTF 12; embroidery 24), the conflicting lead times (2-3 weeks vs 7-10 business days, rush 3-5), woven labels at 2-4 weeks, hang tags at 5-7 days, tagless printing at $0.50-$1.25, and 10.5% CA tax on blanks. The candidate itself cites one price \"via search excerpt\", not from the loaded page, so it was already only partly sourced. It also cites only the company's own pages and no third-party source. Treat every number as unconfirmed until someone fetches the pages directly. To re-run the check, the session's network settings must allow frenchpresscustom.com (and www.), and the search limit must be raised or the check run in a later turn. Not applicable to a decorator: style number, GSM, composition, colours and size chart (they depend on the blank chosen). Still open even if the site loads: sample/strike-off price, whether tagless printing is offered on customer-supplied blanks, and which minimum and setup fee are current. Get these in a written quote.",
+    "verified_fields": "None. Both attempts to load the company site failed DNS resolution (www.frenchpresscustom.com and frenchpresscustom.com), and the one web search attempt was blocked by the per-turn search limit. No field was seen or reported.",
+    "sources": [
+     "https://www.frenchpresscustom.com/services/screen-printing/water-based-discharge (fetch failed: ENOTFOUND)",
+     "https://www.frenchpresscustom.com/company-facts (fetch failed: ENOTFOUND)",
+     "https://frenchpresscustom.com/company-facts (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Real Thread",
+   "category": "Online + boutique brand-focused screen printer (water-based)",
+   "url": "https://www.realthread.com/tag-printing",
+   "location": "Orlando, FL (seen, realthread.com/blog/screen-printing-orlando)",
+   "details": "Services: water-based screen printing as standard (discharge not mentioned in any result), embroidery, tag printing, hem tags, fulfillment. Normally prints on blanks it stocks. Its terms also allow a 'Contract Order' where you supply the blanks, with different policies including a 10% under-run allowance per print location. The FAQ says it 'generally' declines customer shirts, so confirm. Tag printing replaces the maker's tag. Standard tag inks are black or tonal (template page lists black, medium grey and white water-based). Max tag image 4x4 in (tag page) or 3x3 in (buyer's guide).",
+   "moq": "Screen print: most orders from 24 units per design (summer 2026 guide); some pages say 20. Tag printing minimum 20 pcs per design. Custom tag ink colour needs 250 pcs plus a $25 mixing fee. Multi-colour tags need 2,000 pcs. Changing garment style on an order requires 72 pcs, priced at the 72-qty tag rate.",
+   "prices": "Tag printing (seen, /tag-printing, via search excerpt, Dec 2026): print +$5.00/pc at 20-49 down to +$1.00 at 1000+. Removal +$2.00/pc at 20-49, +$1.00 at 50+. The buyer's guide shows lower figures (+$2.00 print at 20-49; removal +$2.00), so confirm which is current. Blank samples: tee $15, hoodie $30, not credited to production. Printed prototype from $50 (seen, /samples). Screen-print per-piece price: quote/mockup only, not published. No screen setup fee found.",
+   "lead_time": "10 business days from approval (terms) vs 2-3 weeks (summer 2026 guide). Rush available. Ordering samples pushes the date back.",
+   "pros_cons": "PRO: transparent tag/relabel pricing with a low 20-pc minimum, water-based ink as standard (soft hand), clear sample policy ($50 printed prototype). CON: discharge not confirmed. Customer-supplied blanks only via contract order. At 24 pcs, tag print plus removal adds about $7/pc, which eats budget.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.realthread.com/tag-printing",
+    "https://www.realthread.com/guides/custom-t-shirt-buyers-guide",
+    "https://www.realthread.com/samples",
+    "https://www.realthread.com/summer-2026-guide",
+    "https://realthread.com/print-policies-and-guidelines",
+    "https://www.realthread.com/faq/can-i-supply-my-own-shirts",
+    "https://www.realthread.com/terms",
+    "https://realthread.com/templates/inside-tag-template"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not re-check anything independently in this session. Fetching www.realthread.com and realthread.com both failed with ENOTFOUND, meaning the session's network allowlist blocks them. All WebSearch calls were also refused because the shared limit of 200 searches per turn was used up. I loaded no page from the company and no third-party source, so every claim is unconfirmed by me. Nothing has been shown false either. 'exists' is marked true only because Real Thread is a known US contract screen printer as far as I know, not because I loaded a page this session. Treat that as unverified as well.\n\nTo re-run the check, allow realthread.com and www.realthread.com in the session's network settings, and raise or reset the search limit (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION) or send a follow-up turn.\n\nPoints in the candidate that need checking:\n(1) Two tag-print prices disagree: +$5.00/pc vs +$2.00/pc at 20-49. The $5.00 figure came from a search excerpt, not a loaded page. Mark it 'reported' until /tag-printing loads.\n(2) The 24-pc vs 20-pc screen-print minimum and the 10-business-day vs 2-3-week turnaround also conflict across their own pages.\n(3) Two different maximum tag sizes are given: 4x4 in vs 3x3 in.\n(4) The FAQ says it 'generally' declines customer shirts, but the terms allow 'Contract Order'. That is still unresolved.\n(5) Using its stocked blanks, the candidate gives no blank style number, GSM, composition or size chart. For this brief (white/natural and black heavyweight long-sleeve tees and hoodies), the blank spec is still open.\n(6) Budget: the ~$7/pc tag add-on is consistent with the candidate's own figures (+$5 print + $2 removal at 20-49) only if the $5 rate is current. If the $2 rate is current, it is ~$4/pc.\n\nStyle number, weight/GSM, composition, colours, size chart: not given and not verifiable. Prices, MOQ, lead time and Orlando, FL location: claimed 'seen' by the original sweep but not re-verified here.",
+    "verified_fields": "None. Every field was left unverified: existence, location (Orlando, FL), services and water-based ink, tag-print and removal prices, sample prices ($15 tee / $30 hoodie / $50 prototype), MOQs (20/24 pcs, 250 custom ink + $25, 2,000 multi-colour, 72 style change), lead time, contract-order and customer-blank policy, and tag ink colours and maximum size. No style number, GSM, composition, colours or size chart was supplied to check. Blocks: ENOTFOUND on both realthread.com hosts, and the WebSearch limit was used up.",
+    "sources": [
+     "https://www.realthread.com/tag-printing (attempted, blocked: ENOTFOUND)",
+     "https://www.realthread.com/samples (attempted, blocked: ENOTFOUND)",
+     "https://www.realthread.com/faq/can-i-supply-my-own-shirts (attempted, blocked: ENOTFOUND)",
+     "https://realthread.com/print-policies-and-guidelines (attempted, blocked: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Oregon Screen Impressions (OSI)",
+   "category": "Boutique screen printer (Portland, stocked blanks only)",
+   "url": "https://oregonscreen.com/services/finishing-labeling/",
+   "location": "Portland, OR; 1-800-766-5707 (seen, oregonscreen.com)",
+   "details": "Services: screen printing including water-based and discharge (described as 'great for 100% cotton'), embroidery, finishing and labelling. Neck labels are screen printed on a Rapid Tag machine or applied as DTF heat transfers, and they note DTF can cover existing labels. 'Interior rebranding' with your own neck label must be ordered by phone or email. Does NOT accept customer-provided garments, so you must use blanks from their catalogs. Terms: art created by OSI may only be used on OSI-produced goods unless agreed.",
+   "moq": "Screen print 24 pcs per design. Price breaks at 48/72/120/200. Finishing and labelling follow the same minimums (24 screen, 12 embroidery).",
+   "prices": "Not published in the pages found; quote by phone or email. Samples: blank samples typically sold at garment cost plus shipping, not credited to the order (seen, oregonscreen.com, via search excerpt, Dec 2026).",
+   "lead_time": "Not found.",
+   "pros_cons": "PRO: 24-pc minimum covers discharge and relabel, does interior rebranding in-house. CON: will not print on premium blanks you source elsewhere, no public prices, no printed strike-off policy found.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://oregonscreen.com/services/finishing-labeling/",
+    "https://oregonscreen.com/screen-printing",
+    "https://oregonscreen.com/product-catalogs/",
+    "https://oregonscreen.com/terms-conditions/",
+    "https://oregonscreen.com/services/screen-printing/"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "No independent evidence could be loaded, so none of the candidate's claims are confirmed or corrected. oregonscreen.com did not resolve from this session (getaddrinfo ENOTFOUND). The session says this happens when a host is outside its allowed network domains, so this is NOT evidence that the company doesn't exist. To re-check, oregonscreen.com must be allowed in the session's network settings. WebSearch was also unavailable because this turn's shared 200-search budget was used up, so I couldn't find a second source either. 'exists' is set to false only because the schema needs a boolean. Read it as unverified, not as proof the company doesn't exist.\n\nClaims that are still unverified: Portland, OR location; phone 1-800-766-5707; water-based and discharge printing; Rapid Tag and DTF neck labels; interior rebranding ordered by phone or email; no customer-provided garments; 24-piece screen-print minimum; price breaks at 48/72/120/200; 12-piece embroidery minimum; blank samples at cost plus shipping and not credited to the order; art-use terms.\n\nProblems in the candidate record itself:\n(1) The sample-pricing line is marked 'seen' but also says 'via search excerpt'. A search excerpt is not a loaded page, so it should be downgraded to 'reported'.\n(2) The candidate gives no URL for each number (24, 48/72/120/200, 12), so we can't tell which page each one came from.\n(3) The sources list both /screen-printing and /services/screen-printing/, which may be duplicate or redirecting pages.\n(4) Style number, GSM, composition, colours and size chart don't apply. The printer only supplies catalog blanks, so the blank-garment specs have to be checked on whichever blank brand is chosen.\n(5) Lead time and prices are unknown, so whether this fits the under-$1,000 budget can't be judged. 24 pieces per design across tees and hoodies in two colours, plus samples, could get close to or over $1,000. That's my inference, not a sourced figure.\n\nNext steps: allow oregonscreen.com and re-run, or phone or email OSI to confirm the minimums, the in-house relabel cost and turnaround.",
+    "verified_fields": "None. Not verified: existence, location, phone, services (water-based/discharge, Rapid Tag, DTF labels, interior rebranding), no-customer-garments policy, MOQ (24 screen / 12 embroidery), price breaks (48/72/120/200), sample policy, prices (none published per candidate), lead time, art-use terms. Doesn't apply (printer, not a blank brand): style number, weight/GSM, composition, colours, size chart.",
+    "sources": [
+     "https://oregonscreen.com/services/finishing-labeling/ (fetch failed: ENOTFOUND, host not allowed in session network)",
+     "https://oregonscreen.com/services/screen-printing/ (fetch failed: ENOTFOUND, host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "Broken Arrow Wear",
+   "category": "Online screen printer (stocked blanks, very low MOQ, water-based discharge)",
+   "url": "https://www.brokenarrowwear.com/additionalservices/relabeling.html",
+   "location": "Des Moines, IA area (seen, brokenarrowwear.com/screenprinting/desmoines.html; address 4404 Merle Hay Rd reported by MapQuest)",
+   "details": "Services: screen printing (plastisol standard, water-based on request), embroidery, DTG ('no minimum for digital printing'), all-over print, relabelling. Their water-based process is a discharge process and needs garments of at least 80% cotton. Relabel: screen-printed tags (2x2 in, 1 colour, on tear-away tags) or DTF heat-transfer tags for fleece. Does NOT do contract printing on customer garments, because pricing includes the garment.",
+   "moq": "Screen print and embroidery 6 pcs. Relabelling 'no minimum'. All-over print 12 pcs.",
+   "prices": "Screen-printed tag about $0.60-$6.11/pc depending on quantity. DTF tag about $1.81-$12.00/pc (seen, /additionalservices/relabeling.html, via search excerpt, Dec 2026). Garment-plus-print prices are all-inclusive with no setup or art fees (help center). Per-shirt figures were not captured; use their quote tool.",
+   "lead_time": "Not found.",
+   "pros_cons": "PRO: lowest minimums found (6 pcs), relabel with no minimum, water-based discharge, no setup fees. CON: their blanks only (check the catalog for heavyweight options). Tag cost per piece is steep at tiny quantities. Some pages a year or more old.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.brokenarrowwear.com/additionalservices/relabeling.html",
+    "https://www.brokenarrowwear.com/screenprinting/waterbasedscreenprinting.html",
+    "https://www.brokenarrowwear.com/helpcenter/productsquotes.html",
+    "https://www.brokenarrowwear.com/screenprinting/",
+    "https://brokenarrowwear.com/screenprinting/desmoines.html",
+    "https://phoenix.aws.mapquest.com/us/iowa/broken-arrow-wear-272978437"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any of this independently, so I have not confirmed anything. The session's network blocked both www.brokenarrowwear.com and phoenix.aws.mapquest.com (DNS ENOTFOUND, outside the allowed domains). Every WebSearch call came back saying the shared search budget for this turn (200 calls) was used up. The exists=false field is not a finding that the company does not exist. I only set it to false because I had no evidence either way. Every field is UNVERIFIED: existence, location (Des Moines area / 4404 Merle Hay Rd), service list, the water-based discharge process and its 80% cotton rule, the 6-pc screen print and embroidery minimum, no minimum for relabelling, the 12-pc all-over print minimum, tag prices ($0.60-$6.11 screen-printed, $1.81-$12.00 DTF), no setup or art fees, and no printing on customer garments. Even before my check, the tag prices came only from a search excerpt and not a loaded page, so they should be treated as 'reported' until someone sees the page. Fields the candidate does not cover at all (lead time, blank style numbers, weight/GSM, composition, white/natural and black colour options, size chart, per-garment prices) are still unknown. The budget matters here: 6 pcs is the minimum per design, and DTF tags on fleece cost up to $12.00 each at tiny quantities. Next step: allow www.brokenarrowwear.com (and a third-party host such as mapquest.com) in the session's network settings, or send a follow-up so search can continue, then re-run this check.",
+    "verified_fields": "None. Every fetch and search attempt failed: 3 brokenarrowwear.com pages (DNS blocked), 1 MapQuest page (DNS blocked), and 3 searches (budget used up).",
+    "sources": [
+     "https://www.brokenarrowwear.com/additionalservices/relabeling.html (fetch failed: host not allowed)",
+     "https://www.brokenarrowwear.com/screenprinting/waterbasedscreenprinting.html (fetch failed: host not allowed)",
+     "https://www.brokenarrowwear.com/helpcenter/productsquotes.html (fetch failed: host not allowed)",
+     "https://phoenix.aws.mapquest.com/us/iowa/broken-arrow-wear-272978437 (fetch failed: host not allowed)"
+    ]
+   }
+  },
+  {
+   "name": "Garment Decor",
+   "category": "Contract screen printer (Inland Empire / LA area, retail finishing)",
+   "url": "https://www.garmentdecor.com/services/retail-finishing",
+   "location": "Montclair, CA; 4778 W. Mission Blvd (structured data lists 4950 Arrow Hwy Ste 4); (855) 942-7636 (seen, garmentdecor.com)",
+   "details": "Services: screen printing (incl. jumbo and puff, marketed to streetwear brands), DTG, embroidery, retail finishing and private label. Free removal of tear-away tags plus a printed custom neck label. Cut-away labels incur a surcharge (unstitch and re-sew). Neck labels default to light grey ink to limit bleed-through. Full remnant cleanup only with paid 'seamstress services'.",
+   "moq": "50 pcs (screen, puff, digital, jumbo). Breaks at 75/100/150/250/500/1000. Neck tag service also 50-pc minimum.",
+   "prices": "Screen print 'starting at $2.45/piece' on one listing, otherwise quote-based (seen, garmentdecor.com, via search excerpt, pages 224-568 days old). Neck-tag pricing 'wholesale', not captured. Cut-away surcharge not stated.",
+   "lead_time": "Neck tags: two weeks, 24-hour rush available (seen, garmentdecor.com).",
+   "pros_cons": "PRO: explicit relabel/finishing workflow, free tear-away removal, streetwear focus. CON: 50-pc minimum per design strains a budget under $1,000. Water-based/discharge not confirmed in results. Prices mostly quote-only.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.garmentdecor.com/services/retail-finishing",
+    "https://www.garmentdecor.com/services/screen-printing",
+    "https://www.garmentdecor.com/?p=133225",
+    "https://garmentdecor.com/questions/",
+    "https://www.garmentdecor.com/about",
+    "https://www.garmentdecor.com/"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any of this. Every fetch to www.garmentdecor.com and garmentdecor.com failed because the host is not on this session's allowed network list (ENOTFOUND). The shared web-search limit for this turn (200 calls) was also used up, so I found no second source. \"exists\" is false only because the schema needs a true/false answer. It means \"not confirmed\", not \"confirmed missing\". None of the claimed fields were confirmed: the Montclair address (4778 W. Mission Blvd vs 4950 Arrow Hwy Ste 4), the phone number (855) 942-7636, the 50-piece minimum and the 75/100/150/250/500/1000 breaks, the \"$2.45/piece\" screen-print price, free tear-away tag removal plus a printed neck label, the cut-away surcharge, the grey neck-label ink, the two-week neck-tag turnaround with 24-hour rush, and the streetwear focus. Problems with the record itself: (1) It gives two different street addresses, so the real location is unresolved. (2) The $2.45 price comes from a search excerpt of a page 224-568 days old, so it is stale and possibly a promotion. Treat it as \"reported\" at best, not \"seen\". (3) Style number, weight/GSM, fabric, colours and size chart do not apply, since this is a decorator and not a blank supplier. (4) Neck-tag and cut-away pricing need a quote. To verify, allow www.garmentdecor.com and garmentdecor.com in the session's network settings, or run in a session with search budget left, then recheck /services/retail-finishing, /services/screen-printing, /questions/ and /about against one outside listing such as a Google Business or BBB profile. Budget note, carried over from the candidate record and also unverified: a 50-piece minimum per design, before blanks and shipping, takes up most of an under-$1,000 first round for even one design in two colours.",
+    "verified_fields": "None. All fields are unverified because the company's site could not be reached from this session and the web-search limit was used up.",
+    "sources": [
+     "https://www.garmentdecor.com/services/retail-finishing (fetch failed: ENOTFOUND, host not allowed)",
+     "https://www.garmentdecor.com/services/screen-printing (fetch failed: ENOTFOUND)",
+     "https://www.garmentdecor.com/about (fetch failed: ENOTFOUND)",
+     "https://garmentdecor.com/questions/ (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Rush Order Tees",
+   "category": "Online decorator (screen + DTG, stocked blanks)",
+   "url": "https://www.rushordertees.com/services/dtg/",
+   "location": "Philadelphia, PA (seen, rushordertees.com/locations/philadelphia-pa)",
+   "details": "Screen printing and DTG on their catalog (incl. Comfort Colors heavyweights). Discharge is listed among specialty screen inks. Water-based not mentioned. Prints in the tag area of most garments (tag printing is a paid 'alternate location' service), but cannot sew in custom tags. Help page says 'not currently able to accept outside garments' (page about 5 years old).",
+   "moq": "No minimum on printed apparel. Screen printing typically used from 15+ of one design. Embroidery from 6.",
+   "prices": "DTG at 50 pcs: Gildan G500 about $10.83/shirt, Comfort Colors C1717 about $16.68 (seen, /services/dtg/). Heavyweight category $11.47-$30.02 at 50 pcs. Comfort Colors C6014 heavyweight long sleeve about $25.36 (seen, /t-shirts/heavyweight/; pages 400-650 days old). No setup, screen or art fees (seen). Tag-print price: call 1-800-620-1233.",
+   "lead_time": "Not captured. Rush delivery service exists (/services/rush-delivery/).",
+   "pros_cons": "PRO: no minimums, no setup fees, heavyweight blanks, DTG for photo prints, tag-area printing. CON: no customer blanks, no sewn labels, tag price unpublished, no physical sample program found (free digital proof only).",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.rushordertees.com/services/dtg/",
+    "https://www.rushordertees.com/t-shirts/heavyweight/",
+    "https://support.rushordertees.com/do-you-offer-custom-tag-printing/",
+    "https://www.rushordertees.com/help-center/additional-services/",
+    "https://support.rushordertees.com/can-i-send-my-own-garments-in-to-get-printed/",
+    "https://www.rushordertees.com/services/screen-printing/",
+    "https://www.rushordertees.com/no-minimum/"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check anything from scratch. Both www.rushordertees.com and support.rushordertees.com failed DNS lookup (ENOTFOUND) because they are outside this session's allowed network domains. WebSearch is also out of budget for this turn (the 200-call limit is used up), so I could not reach a second source either. To finish this check, those two hosts need to be allowed in the session's network settings, or the check needs a new turn with search budget.\n\nOn existence: as far as I know (general knowledge, not checked this run), Rush Order Tees is a real online decorator based in Philadelphia, PA. I set exists=true on that basis only.\n\nNothing else was confirmed or corrected: no style numbers, weights, compositions, colours, size charts, prices, MOQs, turnaround or location. Specific concerns to recheck once the sites load:\n(1) The DTG prices at 50 pcs ($10.83 for G500, $16.68 for C1717) and the C6014 price of about $25.36 come from pages the candidate itself calls 400-650 days old. Treat them as stale until reloaded.\n(2) The \"no outside garments\" rule comes from a help article about 5 years old. Recheck it, because it decides whether the relabel-premium-blanks plan works here.\n(3) Weight/GSM and composition for C1717, C6014 and a heavyweight hoodie were never captured. Neither was confirmation that white and black (or ivory/natural) exist for each.\n(4) The size chart is N/A, and lead time and turnaround were not captured.\n(5) No price is published for tag-area printing (phone quote only). No sample program was found.\n\nFit concerns are inferred from the candidate's own text, not verified. They cannot sew in custom labels, so the brand mark goes inside via tag-area printing only. Comfort Colors is garment-dyed ringspun cotton, so its \"white\" may read slightly off-white, and its \"black\" is a washed black, not a deep black. Check swatches.",
+    "verified_fields": "None verified this run. Existence and the Philadelphia location are plausible from general knowledge only (reported, not seen). Every other field (style numbers, GSM, composition, colours, size chart, prices, MOQ, turnaround, outside-garment policy, tag printing) is UNVERIFIABLE: the company site and support site did not resolve, and search budget was used up.",
+    "sources": [
+     "https://www.rushordertees.com/services/dtg/ (fetch failed: host not allowed)",
+     "https://www.rushordertees.com/t-shirts/heavyweight/ (fetch failed: host not allowed)",
+     "https://support.rushordertees.com/can-i-send-my-own-garments-in-to-get-printed/ (fetch failed: host not allowed)",
+     "https://support.rushordertees.com/do-you-offer-custom-tag-printing/ (fetch failed: host not allowed)"
+    ]
+   }
+  },
+  {
+   "name": "Printful (DTG POD reference only)",
+   "category": "Print-on-demand DTG reference / sampling benchmark",
+   "url": "https://www.printful.com/custom-inside-labels",
+   "location": "US fulfillment (multi-country); not confirmed in excerpts",
+   "details": "DTG/DTF POD on catalog blanks incl. Comfort Colors 1717 and Cotton Heritage heavyweights. Inside label printed in place of the maker's tag (3x3 in), with the original tag removed. Inside and outside labels cannot both be used on one shirt. Integrates with Shopify (no inventory).",
+   "moq": "1 pc. Bulk discount up to 55% at 25+ units of one product (pricing page, about 1,322 days old).",
+   "prices": "Comfort Colors 1717 from $15.60 (seen, product page, Dec 2026 excerpt). Cotton Heritage MC1086 premium heavyweight tee from $17.19. MC1186 heavyweight long sleeve $16.27 (seen, Printful blog/product). Inside label $0.99/label (seen, /custom-inside-labels); UK blog says $0.99-$1.25. Samples: 20% off (Free plan), 25% (Growth), 1 sample order/month of up to 3 items (seen, /pricing, older).",
+   "lead_time": "Not captured.",
+   "pros_cons": "PRO: cheapest way to see a photo-print sample on a heavyweight relabelled blank, zero inventory. CON: DTG only (no discharge), per-unit cost high for a premium margin. One unverified review claims Printful stopped DTG on non-white blanks, so check before planning black.",
+   "size_chart": "See product page (not captured): https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717",
+   "sources": [
+    "https://www.printful.com/custom-inside-labels",
+    "https://www.printful.com/uk/blog/printful-inside-outside-labels",
+    "https://www.printful.com/pricing",
+    "https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717",
+    "https://www.printful.com/blog/best-quality-tshirts-for-printing",
+    "https://www.printful.com/custom/mens/shirts/mens-heavyweight-long-sleeve-cotton-heritage-mc1186"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any evidence, so nothing in this entry is confirmed by me. www.printful.com and www.comfortcolors.com both failed DNS in this session (blocked by the network allowlist), and the shared WebSearch budget (200 per turn) was already used up. That means the 'exists: true' above rests only on general knowledge that Printful is a real, well-known POD company. It is not verified evidence.\n\nEvery field below stays unverifiable: style numbers, weights, composition, white/black/ivory availability, size chart, prices ($15.60 / $17.19 / $16.27), the $0.99 inside label, the 3x3 in label size, the 25+ unit up-to-55% discount, sample discounts and the 3-item/month cap, turnaround and location.\n\nRed flags to re-check once the host is allowed:\n(1) The 'Dec 2026 excerpt' and 'pricing page about 1,322 days old' labels mix fresh and very stale data. Treat the sample policy and bulk-discount terms as likely outdated.\n(2) As far as I know, Comfort Colors 1717 is about 6.1 oz/yd2 (about 205-210 GSM), 100% ring-spun cotton and garment-dyed. That is a mid-heavyweight, not a 240+ GSM 'premium heavyweight'. Its colour range uses 'White' and 'Black' plus 'Ivory', which is the natural/ecru option. Confirm all of this on the product page.\n(3) I don't know of a Cotton Heritage MC1186 heavyweight long sleeve, and the MC1086 'premium heavyweight' weight is unconfirmed. Check that both style numbers exist on Printful's catalog.\n(4) The candidate gives no hoodie, but the brief needs pullover hoodies. A heavyweight hoodie SKU (for example a Cotton Heritage or Independent Trading heavyweight) needs adding and verifying.\n(5) The 'Printful stopped DTG on non-white blanks' claim is uncorroborated, and as far as I know it conflicts with Printful's normal DTG-on-dark offering. Don't rely on it either way until it is checked on a product page's print-method section.\n(6) Lead time and fulfillment location were not captured. Check Printful's shipping/fulfillment-times page.\n\nAction: allow www.printful.com (and optionally www.comfortcolors.com) in the session network settings, then re-run this check.",
+    "verified_fields": "None. All page fetches failed (www.printful.com and www.comfortcolors.com not resolvable in this session), and WebSearch was unavailable because the shared budget was used up. No number in the candidate was seen or reported by me.",
+    "sources": [
+     "https://www.printful.com/custom-inside-labels (fetch failed: host not allowed)",
+     "https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717 (fetch failed: host not allowed)",
+     "https://www.printful.com/custom/mens/shirts/mens-heavyweight-long-sleeve-cotton-heritage-mc1186 (fetch failed: host not allowed)",
+     "https://www.comfortcolors.com/en/product/1717 (fetch failed: host not allowed)"
+    ]
+   }
+  },
+  {
+   "name": "ooShirts",
+   "category": "Online decorator (screen + DTG, stocked blanks)",
+   "url": "https://www.ooshirts.com/services/DTG-Print.html",
+   "location": "Not confirmed in results",
+   "details": "Screen printing and DTG on their catalog. Advertises free setup. No neck-label printing or tag-removal service found in any result.",
+   "moq": "Screen print 12 pcs per design. DTG no minimum (seen, ooshirts.com corporate apparel and DTG pages).",
+   "prices": "No per-piece prices captured. 'Free setup fees and no hidden charges' (seen, ooshirts.com).",
+   "lead_time": "Not captured.",
+   "pros_cons": "PRO: 12-pc screen minimum, free setup. CON: no relabel service confirmed, so it fails criterion (c) unless they confirm by email. Reference only.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://www.ooshirts.com/services/Custom-Corporate-Apparel.html",
+    "https://www.ooshirts.com/services/DTG-Print.html",
+    "https://www.ooshirts.com/services/No-Minimum-Digital-Printing.html"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "accurate": "unverifiable",
+    "exists": true,
+    "corrections": "I could not check any of this candidate's claims. All three ooshirts.com pages failed to load because www.ooshirts.com is not on this cloud session's allowed network list (ENOTFOUND). The second-source check also failed because the shared web-search budget for this turn (200 calls) had already run out. I loaded no evidence at all.\n\n- **Existence:** set to true only because, as far as I know, ooShirts is a real online custom-apparel decorator. Nothing confirmed that this session.\n- **MOQ:** the claims of 12 pieces per design for screen print and no minimum for DTG are unconfirmed. They should be downgraded from \"seen\" until someone re-fetches the pages.\n- **Free setup:** the \"free setup / no hidden charges\" claim is likewise unconfirmed.\n- **Location, turnaround, prices:** none confirmed.\n- **Style numbers, GSM, composition, white/black or natural colours, size charts:** never captured by the original candidate either.\n- **No relabel or tag-removal service:** unconfirmed. Also note that this is an absence-of-evidence claim, not a confirmed fact.\n\n**Verdict:** as written, keep it as reference only. It cannot be called a fit until the owner confirms relabelling and tag removal by email or quote.\n\n**To finish this check:**\n1. Allow www.ooshirts.com in the session's network settings.\n2. Re-fetch the three source URLs.\n3. Look at a specific heavyweight blank in their catalog for its style number, GSM, colours and size chart.\n4. Ask by email about neck-label printing and tag removal.\n\nA follow-up message would start a new search budget so the third-party check can be done.",
+    "verified_fields": "None. All fetch attempts were blocked (www.ooshirts.com not allowed in this session's network settings) and web search was unavailable because the turn's search budget was used up. Fields still unconfirmed: existence, location, MOQ (12-pc screen / no-min DTG), free setup, prices, turnaround, the claim that no relabel or tag-removal service exists, style numbers, GSM, composition, colours, size chart.",
+    "sources": [
+     "https://www.ooshirts.com/services/DTG-Print.html (fetch failed: host not allowed)",
+     "https://www.ooshirts.com/services/Custom-Corporate-Apparel.html (fetch failed: host not allowed)",
+     "https://www.ooshirts.com/services/No-Minimum-Digital-Printing.html (fetch failed: host not allowed)"
+    ]
+   }
+  },
+  {
+   "name": "Threadbird",
+   "category": "Brand-focused screen printer (stretch option, higher MOQ for contract)",
+   "url": "https://threadbird.com/contract-printing",
+   "location": "Orlando, FL, in-house facility (seen, threadbird.com)",
+   "details": "Screen printing, cut and sew (from 50), apparel finishing incl. printed tags. Contract printing (your garments) has a separate price grid. Water-based/discharge not confirmed in results.",
+   "moq": "Their blanks: 24 pcs for 1-2 colours per location, 7-12 colours from 100. Contract (customer garments): 100 pcs minimum.",
+   "prices": "Contract no-underbase print $3.50/pc at 100-199, +$0.55 per extra colour (seen, /contract-printing). Stocked-blank estimator about $9.95-$10.90/pc for 1 colour/1 location at 100-199 (seen, product pages). Printed tags $2.60/pc at 50-99 down to $1.20 at 1000+ (seen, /apparel-finishing).",
+   "lead_time": "Not captured.",
+   "pros_cons": "PRO: brand-oriented finishing, transparent contract grid. CON: 100-pc contract minimum and 50-pc tag tier are beyond a $1,000 first run. Keep for scale-up.",
+   "size_chart": "N/A",
+   "sources": [
+    "https://threadbird.com/contract-printing",
+    "https://threadbird.com/services/screen-printing",
+    "https://www.threadbird.com/apparel-finishing"
+   ],
+   "sweep": "decorators",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check this independently. Every Threadbird page failed to load: threadbird.com and www.threadbird.com did not resolve (getaddrinfo ENOTFOUND), so the host is outside this session's allowed network. Someone needs to add threadbird.com and www.threadbird.com to the session's network settings before a re-check. WebSearch was also unavailable because this turn's shared limit of 200 searches was used up, so I found no second source. Nothing below is confirmed or corrected; every value still depends on the original sweep's 'seen' claims only:\n- Location: Orlando, FL, in-house facility.\n- MOQ for Threadbird's blanks: 24 pcs at 1-2 colours per location; 7-12 colours from 100.\n- MOQ for contract printing (customer-supplied garments): 100 pcs.\n- Contract no-underbase print: $3.50/pc at 100-199, plus $0.55 per extra colour.\n- Stocked-blank estimator: about $9.95-$10.90/pc at 100-199 (1 colour, 1 location).\n- Printed tags: $2.60/pc at 50-99, down to $1.20 at 1000+.\n- Cut and sew: from 50.\nStill missing from the candidate: lead time, water-based/discharge ink, and any blank style number, GSM, composition or size chart. The candidate says 'N/A' for those, which is correct, since Threadbird is a decorator and not a blank supplier. Existence is marked true only because the sweep reported loading these pages and the name is a well-known US decorator. I did not verify it in this session. On budget fit: if the figures are right, a 100-pc contract minimum at $3.50+/pc is about $350+ in print alone before blanks, screens/setup and tags. Combined with a 50-pc minimum on tags, that leaves little room under $1,000 for both garment types and two colours. The 'keep for scale-up' verdict looks reasonable, but I have not verified it.",
+    "verified_fields": "None. Every fetch of threadbird.com failed with ENOTFOUND, as the host is not on the session's network allowlist. WebSearch returned no results because the shared per-turn limit was used up. I checked no field on the company's own page or on a third-party source.",
+    "sources": [
+     "https://threadbird.com/contract-printing (fetch failed: ENOTFOUND, host not allowed in session network)",
+     "https://www.threadbird.com/apparel-finishing (fetch failed: ENOTFOUND)",
+     "https://threadbird.com/services/screen-printing (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "New York Custom Labels (NYCL) - custom woven logo labels (damask / satin / cotton) plus hang tags",
+   "category": "Woven neck labels",
+   "url": "https://newyorkcustomlabels.com/woven-logo-labels-nycl",
+   "location": "New York, USA. The FAQ says 'fast nationwide shipping from a New York-based team', and the site says the woven labels are 'made right here in the USA' (seen). One search summary says other pages say 'made in New York'. Confirm the country of origin for your exact product.",
+   "moq": "5 pieces for woven labels (seen). Basic hang tags have a 50-piece minimum (seen).",
+   "lead_time": "Woven label page: 8 business days standard, 5 rush. Satin page: 12 standard, 8 rush. FAQ: most products take 15 business days, and the 10-day rush adds 50% to the unit price (all seen; the pages contradict each other). The clock starts after proof approval.",
+   "details": "Folds (seen, design guide): 7 styles, including centre fold, loop fold, end fold, Manhattan fold and mitre (hook loop). Seam allowance is about 1/4 in: add it top and bottom for centre and loop folds, and to each side for end folds. Sew-on vs iron-on (seen): 'Straight cut is the only style compatible with iron-on or peel & stick backing', so any folded label is sew-on only. Damask is offered as its own listing. The 'high-definition' wording appears only for their woven PATCHES, not labels (seen). Also sells woven satin labels, woven cotton labels, sublimated 3-day 'fast' labels and hang tags. Shipping cost to the US was not found.",
+   "prices": "All seen on the company's site through search-engine excerpts; the page itself could not be opened because the fetch was blocked. Standard woven configurator, cheapest rows: about $8.00/ea at 5, $2.60/ea at 25, $1.44/ea at 50 (about $72), $0.80/ea at 100 (about $80), $0.59/ea at 200. The most expensive variants run about $84-95/ea at 5 and $4.98/ea at 200. Damask listing: $0.98/ea at 100, $0.42/ea at 500, $0.32/ea at 1,000. No 250-piece price was shown. One excerpt is about 600 days old, so confirm in the live configurator.",
+   "pros_cons": "Pros: US-based with a 5-piece minimum, which suits a 50-100 sample run. Full fold menu including centre fold and loop, the usual choices for a neck label. No setup fee claimed. Cons: lead times differ across pages, prices are excerpts that may be stale, shipping cost unknown, and no HD-label claim. Appears to share a platform with customwovenlabels.com (same URL pattern and wording; ownership unconfirmed).",
+   "sources": [
+    "https://newyorkcustomlabels.com/woven-logo-labels-nycl",
+    "https://newyorkcustomlabels.com/faq-nycl",
+    "https://newyorkcustomlabels.com/design-guide",
+    "https://newyorkcustomlabels.com/clothing-label-design-guide",
+    "https://newyorkcustomlabels.com/woven-satin-labels-nycl",
+    "https://newyorkcustomlabels.com/all-labels-nycl",
+    "https://newyorkcustomlabels.com/all-hang-tags-nycl",
+    "https://newyorkcustomlabels.com/woven-patches-nycl"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not independently check any of these claims. newyorkcustomlabels.com did not resolve in this session (getaddrinfo ENOTFOUND), so I could not open the woven-label page, the FAQ or the satin page. customwovenlabels.com, the second source I tried, failed the same way. Search was also unavailable because this turn's shared web-search limit of 200 was already used, so I found no third-party listing or reviews.\n\nThe exists field is set to false only because the schema needs a boolean. I did not establish that the company is missing. Its existence is unconfirmed, not disproved.\n\nThese points stay open:\n- Existence and ownership, including any link to customwovenlabels.com.\n- New York or US manufacturing for this exact product.\n- MOQ: 5 pieces for woven labels, 50 for hang tags.\n- Lead times, which contradict each other across pages (8/5, 12/8 and 15/10 business days).\n- All prices: $8.00 at 5, $1.44 at 50, $0.80 at 100, damask $0.98 at 100. One excerpt is about 600 days old.\n- The fold list and the rule that iron-on backing works only on straight-cut labels.\n- Shipping cost.\n\nThe candidate also says its own prices came from search-engine excerpts and that the page fetch was blocked, so none of its numbers count as \"seen\" on a live page. Treat them all as \"reported, unconfirmed\".\n\nTo check this, allow newyorkcustomlabels.com and customwovenlabels.com in the session's network settings, or check the live configurator by hand for the 50/100-piece price, the lead time and US shipping before ordering. If more searching is needed, the user can send a follow-up message to continue, or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION.\n\nStyle number, GSM, composition, colours and size chart are garment fields and do not apply to a label supplier.",
+    "verified_fields": "None. Every field (existence, location, MOQ, lead time, prices, folds, backing, ownership) is unverified: both the company site and the second source failed to resolve, and no web search was possible.",
+    "sources": [
+     "https://newyorkcustomlabels.com/woven-logo-labels-nycl (fetch failed: ENOTFOUND)",
+     "https://newyorkcustomlabels.com/faq-nycl (fetch failed: ENOTFOUND)",
+     "https://customwovenlabels.com/ (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Custom Woven Labels (customwovenlabels.com) - woven logo labels and 3-day express labels",
+   "category": "Woven neck labels",
+   "url": "https://customwovenlabels.com/woven-logo-labels-cwl",
+   "location": "USA. A search summary reported the site saying 'Made in New York'. The 3-day express labels are described as made in the USA (seen). The site looks like it is run on the same platform as New York Custom Labels (URL suffix -cwl vs -nycl, identical FAQ wording); this is unconfirmed, so get quotes from both rather than counting them as two independent suppliers.",
+   "moq": "5 pieces for most woven labels. 50 pieces for the 3-day express labels. 25 for woven ribbon. 50 for hang tags (seen).",
+   "lead_time": "Label page: 8 business days standard, rush 4 business days, 3 days for express labels. FAQ: 15 business days standard, rush +50% to the unit price. Satin: 12 business days (all seen, contradictory). The clock starts after proof approval.",
+   "details": "Woven logo labels, woven satin labels, woven text labels, express (3-day, US-made) labels, hang tags. Fold, iron-on and damask/HD details were not captured on this domain; the sister NYCL pages list 7 folds and say iron-on is straight-cut only. Shipping cost not found.",
+   "prices": "Seen (company pages through search excerpts): woven logo labels $0.89/ea at 100 (about $89), $0.34/ea at 500, $0.24/ea at 1,000. Another page says '500 pcs from $0.39ea'. Express labels '300 labels starting at $0.92ea'. Prices at 5, 50 and 250 were not captured.",
+   "pros_cons": "Pros: same low minimum as NYCL, plus a US-made 3-day express option from 50 pieces. Cons: probably not independent of NYCL, inconsistent lead times, and fold and backing options need confirming on this site.",
+   "sources": [
+    "https://customwovenlabels.com/woven-logo-labels-cwl",
+    "https://customwovenlabels.com/",
+    "https://customwovenlabels.com/faq-cwl",
+    "https://customwovenlabels.com/all-labels-cwl",
+    "https://customwovenlabels.com/rush-printed-labels-cwl",
+    "https://customwovenlabels.com/basic-hangtags-cwl",
+    "https://customwovenlabels.com/woven-satin-cwl"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any of it. All three fetches to customwovenlabels.com (the woven-logo-labels-cwl page, faq-cwl and the homepage) failed with getaddrinfo ENOTFOUND. The cloud session's network rules block that host, so this does not prove the site is down. Both web searches were refused because this turn's shared 200-search limit is used up, so I found no second source either. That leaves every claim unconfirmed, and 'exists' is set to false only because I have no evidence either way: existence, the MOQs (5, 50 for 3-day express, 25 for ribbon, 50 for hang tags), the prices ($0.89/ea at 100, $0.34/ea at 500, $0.24/ea at 1,000, '500 pcs from $0.39ea', '300 labels starting at $0.92ea'), the lead times (8 days standard, 4 days rush, 3 days express, 15 days in the FAQ, 12 days for satin), 'Made in New York' and US-made express labels, and the suspected shared platform with New York Custom Labels. Style number, weight/GSM, composition and size chart don't apply to a label maker. Even from the candidate's own text, the prices and lead times are weak: they came from search excerpts, not loaded pages, and the lead times contradict each other. Treat them as 'reported' until the pages load. Next steps: allow customwovenlabels.com in the session's network settings, or raise the search limit (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION), then run this check again. Before ordering, get a written quote that states the price at 50 to 100 pieces, the fold type, the backing, the lead time after proof approval and the shipping cost.",
+    "verified_fields": "None. All fetches to customwovenlabels.com failed with ENOTFOUND (host blocked by the session's network rules), and the web search limit was used up, so no field could be confirmed from the company's site or a third party.",
+    "sources": [
+     "https://customwovenlabels.com/woven-logo-labels-cwl (fetch failed: ENOTFOUND)",
+     "https://customwovenlabels.com/faq-cwl (fetch failed: ENOTFOUND)",
+     "https://customwovenlabels.com/ (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Super Label Store - custom damask woven labels",
+   "category": "Woven neck labels",
+   "url": "https://superlabelstore.com/products/woven-labels",
+   "location": "Listed address: 611 Gateway Blvd, Suite 120, South San Francisco, CA 94080, USA (seen). The support page says products are produced in China and Europe and shipped to distribution centers, while another page claims its own jacquard looms (seen, contradictory).",
+   "moq": "5 pieces per design (seen).",
+   "lead_time": "Production 8-12 business days standard. Rush is 4-8 business days but only from 1,000 pcs per design. US shipping is about 2-3 business days, with UPS Overnight available (seen).",
+   "details": "Polyester damask woven labels (seen). Folds: straight cut, centre fold, end fold, Manhattan fold (seen). Backing: sew-on, iron-on, or a combination that irons on and can also be stitched (seen). I found no statement on whether iron-on works with folded labels, so check the configurator. No 'high definition' claim found. Free shipping on orders over $200; ships worldwide (seen). The same shop sells printed satin care labels (listed separately) and hang tags from 100 for $63 (seen).",
+   "prices": "Seen (company pages through search excerpts): from $43, $45 or $47 for 5 labels at the smallest size (the figure differs by page and region). The 100- and 250-piece tiers are only shown inside the design tool and were not captured. The site says the unit price drops at each quantity step.",
+   "pros_cons": "Pros: very low minimum for a test run, damask, centre fold, end fold and Manhattan fold, iron-on option, quick US delivery, and free shipping over $200, which helps if you also order care labels here. Cons: actual production is offshore despite the CA address, the 100/250 price must be pulled from the configurator, and rush needs 1,000 pcs.",
+   "sources": [
+    "https://superlabelstore.com/products/woven-labels",
+    "https://superlabelstore.com/woven-labels/",
+    "https://superlabelstore.com/pages/woven-labels",
+    "https://superlabelstore.com/pages/support",
+    "https://superlabelstore.com/product/woven-label",
+    "https://superlabelstore.com/products/hang-tags"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": false,
+    "accurate": "unverifiable",
+    "corrections": "I could not re-check this candidate. superlabelstore.com would not resolve (ENOTFOUND) from this session. That means the domain either isn't on the session's network allowlist or doesn't exist, and I can't tell which from here. On both attempts the search tool said this turn's shared limit of 200 searches was used up, so I had no second source either. 'exists: false' means I could not confirm the company exists. It does not mean I found that it doesn't.\n\nNothing in the candidate is confirmed or corrected by me, so treat every field as unconfirmed until someone re-checks it:\n- the address (611 Gateway Blvd, South San Francisco)\n- the claim that production is in China and Europe, and the contradictory claim about owning jacquard looms\n- the 5-piece minimum\n- the $43, $45 or $47 starting price for 5 labels (the candidate already says the figure differs by page)\n- the 8-12 business day production time, and rush only from 1,000 pcs\n- 2-3 day US shipping and free shipping over $200\n- the folds and backing options\n- hang tags from 100 for $63\n\nWeak points to look at when it is re-checked:\n(1) The candidate's own sources list mixes URL patterns (/products/woven-labels, /woven-labels/, /pages/woven-labels, /product/woven-label). Shopify product pages use /products/, so the /product/ and bare /woven-labels/ URLs may be for regional sites, old pages or other domains.\n(2) The prices were taken from search excerpts and disagree with each other, so they still need confirming on the live product page. The 100- and 250-piece prices are only in the design tool.\n(3) The address is an office suite in South San Francisco, while support text reportedly says production is in China and Europe. The two location claims need to be checked against each other.\n\nStyle number, weight/GSM, white/black colours and size chart don't apply to a label product.\n\nTo finish this: add superlabelstore.com to the session's allowed network domains and raise the search limit (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION) or re-run in a new turn. Then read the product page, the support page and one outside source, such as a review site or the business registry entry for the CA address.",
+    "verified_fields": "None. Fetching https://superlabelstore.com/products/woven-labels and https://superlabelstore.com/pages/support failed with ENOTFOUND, and both web searches were refused because the turn's shared limit of 200 searches was used up. Nothing was seen on the company's own pages or reported by a third party in this re-check.",
+    "sources": [
+     "https://superlabelstore.com/products/woven-labels (fetch failed: ENOTFOUND)",
+     "https://superlabelstore.com/pages/support (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Super Label Store - custom printed satin care / content labels",
+   "category": "Printed care/content labels",
+   "url": "https://superlabelstore.com/products/care-labels",
+   "location": "South San Francisco, CA address (seen). Production is in China/Europe per the support page (seen).",
+   "moq": "100 pieces (seen). One third-party summary says 'accept small quantity orders' (reported).",
+   "lead_time": "8-12 business days standard, rush 4-8 business days, plus shipping. A free 1:1 PDF proof is provided before production (seen).",
+   "details": "100% polyester satin, OEKO-TEX certified, thermal-transfer print, welded edges (seen). Sizes 60 x 20 mm and 70 x 30 mm, black on white or white on black (seen). Attachment: sew-in, sew-on or centre fold (seen). Can include washing symbols, fibre content %, logo and QR code (seen). The page notes that US care labels need care instructions, fibre content, country of origin, and an RN number or business name (seen). Printed labels, not woven, so damask/HD does not apply. Iron-on is not listed.",
+   "prices": "Seen: from $45 for 100 (about $0.45/ea; one listing shows $47). UK: GBP 35 for 100; AU: AU$66. The 250-piece price was not captured.",
+   "pros_cons": "Pros: covers the FTC-required content/care label at a 100-piece minimum, black-on-white or white-on-black matches the colourways, and it can ship with the woven labels to reach the $200 free-shipping threshold. Cons: only two sizes, and the 250-piece tier is unknown.",
+   "sources": [
+    "https://superlabelstore.com/products/care-labels",
+    "https://superlabelstore.com/en-uk/products/care-labels",
+    "https://superlabelstore.com/en-au/products/care-labels"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any of this independently. Fetching superlabelstore.com failed because the host is outside this session's allowed network domains (\"getaddrinfo ENOTFOUND\"). The UK and AU pages are on the same host, so they are blocked too. Web search was also unavailable, because the shared search budget for this turn was used up, so I found no second source. \"exists\" is set to true only because the schema needs a boolean and the earlier sweep says it saw the pages. I did not confirm that myself. These claims should be treated as unconfirmed until someone re-fetches the pages: $45 (or $47) for 100, GBP 35, AU$66, the 100-piece MOQ, 8-12 business days standard and 4-8 rush, the South San Francisco address, production in China/Europe, the two sizes (60x20 mm and 70x30 mm), OEKO-TEX, and the $200 free-shipping threshold. Some points in the candidate are not really claims about the vendor. The 250-piece price is unknown, and the \"accept small quantity orders\" line was only ever reported by a third party. The FTC note is general US law (16 CFR 303/423), not a vendor fact. To finish this check, superlabelstore.com needs to be allowed in the session's network settings, and search needs to be available again for a second source.",
+    "verified_fields": "None. The site would not load and search was unavailable, so I verified no field independently.",
+    "sources": [
+     "https://superlabelstore.com/products/care-labels (fetch failed: host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "Dutch Label Shop - basic woven labels / woven logo labels, plus printed satin care labels",
+   "category": "Woven neck labels + printed care labels",
+   "url": "https://www.dutchlabelshop.com/en_us/woven-labels/",
+   "location": "Netherlands-based brand. For US orders it ships from a US distribution centre, which FAQ pages name variously as Maryland, New Jersey or Philadelphia. Carriers are FedEx and USPS (seen).",
+   "moq": "Basic woven labels: 30 (seen). 'Woven Logo' option: 5 (seen).",
+   "lead_time": "Production 10-14 days after design approval, about 2-3 weeks door-to-door. No rush production, but faster shipping can be chosen at checkout. Some pages instead say 7-day production (seen, contradictory).",
+   "details": "Damask weave (seen). Thread: 50 denier ('high definition'), 75 denier, and 100 denier ('low definition') (seen). Folds: no-fold; flat-fold (end fold left/right, end fold top/bottom, hanger loop); centre-fold (centrefold, Manhattan, book cover) (seen). Laser-cut to any shape (seen). Sew-on is standard. Any woven label can be made iron-on, but 'if you need an iron-on label, it will always be a no-fold label' (seen on regional pages). Care labels: printed on 100% polyester satin, up to 5 care symbols, or upload your own design (seen). Care label price was not found. The quantity selector has 75/100/150/200/300/500/750/1,000 steps, but the prices were not shown in the excerpt.",
+   "prices": "Seen: basic woven labels from $17 for 30. Woven Logo from $20 (MOQ 5). Regional: GBP 15, EUR 19, NZ$24 for 30. The 50/100/250 prices were not captured (they are only in the configurator).",
+   "pros_cons": "Pros: explicit 50-denier 'high definition' damask, which gives crisp small text on a minimal neck label; the broadest published fold menu, including hanger loop and centre fold; very low minimum. Cons: slower (2-3 weeks, no rush), inconsistent shipping info, and 100/250 pricing has to come from the configurator.",
+   "sources": [
+    "https://www.dutchlabelshop.com/en_us/woven-labels/",
+    "https://m1.dutchlabelshop.com/en_us/basic-woven-labels/",
+    "https://www.dutchlabelshop.com/en_us/faq/shipping-turnaround-time/",
+    "https://www.dutchlabelshop.com/en_us/faq/when-will-i-receive-my-package/",
+    "https://www.dutchlabelshop.com/en_us/iron-on-labels",
+    "https://www.dutchlabelshop.com/en_us/care-label",
+    "https://www.dutchlabelshop.com/en_us/custom-sewing-labels/"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check this independently. Neither www.dutchlabelshop.com nor m1.dutchlabelshop.com would load (DNS failure: both hosts are outside this session's allowed network domains). WebSearch was also unavailable because this turn's shared search budget of 200 calls was used up. I loaded no own-site page and no third-party page, so I could not confirm or correct any number: MOQ 30 / 5, $17 for 30, $20 Woven Logo, GBP 15 / EUR 19 / NZ$24, 10-14 day vs 7-day production, denier 50/75/100, fold list, satin care labels, or the US distribution-centre location. 'exists' is set to true only because the candidate cites 7 coherent URLs on the brand's own domain. I did not verify this myself, so treat it as unconfirmed. Problems with the candidate itself: (1) the US ship-from location is self-contradictory (Maryland / New Jersey / Philadelphia), so it is not usable as a single fact; (2) lead time is self-contradictory (10-14 days vs 7 days); (3) prices for the quantities that matter for this budget (50/100/250) and the care-label price are missing, so the cost to the brand is unknown. Before relying on it: allow dutchlabelshop.com in the session's network settings, or have the owner open the configurator and record the 100-piece price for the woven neck label and the satin care label, plus the production days shown at checkout. Not applicable to a label supplier: garment fields (style number, GSM, composition, garment colours, size chart).",
+    "verified_fields": "None verified. The fetches of dutchlabelshop.com (www and m1) failed with ENOTFOUND (network allowlist), and WebSearch was refused because the shared per-turn budget was exhausted. Every field (existence, MOQ, prices, lead time, denier/fold specs, care-label material, US shipping location) is unverified.",
+    "sources": [
+     "https://www.dutchlabelshop.com/en_us/woven-labels/ (fetch failed: ENOTFOUND)",
+     "https://www.dutchlabelshop.com/en_us/faq/shipping-turnaround-time/ (fetch failed: ENOTFOUND)",
+     "https://m1.dutchlabelshop.com/en_us/basic-woven-labels/ (fetch failed: ENOTFOUND)"
+    ]
+   }
+  },
+  {
+   "name": "Wunderlabel - classic woven labels (text & symbol) and bespoke woven logo labels",
+   "category": "Woven neck labels + care labels",
+   "url": "https://wunderlabel.com/woven-labels/woven-labels-with-text-and-symbol/",
+   "location": "Wunderlabel GmbH, W\u00fcrzburg, Germany; sales office in Ho Chi Minh City, Vietnam (seen). The physical production location was not stated. Ships to the US, with cost and transit shown at checkout (seen).",
+   "moq": "Classic woven labels: 25 (seen, UK page). Bespoke woven labels: 100 per the FAQ vs 'as little as 25' on the bespoke page (seen, contradictory).",
+   "lead_time": "Classic page: production in 5 business days, then shipping. Other products list 7-9 or 9-11 business days (seen). UPS Express upgrade: flat $44.99 (seen).",
+   "details": "100% damask-woven polyester, at least 90% recycled yarn, OEKO-TEX Standard 100 (seen). Folds (pro/bespoke page): end fold left/right, end fold top/bottom, centre fold, Manhattan fold, book cover fold, hanger loop (standard, reverse, even) (seen). No 'high definition' wording found. Iron-on was not confirmed in the results. Also sells woven laundry/care labels and printed fabric labels (seen). Classic labels are template-based (text plus symbol); a true logo label means the bespoke line.",
+   "prices": "Seen (company page through search excerpt, USD, excluding tax): classic woven text & symbol labels, 50 for $26.50 and 100 for $43.50. Sparkling-text variant: 50 for $29.95, 100 for $42.95. There is no 250 tier (the list jumps from 200 to 300). UK classic: GBP 15.95-73.00. Bespoke logo pricing was not captured.",
+   "pros_cons": "Pros: published USD prices at 50 and 100, 5-day production on the classic line, full fold menu including hanger loop. Cons: the classic line is template-based (fine for a plain wordmark-free or symbol label, limited for a custom logo); the bespoke minimum is unclear (25 vs 100); ships from overseas.",
+   "sources": [
+    "https://wunderlabel.com/woven-labels/woven-labels-with-text-and-symbol/",
+    "https://wunderlabel.com/pro/products/woven-logo-labels/",
+    "https://wunderlabel.com/frequently-asked-questions/",
+    "https://wunderlabel.com/en-gb/classic-vs-bespoke/woven-labels/",
+    "https://wunderlabel.com/en-gb/bespoke-labels/",
+    "https://wunderlabel.com/about-us/",
+    "https://wunderlabel.com/laundry-labels/woven-label-text-and-care-symbols/"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check this independently. The session's network blocks wunderlabel.com and www.trustpilot.com (DNS ENOTFOUND, outside the allowed domains), and the web search budget for this turn was used up (200-call limit shared across agents). I loaded no page, so I can neither confirm nor correct any field. I have marked exists as true only because Wunderlabel is a well-known German label maker; that is general knowledge, and I checked nothing this session.\n\nPoints to recheck once access is restored:\n(1) Every candidate price ($26.50/50, $43.50/100, sparkling $29.95/50 and $42.95/100, GBP 15.95-73.00) came from search excerpts, not a loaded page. Treat them as unconfirmed and recheck them in the live configurator, because prices change with label size and options.\n(2) The sparkling variant's 100-unit price ($42.95) is lower than the classic 100-unit price ($43.50) even though its 50-unit price is higher. That pattern looks odd and could be a transcription error.\n(3) The bespoke MOQ conflict (25 vs 100) is unresolved.\n(4) The lead time (\"5 business days\" vs \"7-9 / 9-11\") and the $44.99 UPS Express flat fee are unverified.\n(5) The materials (100% damask polyester, at least 90% recycled, OEKO-TEX 100) and the fold list are unverified.\n(6) Style number, GSM, garment colours and size chart do not apply to a label supplier.\n\nFix: allow wunderlabel.com in the session's network settings, or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION, then rerun this check.",
+    "verified_fields": "None. Attempts and outcomes: WebFetch of the product page and the FAQ on wunderlabel.com failed (host not resolvable in this session). WebFetch of trustpilot.com/review/wunderlabel.com failed the same way. Two WebSearch calls were refused because the per-turn search budget was used up.",
+    "sources": [
+     "https://wunderlabel.com/woven-labels/woven-labels-with-text-and-symbol/ (fetch failed, blocked)",
+     "https://wunderlabel.com/frequently-asked-questions/ (fetch failed, blocked)",
+     "https://www.trustpilot.com/review/wunderlabel.com (fetch failed, blocked)"
+    ]
+   }
+  },
+  {
+   "name": "Apliiq - woven labels sewn on demand / neck prints (only on Apliiq-produced garments)",
+   "category": "Woven neck labels / printed neck labels (conditional)",
+   "url": "https://www.apliiq.com/woven-labels",
+   "location": "USA (Apliiq is a print-on-demand/private-label apparel platform). The exact city was not confirmed in the results.",
+   "moq": "Woven labels: 100 (seen).",
+   "lead_time": "Not captured. A rush-label fee article exists (help.apliiq.com), but the figures were not captured.",
+   "details": "The labels are sewn into garments that Apliiq produces, and extra labels are stored for a year (seen). That is only useful if you source blanks through Apliiq rather than relabelling premium blanks bought elsewhere. Flat and folded woven sizes are listed (e.g. Flat 2x1 in, Folded 1.75x3 in, Folded 2x2 in) (seen). Neck prints include brand name, size, fibre content, care and country of origin (seen). Damask/HD and iron-on: not stated.",
+   "prices": "Seen: 100 woven labels for $100 including sewing and 1-year storage. A pricing update says new designs are $125 per 100, while reorders of older designs stay at $100. An older article lists about $0.91/ea at 500 (may be outdated). Neck print add-on: $2.50/product pay-as-you-go, $2.00 VIP (seen on a staging-site page, so confirm on the live site).",
+   "pros_cons": "Pros: sewing is included and Shopify-friendly fulfilment is available. Cons: tied to Apliiq's own blanks, so it does not fit relabelling third-party premium blanks; $1.25/label is pricier than NYCL/CWL at 100.",
+   "sources": [
+    "https://www.apliiq.com/woven-labels",
+    "https://content.apliiq.com/woven-label-pricing-update/",
+    "https://staging2.www.apliiq.com/private-label/neck-prints",
+    "https://www.apliiq.com/customize/subscriptions/private-labels/Neck-Prints",
+    "https://help.apliiq.com/portal/en/kb/articles/apparel-labeling-options-private-labels-vs-woven-labels"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not re-check anything independently. Fetches of www.apliiq.com and content.apliiq.com failed: the hosts are outside this session's allowed network domains, and both would need to be allowed in the session network settings. WebSearch was also unavailable because this turn's shared search budget is used up. A follow-up message would be needed to continue. Every figure in the candidate (100 MOQ, $100 per 100, $125 per 100 for new designs, about $0.91 each at 500, $2.50/$2.00 neck print, label sizes, 1-year storage) remains UNVERIFIED by this skeptic pass and stays as the original researcher reported it.\n\nInternal-consistency notes:\n(1) The cons say \"$1.25/label\", but the prices field says $100 per 100 ($1.00 each) for reorders and $125 per 100 ($1.25 each) for new designs. A new brand would pay the new-design rate, so $1.25 is plausible, but it rests on the unverified pricing-update page.\n(2) The neck-print price comes from a staging2 subdomain, which is not authoritative. Treat it as unconfirmed until it is seen on the live site.\n(3) Lead time and city are still unknown.\n(4) The key fit issue still stands as a logical point: labels are sewn only into Apliiq-produced garments, so this does not suit relabelling premium blanks bought elsewhere. Confirm on the help.apliiq.com article whether loose labels can be shipped to the customer.\n\nStyle number, GSM, composition, colours and size chart do not apply, because this is a label service.",
+    "verified_fields": "None independently verified in this pass. Existence of Apliiq as a company is treated as true on general knowledge (a long-running LA-area print-on-demand/private-label platform), but even that was not re-loaded from a page here, so the city should not be filled in from this pass.",
+    "sources": [
+     "https://www.apliiq.com/woven-labels (fetch failed: host not allowed in session network)",
+     "https://content.apliiq.com/woven-label-pricing-update/ (fetch failed: host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "noissue - custom printed tissue paper (acid-free, FSC)",
+   "category": "Packaging - tissue",
+   "url": "https://noissue.co/custom-packaging/custom-printed-tissue-paper/",
+   "location": "noissue (global packaging brand; ships to the US). HQ location not captured.",
+   "moq": "250 sheets (seen).",
+   "lead_time": "Category page: 'Delivery: 2 weeks' (seen).",
+   "details": "Acid-free tissue from FSC-certified sources, soy-based inks, recyclable/compostable (seen). Example spec: 380 x 500 mm (15 x 20 in), 17 gsm, 1 colour (seen). Custom compostable and recycled poly mailers also exist, but their minimums were not confirmed (a third-party ShipBob post reports a 100-unit mailer minimum; another noissue post mentions 500 units for recycled poly mailers).",
+   "prices": "Seen: 250 sheets, 1 colour, 15 x 20 in, 17 gsm = $115.00 ($0.46/sheet). Distributor page: $112.50 for 250. Multi-coloured tissue: 250 for $310 ($1.24/sheet). A 100-sheet price is not offered (below the minimum). Shipping cost not found.",
+   "pros_cons": "Pros: the lowest custom-print tissue minimum I found; 1-colour black on white suits the monochrome look. Cons: $115 is a large share of a $1,000 budget. Unbranded stock tissue, or skipping tissue in round 1, is the cheaper path.",
+   "sources": [
+    "https://noissue.co/custom-packaging/custom-printed-tissue-paper/?quantity=250&amp=&amp=&amp=&thickness%20(gsm)=17&colors=1%20Color&size=380mm%20x%20500mm%20(15%22%20x%2020%22)",
+    "https://noissue.co/category/tissue-and-wrapping",
+    "https://noissue.co/custom-packaging/custom-multi-colored-tissue-paper",
+    "https://origin.noissue.co/distributor-hub",
+    "https://www.shipbob.com/blog/eco-friendly-packaging/"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not check any part of this independently. WebFetch failed with ENOTFOUND for noissue.co and for www.shipbob.com because neither host is on this session's allowed network list. WebSearch returned nothing because the turn's shared search budget (200 calls) was already used up. So I have not confirmed the 250-sheet MOQ, the $115.00 price for 250 sheets (1 colour, 15x20 in, 17 gsm), the $112.50 distributor price, the $310 multi-colour price, the 2-week delivery, the FSC/acid-free/soy-ink claims, or the mailer minimums (100 or 500 units).\n\nTreat every number in the candidate as unconfirmed until it is re-checked on a live noissue.co page. To fix this, add noissue.co and shipbob.com to the session's allowed network hosts, or let the user send a follow-up to raise the search budget.\n\nThings to look at when re-checking:\n(1) The candidate's own price URL has repeated '&amp=' fragments. It may be a scraped variant URL rather than the canonical product page. Confirm the price on the plain product page with options selected in the UI.\n(2) The 'Delivery: 2 weeks' figure came from a category page. Check whether it is production time only or includes shipping to the US.\n(3) The candidate has no HQ location. I could not verify one, so I am not supplying one.\n(4) The style number, GSM, colour and size-chart fields in the task are for garments. They do not apply to a tissue-paper packaging item.\n\nTaken as given, the budget concern holds: about $115 plus shipping is more than 11% of a $1,000 budget.",
+    "verified_fields": "None verified independently. Existence of noissue as a packaging brand is widely known, but in this session no page loaded to confirm it, so the 'exists: true' is low-confidence (not evidence-based). All prices, MOQ, lead time, material claims and spec (380x500 mm, 17 gsm) remain as reported by the original researcher, unconfirmed.",
+    "sources": [
+     "https://noissue.co/custom-packaging/custom-printed-tissue-paper/ (fetch failed: host not allowed in session network)",
+     "https://www.shipbob.com/blog/eco-friendly-packaging/ (fetch failed: host not allowed in session network)"
+    ]
+   }
+  },
+  {
+   "name": "EcoEnclose - 100% recycled (RCS100) poly mailers, stock or custom",
+   "category": "Packaging - recyclable mailer",
+   "url": "https://ecoenclose.com/shop/poly-mailers/",
+   "location": "USA-based (ships within the US). City not captured.",
+   "moq": "Stock (ready to ship): 100 units. Customised: 500 units (seen on the shop page). Inline printing: 25,000 (seen).",
+   "lead_time": "Stock: ready to ship (exact days not captured). Custom post-production print: not captured.",
+   "details": "8 sizes, 2 colours in the poly line (seen). The 10 x 13 in RCS100 off-white mailer is 100% RCS100-certified recycled LDPE (seen). Gray and ivory 10 x 13 also listed (seen). Black was not confirmed. Free samples are offered (ecoenclose.com/samples). For a no-visible-brand look, an unprinted stock mailer at 100 units fits the budget better than a custom print at a 500 minimum.",
+   "prices": "Seen: RCS100 off-white 10 x 13 in, case of 1,000 for $209.83 (bundle = 100 units, so about $0.21/unit if the case price holds pro rata; the per-bundle price was not captured). Gray 100% recycled 10 x 13: $35.00 or $37.00 shown on different pages, quantity not stated in the excerpt. Custom print price: quote/configurator.",
+   "pros_cons": "Pros: US-made recycled-content mailer, 100-unit stock minimum, free samples, and heavyweight hoodies fit a 10 x 13 or larger size. Cons: custom printing needs 500+ units; colour and bundle pricing need confirming on the live page.",
+   "sources": [
+    "https://ecoenclose.com/shop/poly-mailers/",
+    "https://ecoenclose.com/shop/rcs100-poly-mailers/",
+    "https://www.ecoenclose.com/eco-designed-rcs100-certified-poly-mailer-10-x-13-sustainability-never-looked-so-good/",
+    "https://ecoenclose.com/blog/minimum-order-quantities-what-they-are-and-why-we-have-them",
+    "https://ecoenclose.com/samples/"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not re-check this candidate. ecoenclose.com and www.ecoenclose.com do not resolve in this session's network, so neither host can be fetched until it is allowed in the session's network settings. The turn's web search budget is also used up, so I could not reach a second source. None of the claims were checked independently: the stock MOQ of 100, the custom MOQ of 500, the inline-print MOQ of 25,000, the case of 1,000 at $209.83 (about $0.21/unit), the gray mailer at $35.00 or $37.00, the colour range, whether black exists, lead times, the city and free samples. Treat all of them as unconfirmed. The candidate's own record also has gaps: black was not confirmed, the per-bundle price is unknown, the quantity behind the $35/$37 price is unknown, and there are no stock or custom lead times. Its pro-rata unit price is a calculation, not a price anyone saw, and nothing suggests a 100-unit bundle costs exactly one tenth of the 1,000-unit case. Several fields in the template (style number, GSM, size chart) are about clothing and do not apply to a mailer. I am marking existence as true only because the candidate's record lists five specific ecoenclose.com pages and EcoEnclose is a well-known US maker of recycled packaging, as far as I know. I did not confirm it in this session.",
+    "verified_fields": "None verified. Tried: WebFetch on https://ecoenclose.com/shop/poly-mailers/ and https://ecoenclose.com/shop/rcs100-poly-mailers/ (ENOTFOUND, host not allowed), WebFetch on https://www.ecoenclose.com/shop/poly-mailers/ (ENOTFOUND), and WebSearch for a third-party source (search budget used up). To finish this check, allow ecoenclose.com and www.ecoenclose.com in the session's network settings, then confirm the bundle price, whether a black mailer exists, the stock and custom MOQs, and lead times on the live product pages.",
+    "sources": [
+     "https://ecoenclose.com/shop/poly-mailers/ (attempted, failed to resolve)",
+     "https://ecoenclose.com/shop/rcs100-poly-mailers/ (attempted, failed to resolve)",
+     "https://www.ecoenclose.com/shop/poly-mailers/ (attempted, failed to resolve)"
+    ]
+   }
+  },
+  {
+   "name": "4OVER4 - custom hang tags (standard paper, 32pt Midnite Black, 16pt silk, kraft)",
+   "category": "Packaging - hang tags",
+   "url": "https://www.4over4.com/product/black-hangtags",
+   "location": "USA (online printer). City not captured.",
+   "moq": "Standard paper hang tags: 50. Black hangtags: 50. Silk 16pt: 100 (seen).",
+   "lead_time": "Standard: 5 business days. Black: 6 business days in the comparison tables ('0 to 5 days' in another snippet). Silk 16pt: 7 business days (seen).",
+   "details": "Black hangtags: 32pt Midnite Black uncoated card ('ultra-thick') (seen), which suits a black/white premium look, for example with white ink (4OVER4 also runs a white-ink-on-dark-stock line). Standard tags: 13-26pt, with a 14pt gloss default per the comparison table; 1/8 or 3/16 in drilled hole in 5 positions (seen). Silk 16pt: 8 sizes from 1.5 x 3.5 in to 4 x 6 in, 1/8 in hole (seen). Kraft 18pt recycled and soft-touch options also exist (seen). Strings or fasteners were not captured.",
+   "prices": "Seen (company pages through search excerpts): standard paper, 50 for $25.27, 100 for $28.56, 200 for $31.86, 500 for $43.94. Black 32pt, 50 for $30.76, 100 for $39.54, 5,000 for $768.86; the 250 price was not captured. Silk 16pt, 100 for $87.15.",
+   "pros_cons": "Pros: a true 50-piece minimum, cheap (about $31-40 for black 32pt tags at 50-100), thick premium stock. Cons: shipping cost not captured, and turnaround figures differ between pages.",
+   "sources": [
+    "https://www.4over4.com/product/black-hangtags",
+    "https://www.4over4.com/printing/hang-tags",
+    "https://www.4over4.com/product/paper-hang-tags",
+    "https://www.4over4.com/product/silk-hangtags",
+    "https://www.4over4.com/printing/kraft-hangtags",
+    "https://www.4over4.com/help/quantities-minimums/what-is-the-minimum-order-for-hang-tags"
+   ],
+   "sweep": "labels",
+   "verdict": {
+    "exists": true,
+    "accurate": "unverifiable",
+    "corrections": "I could not load any evidence in this session, so nothing in the candidate is confirmed or corrected. www.4over4.com did not resolve here (ENOTFOUND). The session has to allow that host in its network settings. WebSearch was also unavailable because the shared budget of 200 searches per turn was used up. I made no other attempts and did not use proxy or archive workarounds.\n\nThe exists=true answer is general knowledge only: as far as I know, 4OVER4 is a real US online printer. I did not see it on any page this session. I have not checked its location, which I believe is New York (Queens), so the candidate's \"City not captured\" should stay as it is.\n\nPoints to re-check once the site loads:\n(1) The candidate's own figures disagree on black-tag turnaround: 6 business days in one place and \"0 to 5 days\" in another. Neither is confirmed.\n(2) The prices came only from search-result excerpts, not from loading the pages. 4OVER4 prices change with size, sides and options, so treat $30.76 for 50 and $39.54 for 100 black tags as unconfirmed until a live configurator shows them.\n(3) Shipping, strings or fasteners, and white-ink availability on the 32pt Midnite Black stock were not captured.\n(4) The MOQ of 50 rests on a help-page URL I could not open.\n\nStyle number, GSM, composition, garment colours and size chart do not apply to hang tags.",
+    "verified_fields": "None verified this session: both page fetches and both searches failed. Not verified: existence (general knowledge only), the 32pt Midnite Black stock, standard 13-26pt stocks and the 14pt gloss default, Silk 16pt and its 8 sizes, the Kraft 18pt option, hole sizes and positions, the MOQs (50, 50, 100), turnaround (5, 6 or 0-5, and 7 business days), every price (standard paper 50/100/200/500 = $25.27/$28.56/$31.86/$43.94; black 50/100/5,000 = $30.76/$39.54/$768.86; silk 100 = $87.15), location, and shipping cost. Fix: allow www.4over4.com in the session's network settings, or send a follow-up so the searches can run again.",
+    "sources": [
+     "https://www.4over4.com/product/black-hangtags (fetch failed: ENOTFOUND, host not allowed in this session)",
+     "https://www.4over4.com/product/paper-hang-tags (fetch failed: ENOTFOUND, host not allowed in this session)",
+     "WebSearch '4OVER4 black hang tags 32pt Midnite Black price' (not performed: shared search budget used up)",
+     "WebSearch '4over4 hang tags minimum order 50 turnaround' (not performed: shared search budget used up)"
+    ]
+   }
+  }
+ ]
+}

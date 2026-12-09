@@ -18,11 +18,15 @@ Labels used in this document:
 | **QS-LS** | Long-sleeve tee, crew neck | White · Black | Front, centred on CF | Boxy: dropped shoulder, wide straight body, full-length sleeve that stacks slightly at the wrist |
 | **QS-HD** | Pullover hoodie, kangaroo pocket | White (or bone, your call) · Black | Back, centred on CB | Relaxed: dropped shoulder, roomy chest, ribbed hem and cuff that blouse slightly |
 
-Designs: all 8 quote-series designs are print-ready. They use the same garment and placement and differ only in film. **Proposed first samples:**
-- **Fog mountains** on QS-LS white (tests the 2-ink system);
-- **Night roses** on QS-HD black (tests the 1-ink cream-on-black system).
+Designs: all 8 quote-series designs are print-ready. They use the same garment and placement and differ only in film.
 
-Together those two sample every combination this capsule needs.
+**Sampling order** (set by the budget; see `../02-sourcing-and-costing.md`):
+- **Run 1:** fog mountains on QS-LS white. 2-ink water-based, the lowest-risk print.
+- **Run 2:** night roses on QS-HD black. 1 cream ink, after run 1 sells.
+
+Blank candidates are in the sourcing doc:
+- QS-LS: Shaka SHMHLS or AS Colour 5081.
+- QS-HD: Independent Trading IND5000P.
 
 ## 2. Technical flats
 
