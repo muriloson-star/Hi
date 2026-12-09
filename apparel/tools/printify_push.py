@@ -1,6 +1,6 @@
 """Create DRAFT products in Printify from production/printify/*.png. Never publishes, never orders.
 
-Needs env var PRINTIFY_API_TOKEN (Printify > My profile > Connections) and api.printify.com allowed.
+Auth: a Network secret on api.printify.com (header Authorization: Bearer <token>), or env var PRINTIFY_API_TOKEN.
   python3 tools/printify_push.py discover          # list oversized / drop-shoulder blueprints + providers
   python3 tools/printify_push.py create BP PP      # make the drafts on blueprint BP, print provider PP
 """
@@ -19,12 +19,12 @@ PRODUCTS = [
 
 
 def call(method, path, body=None):
+    # Token from env var, or none: a Network secret on api.printify.com adds the Authorization header in the proxy.
     tok = os.environ.get('PRINTIFY_API_TOKEN')
-    if not tok:
-        sys.exit('PRINTIFY_API_TOKEN is not set')
-    req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body else None,
-                                 headers={'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json',
-                                          'User-Agent': 'apparel-tools'})
+    h = {'Content-Type': 'application/json', 'User-Agent': 'apparel-tools'}
+    if tok:
+        h['Authorization'] = 'Bearer ' + tok
+    req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body else None, headers=h)
     with urllib.request.urlopen(req, timeout=300) as r:
         return json.load(r)
 
