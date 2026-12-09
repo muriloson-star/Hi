@@ -238,11 +238,20 @@ DESIGNS.update({
         ["i didn't grow up.", "i grew wild.", "there's a difference."], 'text-bottom', 96, seed0=600),
 })
 
+# --- night-roses XL (Dec 2026): bigger, brighter, readable from a distance. 15x18 in canvas, roses fill the
+# frames, shadows lifted (lower gamma), text ~1.7x. Same photos, same original text.
+XL = dict(W=4500, H=5400)
+DESIGNS['night-roses-xl'] = dict(
+    bands=[('pexels-6616441.jpg', (.0, .175, 1.0), 4100, 1300, 200, 230, 41, {'chan': 'R', 'contrast': 1.45, 'gamma': .42}),
+           ('pexels-7388193.jpg', (.0, .42, 1.0), 3900, 1300, 420, 1760, 53, {'chan': 'R', 'contrast': 1.35, 'gamma': .55}),
+           ('pexels-3780365.jpg', (.0, .36, 1.0), 4150, 1300, 170, 3900, 67, {'contrast': 1.3, 'gamma': .7})],
+    text=(["love it while it blooms.", "keep it when it doesn't."], 150, 640, 3190, 'left'), size=XL)
+
 if __name__ == '__main__':
     import sys
     only = sys.argv[1:] or list(DESIGNS)
     for key in only:
         spec = DESIGNS[key]
         for g in ('white', 'black'):
-            compose(f'{key}-{g}', g, spec['bands'], spec['text'])
+            compose(f'{key}-{g}', g, spec['bands'], spec['text'], **spec.get('size', {}))
             print('done', key, g)

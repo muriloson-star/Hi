@@ -6,7 +6,7 @@ Usage: python3 tools/reachout.py
 """
 import math, os
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'designs', 'png')
@@ -17,6 +17,8 @@ TEXT_BIG = '280,000 suffer'
 TEXT_SMALL = ['from depression each year,', 'reach out.']
 
 COLOURWAYS = {
+    'black-white-rose': dict(garment=(24, 24, 25), ink=(246, 246, 244), rose=(246, 246, 244)),
+    'black-red-rose':   dict(garment=(24, 24, 25), ink=(246, 246, 244), rose=(200, 28, 44)),
     'black-white':  dict(garment=(24, 24, 25), ink=(246, 246, 244), ink2=(246, 246, 244), plain=True),
     # garment, main ink (text + signal), secondary ink (pulse line, sleeve)
     'black-ice':    dict(garment=(28, 28, 29), ink=(168, 214, 255), ink2=(120, 124, 130)),
@@ -121,6 +123,29 @@ def sleeve():
     return np.asarray(a, np.float32) / 255, np.asarray(b, np.float32) / 255, (W, H)
 
 
+ROSE = os.path.join(ROOT, 'photos', 'src', 'pexels-6616441.jpg')    # long-stem rose on black (Pexels licence)
+
+
+def flower(text, W, H):
+    """One long-stem rose rising up the right side, as a coarse round-dot halftone (1 ink, screen/DTG safe).
+    Bloom sits just under the headline, right of the small lines; stem runs to the bottom of the print."""
+    im = Image.open(ROSE).convert('RGB')
+    iw, ih = im.size
+    im = im.crop((int(.25 * iw), int(.165 * ih), int(.78 * iw), ih))
+    tw = int(5.6 * DPI); th = int(tw * im.height / im.width)
+    a = np.asarray(im.resize((tw, th), Image.LANCZOS), np.float32) / 255
+    bloom = np.clip((a[..., 0] - .06) / .72, 0, 1) ** .85    # petal shading from R, contrast kept
+    stem = np.clip((a[..., 1] * 1.3 - .05) / .7, 0, 1) ** .8  # green stem from G
+    d = np.maximum(bloom, stem)
+    x, y = int(6.2 * DPI), int(4.95 * DPI)
+    th = min(th, H - y - int(.15 * DPI)); d = d[:th]
+    dens = np.zeros((H, W), np.float32); dens[y:y + th, x:x + tw] = d[:, :min(tw, W - x)]
+    dots = halftone_mask(dens, 0.05 * DPI) * (dens > .05)
+    # keep the type clean: knock the dots out 0.12 in around every letter
+    keep = Image.fromarray((text * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(.12 * DPI) + 1))
+    return dots * (1 - np.asarray(keep, np.float32) / 255)
+
+
 def compose(layers, size, garment):
     W, H = size
     out = np.ones((H, W, 3), np.float32) * np.array(garment, np.float32)
@@ -141,7 +166,12 @@ def main():
     s1, s2, ss = sleeve()
     save_film(f1, os.path.join(sep, 'front-ink1-main.png')); save_film(f2, os.path.join(sep, 'front-ink2-pulse.png'))
     save_film(s1, os.path.join(sep, 'sleeve-ink1-main.png')); save_film(s2, os.path.join(sep, 'sleeve-ink2-outline.png'))
+    rose = flower(ftext, *fs)
+    save_film(rose, os.path.join(sep, 'rose-front-ink2-flower.png'))
     for name, cw in COLOURWAYS.items():
+        if 'rose' in cw:
+            compose([(rose, cw['rose']), (ftext, cw['ink'])], fs, cw['garment']).save(os.path.join(OUT, f'reach-out-front-{name}.png'), dpi=(DPI, DPI))
+            print('wrote', name); continue
         if cw.get('plain'):   # text only: no signal, no pulse, no sleeve print
             compose([(ftext, cw['ink'])], fs, cw['garment']).save(os.path.join(OUT, f'reach-out-front-{name}.png'), dpi=(DPI, DPI))
             print('wrote', name); continue

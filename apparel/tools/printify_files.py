@@ -9,6 +9,10 @@ OUT = os.path.join(ROOT, 'production', 'printify')
 CANVAS = (4500, 5400)   # 15 x 18 in @ 300 dpi; check the chosen product's print area in Printify
 
 JOBS = {
+    'reach-out-red-rose-for-black-garment': [('production/reach-out/separations/rose-front-ink2-flower.png', (200, 28, 44)),
+                                             ('production/reach-out/separations/plain-front-ink1-white.png', (246, 246, 244))],
+    'reach-out-white-rose-for-black-garment': [('production/reach-out/separations/rose-front-ink2-flower.png', (246, 246, 244)),
+                                               ('production/reach-out/separations/plain-front-ink1-white.png', (246, 246, 244))],
     'reach-out-white-ink-for-black-garment': [('production/reach-out/separations/plain-front-ink1-white.png', (246, 246, 244))],
     'fog-mountains-cream-ink-for-black-garment': [('production/quote-series/separations/fog-mountains-black-ink1-cream.png', (0xCD, 0xC6, 0xB6))],
     'night-roses-cream-ink-for-black-garment': [('production/quote-series/separations/night-roses-black-ink1-cream.png', (0xCD, 0xC6, 0xB6))],
@@ -35,6 +39,8 @@ def build(layers):
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
+    import sys
     for name, layers in JOBS.items():
+        if sys.argv[1:] and name not in sys.argv[1:]: continue
         p = os.path.join(OUT, name + '.png'); build(layers).save(p, dpi=(300, 300), optimize=True)
         print(p, os.path.getsize(p) // 1024, 'KB')

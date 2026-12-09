@@ -34,3 +34,13 @@ Costs are Printify's own base prices returned by its API: free plan, before ship
 - Check the SHMOL size chart against the baggy targets.
 - Check that the fringe holds under DTG.
 - Connect the Printify shop to Shopify.
+
+### Update: same day
+
+- **Night Roses XL** (`night-roses-xl-for-black-garment.png`, from `photostrip.py night-roses-xl`) is now on the hoodie draft.
+  - Roses fill wider frames, zoomed in, with the shadows lifted.
+  - Text is about 1.7x larger.
+  - Printed 16 in wide on the back.
+- **Reach Out + rose** (`reachout.py`): a single long-stem rose as a coarse halftone rising up the right side. Text unchanged.
+  - Red rose: the original Reach Out draft, retitled.
+  - White rose: new draft `6b19c34ba5c668104109bbbe`.
