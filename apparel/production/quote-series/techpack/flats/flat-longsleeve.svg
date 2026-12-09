@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='2300' height='1250' viewBox='0 0 2300 1250'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,5 L10,0 L10,10 z' fill='#C2410C'/></marker></defs>
+<rect width='2300' height='1250' fill='white'/>
+<text x='40.0' y='50.0' font-family='Helvetica, Arial, sans-serif' font-size='26' fill='#161615' text-anchor='start' font-weight='bold'>Quote series · long-sleeve tee</text>
+<text x='40.0' y='78.0' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#555' text-anchor='start' font-weight='normal'>Technical flat · size M shown · drawn to scale (22 px = 1 in) · print box at true size</text>
+<path d='M 492.5,260.0 L 338.5,282.0 L 30.9,738.0 L 108.5,790.3 L 322.0,513.0 L 322.0,887.0 L 828.0,887.0 L 828.0,513.0 L 1041.5,790.3 L 1119.1,738.0 L 811.5,282.0 L 657.5,260.0 Q 575.0,395.9 492.5,260.0 Z' fill='white' stroke='#161615' stroke-width='2' stroke-linejoin='round'/>
+<path d='M 492.5,260.0 Q 575.0,395.9 657.5,260.0' fill='none' stroke='#161615' stroke-width='1.2'/>
+<path d='M 489.5,260.0 Q 575.0,429.5 660.5,260.0' fill='none' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='338.5' y1='282.0' x2='322.0' y2='513.0' stroke='#161615' stroke-width='1.2'/>
+<line x1='811.5' y1='282.0' x2='828.0' y2='513.0' stroke='#161615' stroke-width='1.2'/>
+<line x1='43.2' y1='719.7' x2='120.8' y2='772.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='1106.8' y1='719.7' x2='1029.2' y2='772.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='322.0' y1='865.0' x2='828.0' y2='865.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<rect x='463.4' y='393.9' width='223.3' height='323.4' fill='#2563EB' fill-opacity='0.07' stroke='#2563EB' stroke-width='1.6' stroke-dasharray='8 5'/>
+<text x='575.0' y='618.8' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#2563EB' text-anchor='middle' font-weight='bold'>PRINT AREA</text>
+<text x='575.0' y='640.8' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#2563EB' text-anchor='middle' font-weight='normal'>max 10.15 × 14.70 in</text>
+<text x='575.0' y='658.8' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#2563EB' text-anchor='middle' font-weight='normal'>centred on CF</text>
+<line x1='575.0' y1='327.9' x2='575.0' y2='393.9' stroke='#2563EB' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<text x='585.0' y='365.9' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#2563EB' text-anchor='start' font-weight='normal'>3.0 in below CF neck seam</text>
+<line x1='322.0' y1='535.0' x2='828.0' y2='535.0' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='562.0' y='524.0' width='26' height='18' rx='9' fill='#C2410C'/><text x='575.0' y='538.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>A</text>
+<line x1='288.0' y1='260.0' x2='288.0' y2='887.0' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='275.0' y='564.5' width='26' height='18' rx='9' fill='#C2410C'/><text x='288.0' y='577.5' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>B</text>
+<line x1='322.0' y1='921.0' x2='828.0' y2='921.0' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='562.0' y='910.0' width='26' height='18' rx='9' fill='#C2410C'/><text x='575.0' y='924.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>D</text>
+<text x='575.0' y='1228.0' font-family='Helvetica, Arial, sans-serif' font-size='18' fill='#161615' text-anchor='middle' font-weight='bold'>FRONT</text>
+<path d='M 1642.5,260.0 L 1488.5,282.0 L 1180.9,738.0 L 1258.5,790.3 L 1472.0,513.0 L 1472.0,887.0 L 1978.0,887.0 L 1978.0,513.0 L 2191.5,790.3 L 2269.1,738.0 L 1961.5,282.0 L 1807.5,260.0 Q 1725.0,301.8 1642.5,260.0 Z' fill='white' stroke='#161615' stroke-width='2' stroke-linejoin='round'/>
+<path d='M 1642.5,260.0 Q 1725.0,301.8 1807.5,260.0' fill='none' stroke='#161615' stroke-width='1.2'/>
+<path d='M 1639.5,260.0 Q 1725.0,335.5 1810.5,260.0' fill='none' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='1488.5' y1='282.0' x2='1472.0' y2='513.0' stroke='#161615' stroke-width='1.2'/>
+<line x1='1961.5' y1='282.0' x2='1978.0' y2='513.0' stroke='#161615' stroke-width='1.2'/>
+<line x1='1193.2' y1='719.7' x2='1270.8' y2='772.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='2256.8' y1='719.7' x2='2179.2' y2='772.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='1472.0' y1='865.0' x2='1978.0' y2='865.0' stroke='#161615' stroke-width='1.2' stroke-dasharray='4 3'/>
+<line x1='1488.5' y1='242.0' x2='1961.5' y2='242.0' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='1712.0' y='231.0' width='26' height='18' rx='9' fill='#C2410C'/><text x='1725.0' y='245.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>E</text>
+<line x1='1462.5' y1='264.0' x2='1154.9' y2='720.0' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='1295.7' y='483.0' width='26' height='18' rx='9' fill='#C2410C'/><text x='1308.7' y='496.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>C</text>
+<line x1='1172.9' y1='764.0' x2='1250.5' y2='816.3' stroke='#C2410C' stroke-width='1.2' marker-start='url(#a)' marker-end='url(#a)'/>
+<rect x='1198.7' y='779.1' width='26' height='18' rx='9' fill='#C2410C'/><text x='1211.7' y='793.1' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='white' text-anchor='middle' font-weight='bold'>F</text>
+<text x='1725.0' y='1228.0' font-family='Helvetica, Arial, sans-serif' font-size='18' fill='#161615' text-anchor='middle' font-weight='bold'>BACK</text>
+<text x='40.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='580.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='1120.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='40.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='580.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='1120.0' y='1232.0' font-family='Helvetica, Arial, sans-serif' font-size='1' fill='#161615' text-anchor='middle' font-weight='normal'></text>
+<text x='40.0' y='105.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>A  Chest width, 1 in below armhole, edge to edge</text>
+<text x='580.0' y='105.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>B  Body length, HPS to hem</text>
+<text x='1120.0' y='105.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>C  Sleeve length, shoulder seam to cuff edge</text>
+<text x='40.0' y='125.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>D  Hem / sweep width (relaxed)</text>
+<text x='580.0' y='125.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>E  Shoulder width, seam to seam</text>
+<text x='1120.0' y='125.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#C2410C' text-anchor='start' font-weight='normal'>F  Cuff opening (relaxed)</text>
+</svg>
