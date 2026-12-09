@@ -17,3 +17,20 @@ Transparent PNGs, 4500 × 5400 px (15 × 18 in at 300 dpi), built by `tools/prin
 **Notes:**
 - Printify is print-on-demand: DTG on Printify's own blanks, not our premium screen-printed blanks. Per-unit cost is higher, but there's no minimum.
 - The fine fringe on fog-mountains and night-roses may fill in under DTG. Check it in the first sample.
+
+## Drafts created (Dec 9, 2026; Printify shop "My new store", not connected to a sales channel)
+
+Costs are Printify's own base prices returned by its API: free plan, before shipping and Shopify fees. All three are **drafts**: not published, nothing ordered.
+
+| Draft | Blank / provider | Print | Cost (S–XL / 2XL+) | Retail | Gross margin at S–XL |
+|---|---|---|---|---|---|
+| Reach Out — Oversized LS, Black | Shaka Wear SHMOL oversized, 7.5 oz / Ink Blot | front, white | $23.54 / $26.79 | $64 | 63% |
+| Fog Mountains — Oversized LS, White | Shaka Wear SHMOL oversized / Ink Blot | front | $21.02 / $23.72 | $64 | 67% |
+| Night Roses — Oversized Hoodie, Black | Next Level 9307 heavyweight oversize / Printify Choice | back, cream | $42.91 / $45.25–46.81 | $98 | 56% |
+
+**Placement:** art at true 300 dpi size (scale 0.9375 on a 4800 px wide area), top edge 1.5 in below the top of the print area. Mockups are in `mockups/`.
+
+**Before a sample order:**
+- Check the SHMOL size chart against the baggy targets.
+- Check that the fringe holds under DTG.
+- Connect the Printify shop to Shopify.
