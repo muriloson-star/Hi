@@ -17,6 +17,7 @@ TEXT_BIG = '280,000 suffer'
 TEXT_SMALL = ['from depression each year,', 'reach out.']
 
 COLOURWAYS = {
+    'black-white':  dict(garment=(24, 24, 25), ink=(246, 246, 244), ink2=(246, 246, 244), plain=True),
     # garment, main ink (text + signal), secondary ink (pulse line, sleeve)
     'black-ice':    dict(garment=(28, 28, 29), ink=(168, 214, 255), ink2=(120, 124, 130)),
     'forest-cream': dict(garment=(38, 52, 43), ink=(236, 230, 214), ink2=(150, 168, 140)),
@@ -100,7 +101,7 @@ def front(cw):
 
     ink = np.maximum.reduce([text, arcs, src])
     ink2 = pulse
-    return ink, ink2, (W, H)
+    return ink, ink2, (W, H), text
 
 
 def sleeve():
@@ -135,11 +136,15 @@ def save_film(cov, path):
 def main():
     os.makedirs(OUT, exist_ok=True)
     sep = os.path.join(ROOT, 'production', 'reach-out', 'separations'); os.makedirs(sep, exist_ok=True)
-    f1, f2, fs = front(None)
+    f1, f2, fs, ftext = front(None)
+    save_film(ftext, os.path.join(sep, 'plain-front-ink1-white.png'))
     s1, s2, ss = sleeve()
     save_film(f1, os.path.join(sep, 'front-ink1-main.png')); save_film(f2, os.path.join(sep, 'front-ink2-pulse.png'))
     save_film(s1, os.path.join(sep, 'sleeve-ink1-main.png')); save_film(s2, os.path.join(sep, 'sleeve-ink2-outline.png'))
     for name, cw in COLOURWAYS.items():
+        if cw.get('plain'):   # text only: no signal, no pulse, no sleeve print
+            compose([(ftext, cw['ink'])], fs, cw['garment']).save(os.path.join(OUT, f'reach-out-front-{name}.png'), dpi=(DPI, DPI))
+            print('wrote', name); continue
         compose([(f2, cw['ink2']), (f1, cw['ink'])], fs, cw['garment']).save(os.path.join(OUT, f'reach-out-front-{name}.png'), dpi=(DPI, DPI))
         compose([(s2, cw['ink2']), (s1, cw['ink'])], ss, cw['garment']).save(os.path.join(OUT, f'reach-out-sleeve-{name}.png'), dpi=(DPI, DPI))
         print('wrote', name)

@@ -15,8 +15,8 @@ Labels used in this document:
 
 | Code | Garment | Colourways | Print | Fit intent |
 |---|---|---|---|---|
-| **QS-LS** | Long-sleeve tee, crew neck | White · Black | Front, centred on CF | Boxy: dropped shoulder, wide straight body, full-length sleeve that stacks slightly at the wrist |
-| **QS-HD** | Pullover hoodie, kangaroo pocket | White (or bone, your call) · Black | Back, centred on CB | Relaxed: dropped shoulder, roomy chest, ribbed hem and cuff that blouse slightly |
+| **QS-LS** | Long-sleeve tee, crew neck | White · Black | Front, centred on CF | **Baggy / oversized:** deep dropped shoulder, wide boxy body, long sleeve that stacks at the wrist |
+| **QS-HD** | Pullover hoodie, kangaroo pocket | White (or bone, your call) · Black | Back, centred on CB | **Baggy / oversized:** deep dropped shoulder, wide chest, ribbed hem and cuff that blouse over |
 
 Designs: all 8 quote-series designs are print-ready. They use the same garment and placement and differ only in film.
 
@@ -43,12 +43,12 @@ All measurements are flat, garment laid smooth, in inches. **Final values come f
 
 | POM | Description | QS-LS target M | QS-HD target M | Tolerance **[proposed]** |
 |---|---|---|---|---|
-| A | Chest width, 1 in below armhole, edge to edge | 23.0 | 24.0 | ±0.5 |
-| B | Body length, HPS to hem | 28.5 | 28.0 | ±0.5 |
-| C | Sleeve length, shoulder seam to cuff edge | 25.0 | 24.0 (incl. 3.0 rib) | ±0.5 |
-| D | Hem / sweep width (relaxed) | 23.0 | = blank (rib) | ±0.5 |
-| E | Shoulder width, seam to seam | 21.5 | 22.5 | ±0.25 |
-| F | Cuff opening (relaxed) | 4.25 | 4.5 | ±0.25 |
+| A | Chest width, 1 in below armhole, edge to edge | 25.5 | 26.5 | ±0.5 |
+| B | Body length, HPS to hem | 29.0 | 28.5 | ±0.5 |
+| C | Sleeve length, shoulder seam to cuff edge (shorter because the shoulder seam drops) | 23.5 | 23.0 (incl. 3.0 rib) | ±0.5 |
+| D | Hem / sweep width (relaxed) | 25.5 | = blank (rib) | ±0.5 |
+| E | Shoulder width, seam to seam | 24.0 | 25.0 | ±0.25 |
+| F | Cuff opening (relaxed) | 4.5 | 4.75 | ±0.25 |
 
 **Size range:** S–XXL. XS only if the blank offers it.
 
@@ -56,7 +56,8 @@ All measurements are flat, garment laid smooth, in inches. **Final values come f
 
 **How to judge a blank against the target:**
 - Chest within 1 in of target at M.
-- Body length 27.5–29.5 in at M.
+- Body length 28–30 in at M.
+- **Baggy check:** chest at least 2.5 in wider than a regular-fit M (about 20.5–22 in). If the oversized blank misses, the fallback is a regular blank sized up 2 (e.g. M wearer gets XL), but that also lengthens the body and sleeve, so confirm on the fit sample.
 - Shoulder visibly dropped.
 
 ## 4. Fabric

@@ -1,5 +1,7 @@
 # "reach out": long-sleeve, front print
 
+> **Lead version (Dec 2026): black garment, white text only, baggy fit.** The signal arcs, pulse line and sleeve print are dropped. Files: `designs/png/reach-out-front-black-white.png`, `production/printify/reach-out-white-ink-for-black-garment.png`, film `separations/plain-front-ink1-white.png`.
+
 - **Text:** "280,000 suffer / from depression each year, / reach out.", as requested.
 - **Type:** Helvetica-style grotesk, lowercase. A big light line over two small lines, left-aligned.
 - **Concept:** a signal radiates from "reach out." into a heartbeat line that flatlines and then comes back. No flowers.

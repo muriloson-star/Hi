@@ -121,6 +121,11 @@ JOBS = {
                ('production/reach-out/separations/front-ink1-main.png', (168, 214, 255))],
         box=(515, 2150, 950), fold_sigma=14, disp=900, disp_max=5, shade_gain=0.9, shade_sigma=3.0, shade_gamma=0.75,
         light_sigma=120, tex_amt=0.05, ink_soft=0.8, opacity=0.93),
+    'reach-out-longsleeve-black-white': dict(
+        base='p10922907.jpg', rect=(470, 2110, 1560, 3590),
+        films=[('production/reach-out/separations/plain-front-ink1-white.png', (246, 246, 244))],
+        box=(515, 2150, 950), fold_sigma=14, disp=900, disp_max=5, shade_gain=0.9, shade_sigma=3.0, shade_gamma=0.75,
+        light_sigma=120, tex_amt=0.05, ink_soft=0.8, opacity=0.95),
     'fog-mountains-tee-white-front': dict(
         base='p6311251.jpg', design='fog-mountains', garment='white', rect=(660, 1480, 1580, 3000),
         box=(912, 1640, 565), fold_sigma=20, disp=1800, shade_gain=1.0, tex_amt=0.02, ink_soft=0.8, opacity=0.95),
