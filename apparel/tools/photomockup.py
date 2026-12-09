@@ -21,8 +21,14 @@ OUT = os.path.join(ROOT, 'production', 'photos-mockup')
 INKS = {'K': (34, 33, 31), 'C1': (205, 198, 182), 'C2': (230, 226, 215)}
 
 
-def ink_layers(design, garment):
+def ink_layers(design, garment, films=None):
     """List of (alpha HxW float, rgb) bottom-to-top, cropped to the art's bounding box."""
+    if films:
+        alphas = [(1 - np.asarray(Image.open(os.path.join(ROOT, f)), np.float32) / 255, rgb) for f, rgb in films]
+        tot = np.maximum.reduce([a for a, _ in alphas])
+        ys, xs = np.where(tot > 0.02)
+        y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+        return [(a[y0:y1, x0:x1], c) for a, c in alphas]
     if garment == 'black':
         files = [(f'{design}-black-ink1-cream.png', 'C2')]
     else:
@@ -77,7 +83,7 @@ def render(job):
     tex = sm - ndi.gaussian_filter(sm, 3.0)
     tex = np.clip(tex / (np.abs(tex).mean() + 1e-6), -2.5, 2.5)
 
-    layers = place(ink_layers(job['design'], job['garment']), H, W, job['box'])
+    layers = place(ink_layers(job.get('design'), job.get('garment'), job.get('films')), H, W, job['box'])
 
     # displacement along the fold gradient (ink drapes with the fabric)
     gy, gx = np.gradient(big)
@@ -109,6 +115,12 @@ JOBS = {
     'fog-mountains-hoodie-black-back': dict(
         base='p6311272.jpg', design='fog-mountains', garment='black', garment_lum=(0.0, 0.16),
         box=(1032, 525, 410), fold_sigma=16, disp=1200, disp_max=5, shade_gain=1.5, tex_amt=0.035, ink_soft=0.8, opacity=0.9),
+    'reach-out-longsleeve-black-ice': dict(
+        base='p10922907.jpg', rect=(540, 2110, 1560, 3590),
+        films=[('production/reach-out/separations/front-ink2-pulse.png', (120, 124, 130)),
+               ('production/reach-out/separations/front-ink1-main.png', (168, 214, 255))],
+        box=(515, 2150, 950), fold_sigma=14, disp=900, disp_max=5, shade_gain=0.9, shade_sigma=3.0, shade_gamma=0.75,
+        light_sigma=120, tex_amt=0.05, ink_soft=0.8, opacity=0.93),
     'fog-mountains-tee-white-front': dict(
         base='p6311251.jpg', design='fog-mountains', garment='white', rect=(660, 1480, 1580, 3000),
         box=(912, 1640, 565), fold_sigma=20, disp=1800, shade_gain=1.0, tex_amt=0.02, ink_soft=0.8, opacity=0.95),
