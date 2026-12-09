@@ -49,7 +49,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "the print",
-            "content": "<p>white type across the chest and a halftone rose beneath it, drawn in thousands of small dots. printed directly into the fabric (direct-to-garment) after you order.</p>",
+            "content": "<p>printed directly into the fabric (direct-to-garment) after you order. the artwork for each piece is shown in the photos above.</p>",
             "icon": "shirt"
           }
         },
@@ -57,7 +57,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "size & fit",
-            "content": "<p>cut oversized, with a dropped shoulder and a long body. for a closer fit, size down one. measurements for each size are listed in the description above.</p>",
+            "content": "<p>cut oversized, with a dropped shoulder and a long body. for a closer fit, size down one.</p>",
             "icon": "ruler"
           }
         },
@@ -80,8 +80,8 @@
         "help": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "why the rose",
-            "content": "<p>a reminder to reach out — and to answer when someone does. if today is heavy, you don't have to wait: in the us, call or text <a href=\"tel:988\">988</a> (suicide &amp; crisis lifeline). anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country.</p>",
+            "heading": "if today is heavy",
+            "content": "<p>you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a>, or chat at <a href=\"https://988lifeline.org/chat\" target=\"_blank\" rel=\"noopener\">988lifeline.org</a> — the suicide &amp; crisis lifeline, free and confidential, 24/7. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country. if you or someone else is in immediate danger, call 911 or your local emergency number.</p>",
             "icon": "heart"
           }
         }

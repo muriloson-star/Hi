@@ -21,7 +21,7 @@
       {%- endif -%}
       {%- if section.settings.text != blank -%}<div class="rs-body">{{ section.settings.text }}</div>{%- endif -%}
       <div class="rs-actions">
-        <span class="rs-price">{%- if p != blank -%}{{ p.price | money }}{%- else -%}{{ section.settings.price_text | escape }}{%- endif -%}</span>
+        <span class="rs-price">{%- if p != blank -%}{% if p.price_varies %}from {% endif %}{{ p.price_min | money }}{%- else -%}{{ section.settings.price_text | escape }}{%- endif -%}</span>
         {%- if section.settings.button_label != blank -%}<a class="button button--secondary" href="{{ href }}">{{ section.settings.button_label | escape }}</a>{%- endif -%}
       </div>
     </div>

@@ -2,10 +2,16 @@
 <section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-words color-{{ section.settings.color_scheme }} gradient">
   <div class="rs__inner">
     <span class="rs-rule" aria-hidden="true"></span>
-    <h2 class="rs-words__big">{{ section.settings.big | escape }}</h2>
-    <p class="rs-words__small">
-      {%- for line in small -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{%- endif -%}{%- endfor -%}
-    </p>
+    <h2 class="visually-hidden">{{ section.settings.heading | escape }}</h2>
+    <figure class="rs-words__print">
+      <blockquote class="rs-words__quote">
+        <p class="rs-words__big">{{ section.settings.big | escape }}</p>
+        <p class="rs-words__small">
+          {%- for line in small -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span> {% endif -%}{%- endfor -%}
+        </p>
+      </blockquote>
+      {%- if section.settings.caption != blank -%}<figcaption class="rs-meta rs-words__cap">{{ section.settings.caption | escape }}</figcaption>{%- endif -%}
+    </figure>
     {%- if section.blocks.size > 0 -%}
       <div class="rs-words__foot">
         {%- for block in section.blocks -%}
@@ -23,8 +29,10 @@
   "class": "section",
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor ID" },
-    { "type": "text", "id": "big", "label": "Large line", "default": "280,000 suffer" },
-    { "type": "textarea", "id": "small", "label": "Small lines (last one is rose red)", "default": "from depression each year,\nreach out." },
+    { "type": "text", "id": "heading", "label": "Heading (screen readers only)", "default": "the words on the shirt" },
+    { "type": "text", "id": "big", "label": "Large line" },
+    { "type": "textarea", "id": "small", "label": "Small lines (last one is rose red)" },
+    { "type": "text", "id": "caption", "label": "Caption", "default": "printed on the shirt" },
     { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
   ],
   "blocks": [ { "type": "text", "name": "Text column", "limit": 2, "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] } ],

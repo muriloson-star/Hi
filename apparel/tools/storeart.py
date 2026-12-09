@@ -105,6 +105,16 @@ def mark():
     f.save(os.path.join(OUT, 'rose-favicon.png'))
 
 
+def print_plate(src, dst, size=2000, fill=.82, bg=VELVET):
+    """Artwork (RGBA print file) laid on a velvet plate - the back print without a flat garment outline."""
+    art = Image.open(src).convert('RGBA')
+    s = fill * size / max(art.size)
+    art = art.resize((int(art.width * s), int(art.height * s)), Image.LANCZOS)
+    base = Image.fromarray(vignette(size, size, bg, lift=14).clip(0, 255).astype(np.uint8)).convert('RGBA')
+    base.alpha_composite(art, ((size - art.width) // 2, (size - art.height) // 2))
+    base.convert('RGB').save(dst, quality=92)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     hero(); detail(); mark()
@@ -113,4 +123,5 @@ if __name__ == '__main__':
                  ('reach-out-white-rose-ls-black.jpg', 'plate-reach-out-white-rose.jpg'),
                  ('night-roses-xl-hoodie-black-back.jpg', 'plate-night-roses-hoodie.jpg')]:
         plate(os.path.join(M, a), os.path.join(OUT, b))
+    print_plate(os.path.join(ROOT, 'designs', 'png', 'night-roses-xl-black.png'), os.path.join(OUT, 'plate-night-roses-hoodie-print.jpg'))
     print('\n'.join(sorted(os.listdir(OUT))))

@@ -5,22 +5,25 @@
     assign href = p.url
   endif
   assign colourways = section.blocks | where: 'type', 'colourway'
+  assign specs = section.blocks | where: 'type', 'spec'
 -%}
 <section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-piece color-{{ section.settings.color_scheme }} gradient" style="--rs-pt:{{ section.settings.padding_top }}px;--rs-pb:{{ section.settings.padding_bottom }}px;">
   <rs-colourways class="rs__inner rs-piece__grid">
     <figure class="rs-piece__stage">
       {%- for block in colourways -%}
-        {%- if block.settings.image != blank -%}
-          {%- if forloop.first -%}
-            {{ block.settings.image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 60vw, 100vw', widths: '600, 900, 1200, 1400', alt: block.settings.image.alt, data-colourway: forloop.index0 }}
+        <div class="rs-piece__cw" data-colourway="{{ forloop.index0 }}" {{ block.shopify_attributes }}{% unless forloop.first %} hidden{% endunless %}>
+          {%- if block.settings.image != blank -%}
+            {%- if forloop.first -%}{%- assign ld = 'eager' -%}{%- else -%}{%- assign ld = 'lazy' -%}{%- endif -%}
+            {{ block.settings.image | image_url: width: 1400 | image_tag: loading: ld, sizes: '(min-width: 990px) 60vw, 100vw', widths: '600, 900, 1200, 1400', alt: block.settings.image.alt }}
           {%- else -%}
-            {{ block.settings.image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 60vw, 100vw', widths: '600, 900, 1200, 1400', alt: block.settings.image.alt, data-colourway: forloop.index0, hidden: 'hidden' }}
+            {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
           {%- endif -%}
-        {%- else -%}
-          {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
-        {%- endif -%}
+        </div>
       {%- endfor -%}
-      {%- if section.settings.stage_note != blank -%}<figcaption class="rs-piece__no rs-meta">{{ section.settings.stage_note | escape }}</figcaption>{%- endif -%}
+      {%- if section.settings.stage_note != blank -%}
+        {%- assign cw0 = colourways | first -%}
+        <figcaption class="rs-piece__no rs-meta" data-note="{{ section.settings.stage_note | escape }}" aria-live="polite">{{ section.settings.stage_note | replace: '[colourway]', cw0.settings.name | escape }}</figcaption>
+      {%- endif -%}
     </figure>
     <div class="rs-piece__info">
       {%- for block in section.blocks -%}
@@ -30,22 +33,26 @@
             {%- if block.settings.subtitle != blank -%}<p class="rs-meta rs-piece__sub">{{ block.settings.subtitle | escape }}</p>{%- endif -%}
           {%- when 'price' -%}
             <div class="rs-piece__price" {{ block.shopify_attributes }}>
-              <span class="rs-price">{%- if p != blank -%}{{ p.price | money }}{%- else -%}{{ block.settings.price_text | escape }}{%- endif -%}</span>
+              <span class="rs-price">{%- if p != blank -%}{% if p.price_varies %}from {% endif %}{{ p.price_min | money }}{%- else -%}{{ block.settings.price_text | escape }}{%- endif -%}</span>
               {%- if block.settings.note != blank -%}<span class="rs-meta">{{ block.settings.note | escape }}</span>{%- endif -%}
             </div>
           {%- when 'text' -%}
             <div class="rs-body" style="margin-top:2.8rem" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
           {%- when 'spec' -%}
-            <ul class="rs-specs" role="list" {{ block.shopify_attributes }}><li><span>{{ block.settings.label | escape }}</span><span>{{ block.settings.value | escape }}</span></li></ul>
+            {%- if block.id == specs.first.id -%}
+              <dl class="rs-specs">
+                {%- for sp in specs -%}<div class="rs-specs__row" {{ sp.shopify_attributes }}><dt>{{ sp.settings.label | escape }}</dt><dd>{{ sp.settings.value | escape }}</dd></div>{%- endfor -%}
+              </dl>
+            {%- endif -%}
         {%- endcase -%}
       {%- endfor -%}
-      {%- if colourways.size > 1 -%}
+      {%- if colourways.size > 0 -%}
         <fieldset class="rs-swatches">
           <legend class="rs-meta">{{ section.settings.swatch_legend | escape }}</legend>
           <div class="rs-swatches__row">
             {%- for block in colourways -%}
-              <div class="rs-swatch" {{ block.shopify_attributes }}>
-                <input type="radio" name="rs-cw-{{ section.id }}" id="rs-cw-{{ section.id }}-{{ forloop.index0 }}" value="{{ forloop.index0 }}" data-link="{{ block.settings.link }}" {% if forloop.first %}checked{% endif %}>
+              <div class="rs-swatch">
+                <input type="radio" name="rs-cw-{{ section.id }}" id="rs-cw-{{ section.id }}-{{ forloop.index0 }}" value="{{ forloop.index0 }}" data-link="{{ block.settings.link }}" data-name="{{ block.settings.name | escape }}" {% if forloop.first %}checked{% endif %}>
                 <label class="rs-swatch__label" for="rs-cw-{{ section.id }}-{{ forloop.index0 }}"><span class="rs-swatch__dot" style="--sw:{{ block.settings.swatch }}" aria-hidden="true"></span>{{ block.settings.name | escape }}</label>
               </div>
             {%- endfor -%}
@@ -62,17 +69,31 @@
   if (!customElements.get('rs-colourways')) {
     customElements.define('rs-colourways', class extends HTMLElement {
       connectedCallback() {
-        this.addEventListener('change', (e) => {
-          if (e.target.type !== 'radio') return;
-          const i = e.target.value;
-          const imgs = this.querySelectorAll('[data-colourway]');
-          const next = this.querySelector(`[data-colourway="${i}"]`);
-          const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          imgs.forEach((img) => { if (img !== next) img.hidden = true; });
-          if (next) { next.hidden = false; if (!reduce) next.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 220, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' }); }
-          const a = this.querySelector('[data-cw-link]');
-          if (a && e.target.dataset.link) a.href = e.target.dataset.link;
+        const link = this.querySelector('[data-cw-link]');
+        this.defaultHref = link ? link.getAttribute('href') : null;
+        const warm = () => this.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+        ['pointerenter', 'focusin', 'touchstart'].forEach((ev) => this.addEventListener(ev, warm, { once: true, passive: true }));
+        this.addEventListener('change', (e) => { if (e.target.type === 'radio') this.show(e.target); });
+        document.addEventListener('shopify:block:select', (e) => {
+          const cw = this.querySelector(`.rs-piece__cw[data-shopify-editor-block*='"id":"${e.detail.blockId}"']`);
+          if (!cw) return;
+          const input = this.querySelector(`input[value="${cw.dataset.colourway}"]`);
+          if (input) { input.checked = true; this.show(input); }
         });
+      }
+      show(input) {
+        const next = this.querySelector(`.rs-piece__cw[data-colourway="${input.value}"]`);
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        this.querySelectorAll('.rs-piece__cw').forEach((el) => { if (el !== next) el.hidden = true; });
+        if (next) {
+          next.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+          next.hidden = false;
+          if (!reduce) next.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 220, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' });
+        }
+        const a = this.querySelector('[data-cw-link]');
+        if (a) a.setAttribute('href', input.dataset.link || this.defaultHref);
+        const note = this.querySelector('.rs-piece__no[data-note]');
+        if (note) note.textContent = note.dataset.note.replace('[colourway]', input.dataset.name || '');
       }
     });
   }
@@ -86,7 +107,7 @@
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor ID" },
     { "type": "product", "id": "product", "label": "Product", "info": "When set, the price and button come from it." },
-    { "type": "text", "id": "stage_note", "label": "Image note" },
+    { "type": "text", "id": "stage_note", "label": "Image note", "info": "[colourway] is replaced by the selected colourway name." },
     { "type": "text", "id": "swatch_legend", "label": "Colourway label", "default": "the rose" },
     { "type": "text", "id": "button_label", "label": "Button label", "default": "choose your size" },
     { "type": "url", "id": "button_link", "label": "Button link (no product)" },

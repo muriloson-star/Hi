@@ -24,7 +24,7 @@
               {%- assign acc_html = '<em>' | append: acc | append: '</em>' -%}
               {%- assign t = t | replace: acc, acc_html -%}
             {%- endif -%}
-            <h1 class="rs-display rs-hero__title" {{ block.shopify_attributes }}>{{ t }}</h1>
+            <h2 class="rs-display rs-hero__title" {{ block.shopify_attributes }}>{{ t }}</h2>
           {%- when 'text' -%}
             <div class="rs-body" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
           {%- when 'buttons' -%}
@@ -32,7 +32,7 @@
               {%- if block.settings.label != blank -%}
                 <a class="button" href="{{ href }}">
                   {{- block.settings.label | escape -}}
-                  {%- if p != blank and block.settings.show_price %} — {{ p.price | money }}{% elsif block.settings.price_text != blank %} — {{ block.settings.price_text | escape }}{% endif -%}
+                  {%- if p != blank and block.settings.show_price %} — {% if p.price_varies %}from {% endif %}{{ p.price_min | money }}{% elsif block.settings.price_text != blank %} — {{ block.settings.price_text | escape }}{% endif -%}
                 </a>
               {%- endif -%}
               {%- if block.settings.label_2 != blank -%}

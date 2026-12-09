@@ -21,7 +21,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>one long-stem rose, drawn in thousands of tiny dots, and five words on the back of your mind. a heavyweight black long sleeve made to start the conversation.</p>"
+            "text": "<p>one long-stem rose, drawn in thousands of tiny dots, and a few plain words across the chest. a heavyweight black long sleeve made to start the conversation.</p>"
           }
         },
         "b": {
@@ -45,7 +45,7 @@
       "type": "rs-piece",
       "settings": {
         "anchor": "piece",
-        "stage_note": "shown: red rose on black",
+        "stage_note": "shown: [colourway] on black",
         "swatch_legend": "the rose",
         "button_label": "choose your size",
         "button_link": "/collections/all",
@@ -96,7 +96,7 @@
           "type": "spec",
           "settings": {
             "label": "fabric",
-            "value": "7.5 oz heavyweight, 100% us-grown cotton"
+            "value": "7.5 oz/yd² heavyweight, 100% usa cotton"
           }
         },
         "s2": {
@@ -110,7 +110,7 @@
           "type": "spec",
           "settings": {
             "label": "print",
-            "value": "direct-to-garment, soft hand, printed when you order"
+            "value": "direct-to-garment, printed when you order"
           }
         },
         "s4": {
@@ -139,7 +139,9 @@
         "anchor": "words",
         "big": "280,000 suffer",
         "small": "from depression each year,\nreach out.",
-        "color_scheme": "scheme-1"
+        "color_scheme": "scheme-1",
+        "heading": "the words on the shirt",
+        "caption": "printed on the shirt"
       },
       "blocks": {
         "w1": {
@@ -214,7 +216,7 @@
         "h": {
           "type": "help",
           "settings": {
-            "text": "<p><strong>if today is heavy:</strong> you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a> — the suicide &amp; crisis lifeline, free and open all day and night. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country.</p>"
+            "text": "<p><strong>if today is heavy:</strong> you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a>, or chat at <a href=\"https://988lifeline.org/chat\" target=\"_blank\" rel=\"noopener\">988lifeline.org</a> — the suicide &amp; crisis lifeline, free and confidential, 24/7. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country. if you or someone else is in immediate danger, call 911 or your local emergency number.</p>"
           }
         }
       },
@@ -228,9 +230,9 @@
       "type": "rs-pair",
       "settings": {
         "anchor": "night-roses",
-        "image": "shopify://shop_images/rose-store-plate-night-roses-hoodie.jpg",
+        "image": "shopify://shop_images/rose-store-plate-night-roses-hoodie-print.jpg",
         "flip": true,
-        "meta": "the companion piece",
+        "meta": "the companion piece · back print",
         "title": "night roses",
         "lines": "love it while it blooms.\nkeep it when it doesn't.",
         "text": "<p>three strips of roses photographed after dark, printed large across the back of an oversized black hoodie. heavier, warmer, same mood.</p>",
@@ -299,7 +301,7 @@
         "p": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>new pieces and restocks, a few times a year. no spam.</p>"
+            "text": "<p>new pieces, a few times a year. no spam.</p>"
           }
         },
         "f": {
