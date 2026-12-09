@@ -1,0 +1,33 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-story color-{{ section.settings.color_scheme }} gradient">
+  <div class="rs__inner rs-story__inner">
+    {%- if section.settings.mark != blank -%}
+      {{ section.settings.mark | image_url: width: 240 | image_tag: loading: 'lazy', class: 'rs-story__mark', alt: '' }}
+    {%- endif -%}
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when 'quote' -%}<h2 class="rs-story__quote" {{ block.shopify_attributes }}>{{ block.settings.text | escape | newline_to_br }}</h2>
+        {%- when 'text' -%}<div class="rs-body" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+        {%- when 'help' -%}<div class="rs-help" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+      {%- endcase -%}
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rose · Story",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "image_picker", "id": "mark", "label": "Mark" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+  ],
+  "blocks": [
+    { "type": "quote", "name": "Quote", "limit": 1, "settings": [ { "type": "textarea", "id": "text", "label": "Quote" } ] },
+    { "type": "text", "name": "Text", "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] },
+    { "type": "help", "name": "Help box", "limit": 1, "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] }
+  ],
+  "presets": [ { "name": "Rose · Story", "blocks": [ { "type": "quote" }, { "type": "text" } ] } ]
+}
+{% endschema %}

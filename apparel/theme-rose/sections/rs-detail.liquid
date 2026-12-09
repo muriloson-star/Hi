@@ -1,0 +1,41 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-detail color-{{ section.settings.color_scheme }} gradient">
+  <div class="rs__inner">
+    <div class="rs-detail__head">
+      {%- if section.settings.heading != blank -%}<h2 class="rs-h2">{{ section.settings.heading | escape }}</h2>{%- endif -%}
+      {%- if section.settings.text != blank -%}<div class="rs-body">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    <div class="rs-detail__grid">
+      {%- for block in section.blocks -%}
+        <figure class="rs-detail__fig" {{ block.shopify_attributes }}>
+          <div class="rs-detail__media">
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 55vw, 100vw', widths: '500, 800, 1100, 1400', alt: block.settings.image.alt }}
+            {%- else -%}{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}{%- endif -%}
+          </div>
+          {%- if block.settings.caption != blank or block.settings.caption_right != blank -%}
+            <figcaption class="rs-detail__cap"><span>{{ block.settings.caption | escape }}</span><span class="rs-meta">{{ block.settings.caption_right | escape }}</span></figcaption>
+          {%- endif -%}
+        </figure>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rose · Up close",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "up close, it's all dots." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+  ],
+  "blocks": [ { "type": "image", "name": "Image", "limit": 2, "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "caption", "label": "Caption" },
+    { "type": "text", "id": "caption_right", "label": "Caption, right" } ] } ],
+  "presets": [ { "name": "Rose · Up close", "blocks": [ { "type": "image" }, { "type": "image" } ] } ]
+}
+{% endschema %}

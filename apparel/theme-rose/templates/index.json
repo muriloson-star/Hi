@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rs-hero",
+      "settings": {
+        "anchor": "top",
+        "image": "shopify://shop_images/rose-store-rose-hero.jpg",
+        "button_link": "/#piece",
+        "foot_left": "the reach out long sleeve",
+        "foot_right": "black · oversized · printed to order",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "text": "a rose for the\nones still here.",
+            "accent": "still here."
+          }
+        },
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>one long-stem rose, drawn in thousands of tiny dots, and five words on the back of your mind. a heavyweight black long sleeve made to start the conversation.</p>"
+          }
+        },
+        "b": {
+          "type": "buttons",
+          "settings": {
+            "label": "see the piece",
+            "show_price": true,
+            "price_text": "$64",
+            "label_2": "why the rose",
+            "link_2": "/#story"
+          }
+        }
+      },
+      "block_order": [
+        "h",
+        "t",
+        "b"
+      ]
+    },
+    "piece": {
+      "type": "rs-piece",
+      "settings": {
+        "anchor": "piece",
+        "stage_note": "shown: red rose on black",
+        "swatch_legend": "the rose",
+        "button_label": "choose your size",
+        "button_link": "/collections/all",
+        "color_scheme": "scheme-2",
+        "padding_top": 136,
+        "padding_bottom": 136
+      },
+      "blocks": {
+        "ti": {
+          "type": "title",
+          "settings": {
+            "title": "reach out",
+            "subtitle": "oversized long sleeve · black"
+          }
+        },
+        "pr": {
+          "type": "price",
+          "settings": {
+            "price_text": "$64",
+            "note": "printed to order, then shipped"
+          }
+        },
+        "tx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>white words across the chest, a halftone rose beneath them. heavyweight cotton, cut loose and long so it hangs the way you want it to.</p>"
+          }
+        },
+        "c1": {
+          "type": "colourway",
+          "settings": {
+            "name": "red rose",
+            "swatch": "#C8243F",
+            "image": "shopify://shop_images/rose-store-plate-reach-out-red-rose.jpg",
+            "link": ""
+          }
+        },
+        "c2": {
+          "type": "colourway",
+          "settings": {
+            "name": "white rose",
+            "swatch": "#EDE6DC",
+            "image": "shopify://shop_images/rose-store-plate-reach-out-white-rose.jpg",
+            "link": ""
+          }
+        },
+        "s1": {
+          "type": "spec",
+          "settings": {
+            "label": "fabric",
+            "value": "7.5 oz heavyweight, 100% us-grown cotton"
+          }
+        },
+        "s2": {
+          "type": "spec",
+          "settings": {
+            "label": "fit",
+            "value": "oversized, dropped shoulder — size down for a closer fit"
+          }
+        },
+        "s3": {
+          "type": "spec",
+          "settings": {
+            "label": "print",
+            "value": "direct-to-garment, soft hand, printed when you order"
+          }
+        },
+        "s4": {
+          "type": "spec",
+          "settings": {
+            "label": "sizes",
+            "value": "s – 2xl"
+          }
+        }
+      },
+      "block_order": [
+        "ti",
+        "pr",
+        "tx",
+        "c1",
+        "c2",
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    "words": {
+      "type": "rs-words",
+      "settings": {
+        "anchor": "words",
+        "big": "280,000 suffer",
+        "small": "from depression each year,\nreach out.",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "w1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>these are the words on the shirt. plain type, no decoration, set large enough to read from across a room — because the point is that someone does.</p>"
+          }
+        },
+        "w2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>\"reach out\" goes both ways. it's for the person wearing it, and for the friend who reads it and texts someone they haven't heard from in a while.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "w1",
+        "w2"
+      ]
+    },
+    "detail": {
+      "type": "rs-detail",
+      "settings": {
+        "anchor": "detail",
+        "heading": "up close, it's all dots.",
+        "text": "<p>the rose is a halftone — the same trick old newspapers used to print photographs. from a step away it's a flower. up close, thousands of small round marks, each one printed into the cotton.</p>",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "d1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/rose-store-print-detail-rose.jpg",
+            "caption": "the bloom",
+            "caption_right": "halftone, 1 colour"
+          }
+        },
+        "d2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/rose-store-print-detail-type.jpg",
+            "caption": "the words",
+            "caption_right": "white on black"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2"
+      ]
+    },
+    "story": {
+      "type": "rs-story",
+      "settings": {
+        "anchor": "story",
+        "mark": "shopify://shop_images/rose-store-rose-mark-bone.png",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "q": {
+          "type": "quote",
+          "settings": {
+            "text": "roses close at night\nand open again\nin the morning."
+          }
+        },
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>we wanted something that says \"i'm still here\" without shouting it. a rose felt right: it's soft and it has thorns, it's given when words run out, and it comes back every year.</p><p>wear it as a reminder, a conversation starter, or just a good black long sleeve. any of those is enough.</p>"
+          }
+        },
+        "h": {
+          "type": "help",
+          "settings": {
+            "text": "<p><strong>if today is heavy:</strong> you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a> — the suicide &amp; crisis lifeline, free and open all day and night. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q",
+        "t",
+        "h"
+      ]
+    },
+    "pair": {
+      "type": "rs-pair",
+      "settings": {
+        "anchor": "night-roses",
+        "image": "shopify://shop_images/rose-store-plate-night-roses-hoodie.jpg",
+        "flip": true,
+        "meta": "the companion piece",
+        "title": "night roses",
+        "lines": "love it while it blooms.\nkeep it when it doesn't.",
+        "text": "<p>three strips of roses photographed after dark, printed large across the back of an oversized black hoodie. heavier, warmer, same mood.</p>",
+        "price_text": "$98",
+        "button_label": "see the hoodie",
+        "button_link": "/collections/all",
+        "color_scheme": "scheme-2",
+        "padding_top": 136,
+        "padding_bottom": 136
+      }
+    },
+    "notes": {
+      "type": "ap-notes",
+      "settings": {
+        "anchor": "small-print",
+        "label": "the small print",
+        "color_scheme": "scheme-1",
+        "padding_top": 96,
+        "padding_bottom": 120
+      },
+      "blocks": {
+        "n1": {
+          "type": "note",
+          "settings": {
+            "title": "printed to order",
+            "text": "<p>nothing sits in a warehouse. each piece is printed after you order it, so allow a few extra days before it ships.</p>"
+          }
+        },
+        "n2": {
+          "type": "note",
+          "settings": {
+            "title": "shipping, plainly",
+            "text": "<p>delivery options and costs are shown at checkout before you pay. tracking comes by email once it ships.</p>"
+          }
+        },
+        "n3": {
+          "type": "note",
+          "settings": {
+            "title": "care",
+            "text": "<p>wash cold, inside out. tumble dry low or hang. don't iron over the print.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "n1",
+        "n2",
+        "n3"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      },
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "heading": "hear when the next rose blooms",
+            "heading_size": "h1"
+          }
+        },
+        "p": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>new pieces and restocks, a few times a year. no spam.</p>"
+          }
+        },
+        "f": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "h",
+        "p",
+        "f"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "piece",
+    "words",
+    "detail",
+    "story",
+    "pair",
+    "notes",
+    "newsletter"
+  ]
+}

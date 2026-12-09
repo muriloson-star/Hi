@@ -1,0 +1,82 @@
+{%- liquid
+  assign p = section.settings.product
+  assign href = section.settings.button_link | default: routes.all_products_collection_url
+  if p != blank
+    assign href = p.url
+  endif
+-%}
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-hero color-{{ section.settings.color_scheme }} gradient">
+  <div class="rs-hero__art">
+    {%- if section.settings.image != blank -%}
+      {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 750px) 66vw, 100vw', widths: '600, 900, 1200, 1600', alt: section.settings.image.alt }}
+    {%- else -%}
+      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+    {%- endif -%}
+  </div>
+  <div class="rs__inner rs-hero__inner">
+    <div class="rs-hero__copy">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'heading' -%}
+            {%- assign t = block.settings.text | escape | newline_to_br -%}
+            {%- if block.settings.accent != blank -%}
+              {%- assign acc = block.settings.accent | escape -%}
+              {%- assign acc_html = '<em>' | append: acc | append: '</em>' -%}
+              {%- assign t = t | replace: acc, acc_html -%}
+            {%- endif -%}
+            <h1 class="rs-display rs-hero__title" {{ block.shopify_attributes }}>{{ t }}</h1>
+          {%- when 'text' -%}
+            <div class="rs-body" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+          {%- when 'buttons' -%}
+            <div class="rs-actions" {{ block.shopify_attributes }}>
+              {%- if block.settings.label != blank -%}
+                <a class="button" href="{{ href }}">
+                  {{- block.settings.label | escape -}}
+                  {%- if p != blank and block.settings.show_price %} — {{ p.price | money }}{% elsif block.settings.price_text != blank %} — {{ block.settings.price_text | escape }}{% endif -%}
+                </a>
+              {%- endif -%}
+              {%- if block.settings.label_2 != blank -%}
+                <a class="rs-link" href="{{ block.settings.link_2 | default: '#' }}">{{ block.settings.label_2 | escape }}</a>
+              {%- endif -%}
+            </div>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.foot_left != blank or section.settings.foot_right != blank -%}
+      <div class="rs-hero__foot">
+        <span class="rs-meta">{{ section.settings.foot_left | escape }}</span>
+        <span class="rs-meta">{{ section.settings.foot_right | escape }}</span>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rose · Hero",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "image_picker", "id": "image", "label": "Rose image" },
+    { "type": "product", "id": "product", "label": "Product", "info": "When set, the button links to it and shows its price." },
+    { "type": "url", "id": "button_link", "label": "Button link (no product)" },
+    { "type": "text", "id": "foot_left", "label": "Footer line, left" },
+    { "type": "text", "id": "foot_right", "label": "Footer line, right" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "heading", "name": "Heading", "limit": 1, "settings": [
+      { "type": "textarea", "id": "text", "label": "Heading", "default": "a rose for the\nones still here." },
+      { "type": "text", "id": "accent", "label": "Words in rose red", "default": "still here." } ] },
+    { "type": "text", "name": "Text", "limit": 1, "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] },
+    { "type": "buttons", "name": "Buttons", "limit": 1, "settings": [
+      { "type": "text", "id": "label", "label": "Button label", "default": "shop the long sleeve" },
+      { "type": "checkbox", "id": "show_price", "label": "Show product price", "default": true },
+      { "type": "text", "id": "price_text", "label": "Price text (no product)" },
+      { "type": "text", "id": "label_2", "label": "Link label" },
+      { "type": "url", "id": "link_2", "label": "Link" } ] }
+  ],
+  "presets": [ { "name": "Rose · Hero", "blocks": [ { "type": "heading" }, { "type": "text" }, { "type": "buttons" } ] } ]
+}
+{% endschema %}

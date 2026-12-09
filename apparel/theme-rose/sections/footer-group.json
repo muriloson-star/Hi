@@ -1,0 +1,44 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "ar-footer",
+      "settings": {
+        "brand_name": "",
+        "logo": "shopify://shop_images/rose-store-rose-mark-bone.png",
+        "logo_width": 80,
+        "text": "<p>a rose for the ones still here. if today is heavy, call or text <a href=\"tel:988\">988</a> in the us, or find a line near you at <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a>.</p>",
+        "show_newsletter": false,
+        "newsletter_label": "new pieces and restocks",
+        "newsletter_button": "sign up",
+        "legal_line": "",
+        "show_payment": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "menu_1": {
+          "type": "menu",
+          "settings": {
+            "heading": "the rose",
+            "menu": "rose-main"
+          }
+        },
+        "menu_2": {
+          "type": "menu",
+          "settings": {
+            "heading": "the fine print",
+            "menu": "apparel-footer"
+          }
+        }
+      },
+      "block_order": [
+        "menu_1",
+        "menu_2"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

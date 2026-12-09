@@ -1,0 +1,33 @@
+{%- assign small = section.settings.small | newline_to_br | split: '<br />' -%}
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-words color-{{ section.settings.color_scheme }} gradient">
+  <div class="rs__inner">
+    <span class="rs-rule" aria-hidden="true"></span>
+    <h2 class="rs-words__big">{{ section.settings.big | escape }}</h2>
+    <p class="rs-words__small">
+      {%- for line in small -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{%- endif -%}{%- endfor -%}
+    </p>
+    {%- if section.blocks.size > 0 -%}
+      <div class="rs-words__foot">
+        {%- for block in section.blocks -%}
+          <div class="rs-body" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rose · The words",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID" },
+    { "type": "text", "id": "big", "label": "Large line", "default": "280,000 suffer" },
+    { "type": "textarea", "id": "small", "label": "Small lines (last one is rose red)", "default": "from depression each year,\nreach out." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [ { "type": "text", "name": "Text column", "limit": 2, "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] } ],
+  "presets": [ { "name": "Rose · The words" } ]
+}
+{% endschema %}
