@@ -58,7 +58,7 @@
             "image": "shopify://shop_images/label-design-fog-mountains.jpg",
             "name": "fog mountains",
             "quote": "some days i disappear\ninto the fog on purpose.\nthe mountains never ask\nwhere i've been.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -68,8 +68,9 @@
             "image": "shopify://shop_images/label-design-night-roses.jpg",
             "name": "night roses",
             "quote": "love it while it blooms.\nkeep it when it doesn't.",
-            "meta": "long sleeve · hoodie",
-            "link": ""
+            "meta": "oversized hoodie · black",
+            "link": "/products/night-roses-oversized-hoodie-black",
+            "product": "night-roses-oversized-hoodie-black"
           }
         },
         "d-moon-tide": {
@@ -78,7 +79,7 @@
             "image": "shopify://shop_images/label-design-moon-tide.jpg",
             "name": "moon tide",
             "quote": "the moon is far away\nand still moves the sea.\nsome love\nworks like that.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -88,7 +89,7 @@
             "image": "shopify://shop_images/label-design-salt-water.jpg",
             "name": "salt water",
             "quote": "the horizon looks calm\nfrom far enough away.\nso do i.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -98,7 +99,7 @@
             "image": "shopify://shop_images/label-design-open-country.jpg",
             "name": "open country",
             "quote": "some hearts are built\nlike open country.\nyou can love them.\nyou can't fence them.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -108,7 +109,7 @@
             "image": "shopify://shop_images/label-design-flying-somewhere.jpg",
             "name": "flying somewhere",
             "quote": "everyone i love\nis flying somewhere.\ni hope the sky\nis kind to them.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -118,7 +119,7 @@
             "image": "shopify://shop_images/label-design-name-in-the-snow.jpg",
             "name": "name in the snow",
             "quote": "i wrote my name in the snow.\nit's gone now.\nso is that version of me.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -128,7 +129,7 @@
             "image": "shopify://shop_images/label-design-grew-wild.jpg",
             "name": "grew wild",
             "quote": "i didn't grow up.\ni grew wild.\nthere's a difference.",
-            "meta": "long sleeve · hoodie",
+            "meta": "coming soon",
             "link": ""
           }
         },
@@ -138,8 +139,9 @@
             "image": "shopify://shop_images/label-design-reach-out.jpg",
             "name": "reach out",
             "quote": "280,000 suffer\nfrom depression each year,\nreach out.",
-            "meta": "long sleeve · black",
-            "link": "/#piece"
+            "meta": "long sleeve · red or white rose",
+            "link": "/#piece",
+            "product": "reach-out-oversized-long-sleeve-black-red-rose"
           }
         }
       },
@@ -162,10 +164,11 @@
         "stage_note": "shown: [colourway] on black",
         "swatch_legend": "the rose",
         "button_label": "choose your size",
-        "button_link": "/collections/all",
+        "button_link": "/products/reach-out-oversized-long-sleeve-black-red-rose",
         "color_scheme": "scheme-2",
         "padding_top": 136,
-        "padding_bottom": 136
+        "padding_bottom": 136,
+        "product": "reach-out-oversized-long-sleeve-black-red-rose"
       },
       "blocks": {
         "ti": {
@@ -194,7 +197,7 @@
             "name": "red rose",
             "swatch": "#C8243F",
             "image": "shopify://shop_images/rose-store-plate-reach-out-red-rose.jpg",
-            "link": ""
+            "link": "/products/reach-out-oversized-long-sleeve-black-red-rose"
           }
         },
         "c2": {
@@ -203,7 +206,7 @@
             "name": "white rose",
             "swatch": "#EDE6DC",
             "image": "shopify://shop_images/rose-store-plate-reach-out-white-rose.jpg",
-            "link": ""
+            "link": "/products/reach-out-oversized-long-sleeve-black-white-rose"
           }
         },
         "s1": {
