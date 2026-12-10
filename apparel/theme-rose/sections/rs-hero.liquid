@@ -5,10 +5,10 @@
     assign href = p.url
   endif
 -%}
-<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-hero color-{{ section.settings.color_scheme }} gradient">
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-hero{% if section.settings.layout == 'sheet' %} rs-hero--sheet{% endif %} color-{{ section.settings.color_scheme }} gradient">
   <div class="rs-hero__art">
     {%- if section.settings.image != blank -%}
-      {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 750px) 66vw, 100vw', widths: '600, 900, 1200, 1600', alt: section.settings.image.alt }}
+      {{ section.settings.image | image_url: width: 2000 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1600, 2000', alt: section.settings.image.alt }}
     {%- else -%}
       {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
     {%- endif -%}
@@ -58,7 +58,8 @@
   "class": "section",
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor ID" },
-    { "type": "image_picker", "id": "image", "label": "Rose image" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "select", "id": "layout", "label": "Image layout", "options": [ { "value": "bleed", "label": "Large, fades into the text" }, { "value": "sheet", "label": "Whole image beside the text" } ], "default": "bleed" },
     { "type": "product", "id": "product", "label": "Product", "info": "When set, the button links to it and shows its price." },
     { "type": "url", "id": "button_link", "label": "Button link (no product)" },
     { "type": "text", "id": "foot_left", "label": "Footer line, left" },
@@ -68,7 +69,7 @@
   "blocks": [
     { "type": "heading", "name": "Heading", "limit": 1, "settings": [
       { "type": "textarea", "id": "text", "label": "Heading", "default": "a rose for the\nones still here." },
-      { "type": "text", "id": "accent", "label": "Words in rose red", "default": "still here." } ] },
+      { "type": "text", "id": "accent", "label": "Accent words (italic)", "default": "still here." } ] },
     { "type": "text", "name": "Text", "limit": 1, "settings": [ { "type": "richtext", "id": "text", "label": "Text" } ] },
     { "type": "buttons", "name": "Buttons", "limit": 1, "settings": [
       { "type": "text", "id": "label", "label": "Button label", "default": "shop the long sleeve" },

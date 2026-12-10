@@ -1,11 +1,11 @@
 {
   "current": {
-    "logo": "shopify://shop_images/rose-store-rose-mark-bone.png",
-    "logo_width": 60,
-    "favicon": "shopify://shop_images/rose-store-rose-favicon.png",
-    "colors_solid_button_labels": "#EDE6DC",
-    "colors_accent_1": "#A8162F",
-    "colors_accent_2": "#C8243F",
+    "logo": "shopify://shop_images/apparel-mark-paper.png",
+    "logo_width": 90,
+    "favicon": "shopify://shop_images/apparel-favicon.png",
+    "colors_solid_button_labels": "#0C0B0B",
+    "colors_accent_1": "#EDE6DC",
+    "colors_accent_2": "#CDC6B6",
     "colors_text": "#EDE6DC",
     "colors_outline_button_labels": "#EDE6DC",
     "colors_background_1": "#0C0B0B",
@@ -106,8 +106,8 @@
     "sale_badge_color_scheme": "scheme-4",
     "sale_badge_text": "sale",
     "sold_out_badge_color_scheme": "scheme-5",
-    "brand_headline": "a rose for the ones still here",
-    "brand_description": "<p>heavyweight black long sleeves with a halftone rose and a few words worth reading.</p>",
+    "brand_headline": "the things we don't say out loud",
+    "brand_description": "<p>photographs and a few honest lines on heavyweight blanks. no names across the chest.</p>",
     "brand_image_width": 100,
     "social_facebook_link": "",
     "social_instagram_link": "",
@@ -190,8 +190,8 @@
           "background": "#0C0B0B",
           "background_gradient": "",
           "text": "#EDE6DC",
-          "button": "#A8162F",
-          "button_label": "#EDE6DC",
+          "button": "#EDE6DC",
+          "button_label": "#0C0B0B",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }
@@ -201,19 +201,19 @@
           "background": "#151213",
           "background_gradient": "",
           "text": "#EDE6DC",
-          "button": "#A8162F",
-          "button_label": "#EDE6DC",
+          "button": "#EDE6DC",
+          "button_label": "#0C0B0B",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }
       },
       "scheme-3": {
         "settings": {
-          "background": "#3A0C14",
+          "background": "#1B1918",
           "background_gradient": "",
           "text": "#EDE6DC",
           "button": "#EDE6DC",
-          "button_label": "#3A0C14",
+          "button_label": "#1B1918",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }
@@ -223,7 +223,7 @@
           "background": "#EDE6DC",
           "background_gradient": "",
           "text": "#0C0B0B",
-          "button": "#A8162F",
+          "button": "#0C0B0B",
           "button_label": "#EDE6DC",
           "secondary_button_label": "#0C0B0B",
           "shadow": "#000000"
@@ -231,11 +231,11 @@
       },
       "scheme-5": {
         "settings": {
-          "background": "#1C1718",
+          "background": "#24211F",
           "background_gradient": "",
           "text": "#EDE6DC",
-          "button": "#A8162F",
-          "button_label": "#EDE6DC",
+          "button": "#EDE6DC",
+          "button_label": "#0C0B0B",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }
@@ -245,8 +245,8 @@
           "background": "#0C0B0B",
           "background_gradient": "",
           "text": "#EDE6DC",
-          "button": "#A8162F",
-          "button_label": "#EDE6DC",
+          "button": "#EDE6DC",
+          "button_label": "#0C0B0B",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }
@@ -256,8 +256,8 @@
           "background": "#0C0B0B",
           "background_gradient": "",
           "text": "#EDE6DC",
-          "button": "#A8162F",
-          "button_label": "#EDE6DC",
+          "button": "#EDE6DC",
+          "button_label": "#0C0B0B",
           "secondary_button_label": "#EDE6DC",
           "shadow": "#000000"
         }

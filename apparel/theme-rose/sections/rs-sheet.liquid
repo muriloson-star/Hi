@@ -1,0 +1,78 @@
+<section id="{{ section.settings.anchor | default: section.id }}" class="rs rs-sheet color-{{ section.settings.color_scheme }} gradient">
+  <div class="rs__inner">
+    <div class="rs-sheet__head">
+      <div>
+        {%- if section.settings.label != blank -%}<p class="rs-meta" style="margin:0 0 2rem">{{ section.settings.label | escape }}</p>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="rs-h2">{{ section.settings.heading | escape }}</h2>{%- endif -%}
+      </div>
+      {%- if section.settings.text != blank -%}<div class="rs-body">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    <ul class="rs-sheet__grid" role="list">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign p = block.settings.product
+          assign href = block.settings.link
+          if p != blank
+            assign href = p.url
+          endif
+          assign name = block.settings.name
+          if name == blank and p != blank
+            assign name = p.title
+          endif
+          assign lines = block.settings.quote | newline_to_br | split: '<br />'
+        -%}
+        <li class="rs-frame" {{ block.shopify_attributes }}>
+          {%- if href != blank -%}<a class="rs-frame__link" href="{{ href }}">{%- else -%}<div class="rs-frame__link">{%- endif -%}
+            <div class="rs-frame__media">
+              {%- if block.settings.image != blank -%}
+                {{ block.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 30vw, 50vw', widths: '400, 600, 800, 1000, 1200', alt: block.settings.image.alt | default: name }}
+              {%- elsif p.featured_image -%}
+                {{ p.featured_image | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 30vw, 50vw', widths: '400, 600, 800, 1000, 1200' }}
+              {%- else -%}
+                {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+              {%- endif -%}
+            </div>
+            <div class="rs-frame__cap">
+              <span class="rs-frame__no">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <h3 class="rs-frame__name">{{ name | escape }}</h3>
+            </div>
+            {%- if block.settings.quote != blank -%}
+              <p class="rs-frame__quote">{%- for line in lines -%}{%- assign l = line | strip -%}{%- if l != blank -%}<span>{{ l | escape }}</span>{% endif -%}{%- endfor -%}</p>
+            {%- endif -%}
+            {%- if block.settings.meta != blank or p != blank -%}
+              <p class="rs-meta rs-frame__meta">
+                {{- block.settings.meta | escape -}}
+                {%- if p != blank -%}{% if block.settings.meta != blank %} · {% endif %}{% if p.price_varies %}from {% endif %}{{ p.price_min | money }}{%- endif -%}
+              </p>
+            {%- endif -%}
+          {%- if href != blank -%}</a>{%- else -%}</div>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Label · Contact sheet",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor ID", "default": "designs" },
+    { "type": "text", "id": "label", "label": "Small line", "default": "contact sheet, vol. 01" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "the designs" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "design", "name": "Design", "settings": [
+      { "type": "image_picker", "id": "image", "label": "Image" },
+      { "type": "text", "id": "name", "label": "Name", "info": "Leave blank to use the product title." },
+      { "type": "textarea", "id": "quote", "label": "Quote (one line per row)" },
+      { "type": "text", "id": "meta", "label": "Garments", "default": "long sleeve · hoodie" },
+      { "type": "product", "id": "product", "label": "Product", "info": "When set, the frame links to it and shows its price." },
+      { "type": "url", "id": "link", "label": "Link (no product)" } ] }
+  ],
+  "presets": [ { "name": "Label · Contact sheet", "blocks": [ { "type": "design" }, { "type": "design" }, { "type": "design" } ] } ]
+}
+{% endschema %}

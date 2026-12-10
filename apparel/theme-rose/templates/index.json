@@ -4,34 +4,35 @@
       "type": "rs-hero",
       "settings": {
         "anchor": "top",
-        "image": "shopify://shop_images/rose-store-rose-hero.jpg",
-        "button_link": "/#piece",
-        "foot_left": "the reach out long sleeve",
-        "foot_right": "black · oversized · printed to order",
+        "image": "shopify://shop_images/label-contact-sheet-hero.jpg",
+        "layout": "sheet",
+        "button_link": "/#designs",
+        "foot_left": "contact sheet, vol. 01",
+        "foot_right": "nine designs · printed to order",
         "color_scheme": "scheme-1"
       },
       "blocks": {
         "h": {
           "type": "heading",
           "settings": {
-            "text": "a rose for the\nones still here.",
-            "accent": "still here."
+            "text": "the things we\ndon't say\nout loud.",
+            "accent": "out loud."
           }
         },
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>one long-stem rose, drawn in thousands of tiny dots, and a few plain words across the chest. a heavyweight black long sleeve made to start the conversation.</p>"
+            "text": "<p>photographs torn at the edges and a few honest lines, printed on heavyweight black and white blanks. no name across the chest of anything we make.</p>"
           }
         },
         "b": {
           "type": "buttons",
           "settings": {
-            "label": "see the piece",
-            "show_price": true,
-            "price_text": "$64",
-            "label_2": "why the rose",
-            "link_2": "/#story"
+            "label": "see the designs",
+            "show_price": false,
+            "price_text": "",
+            "label_2": "the label",
+            "link_2": "/#about"
           }
         }
       },
@@ -39,6 +40,119 @@
         "h",
         "t",
         "b"
+      ]
+    },
+    "sheet": {
+      "type": "rs-sheet",
+      "settings": {
+        "anchor": "designs",
+        "label": "contact sheet, vol. 01",
+        "heading": "nine frames, nine honest lines.",
+        "text": "<p>each design pairs photographs with a few lines you'd only say late at night. the torn edges and loose threads are part of the print — nothing to snag, nothing to unravel.</p>",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "d-fog-mountains": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-fog-mountains.jpg",
+            "name": "fog mountains",
+            "quote": "some days i disappear\ninto the fog on purpose.\nthe mountains never ask\nwhere i've been.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-night-roses": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-night-roses.jpg",
+            "name": "night roses",
+            "quote": "love it while it blooms.\nkeep it when it doesn't.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-moon-tide": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-moon-tide.jpg",
+            "name": "moon tide",
+            "quote": "the moon is far away\nand still moves the sea.\nsome love\nworks like that.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-salt-water": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-salt-water.jpg",
+            "name": "salt water",
+            "quote": "the horizon looks calm\nfrom far enough away.\nso do i.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-open-country": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-open-country.jpg",
+            "name": "open country",
+            "quote": "some hearts are built\nlike open country.\nyou can love them.\nyou can't fence them.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-flying-somewhere": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-flying-somewhere.jpg",
+            "name": "flying somewhere",
+            "quote": "everyone i love\nis flying somewhere.\ni hope the sky\nis kind to them.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-name-in-the-snow": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-name-in-the-snow.jpg",
+            "name": "name in the snow",
+            "quote": "i wrote my name in the snow.\nit's gone now.\nso is that version of me.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-grew-wild": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-grew-wild.jpg",
+            "name": "grew wild",
+            "quote": "i didn't grow up.\ni grew wild.\nthere's a difference.",
+            "meta": "long sleeve · hoodie",
+            "link": ""
+          }
+        },
+        "d-reach-out": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-reach-out.jpg",
+            "name": "reach out",
+            "quote": "280,000 suffer\nfrom depression each year,\nreach out.",
+            "meta": "long sleeve · black",
+            "link": "/#piece"
+          }
+        }
+      },
+      "block_order": [
+        "d-fog-mountains",
+        "d-night-roses",
+        "d-moon-tide",
+        "d-salt-water",
+        "d-open-country",
+        "d-flying-somewhere",
+        "d-name-in-the-snow",
+        "d-grew-wild",
+        "d-reach-out"
       ]
     },
     "piece": {
@@ -58,7 +172,7 @@
           "type": "title",
           "settings": {
             "title": "reach out",
-            "subtitle": "oversized long sleeve · black"
+            "subtitle": "featured · oversized long sleeve · black"
           }
         },
         "pr": {
@@ -119,12 +233,19 @@
             "label": "sizes",
             "value": "s – 2xl"
           }
+        },
+        "help": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>if today is heavy:</strong> you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a>, or chat at <a href=\"https://988lifeline.org/chat\" target=\"_blank\" rel=\"noopener\">988lifeline.org</a> — the suicide &amp; crisis lifeline, free and confidential, 24/7. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country. if you or someone else is in immediate danger, call 911 or your local emergency number.</p>"
+          }
         }
       },
       "block_order": [
         "ti",
         "pr",
         "tx",
+        "help",
         "c1",
         "c2",
         "s1",
@@ -133,58 +254,29 @@
         "s4"
       ]
     },
-    "words": {
-      "type": "rs-words",
-      "settings": {
-        "anchor": "words",
-        "big": "280,000 suffer",
-        "small": "from depression each year,\nreach out.",
-        "color_scheme": "scheme-1",
-        "heading": "the words on the shirt",
-        "caption": "printed on the shirt"
-      },
-      "blocks": {
-        "w1": {
-          "type": "text",
-          "settings": {
-            "text": "<p>these are the words on the shirt. plain type, no decoration, set large enough to read from across a room — because the point is that someone does.</p>"
-          }
-        },
-        "w2": {
-          "type": "text",
-          "settings": {
-            "text": "<p>\"reach out\" goes both ways. it's for the person wearing it, and for the friend who reads it and texts someone they haven't heard from in a while.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "w1",
-        "w2"
-      ]
-    },
     "detail": {
       "type": "rs-detail",
       "settings": {
         "anchor": "detail",
-        "heading": "up close, it's all dots.",
-        "text": "<p>the rose is a halftone — the same trick old newspapers used to print photographs. from a step away it's a flower. up close, thousands of small round marks, each one printed into the cotton.</p>",
+        "heading": "up close, it's all ink.",
+        "text": "<p>the frayed edges, loose threads and halftone dots are printed flat into the cotton. from across a room they read as photographs; up close you can see every mark.</p>",
         "color_scheme": "scheme-1"
       },
       "blocks": {
         "d1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/rose-store-print-detail-rose.jpg",
-            "caption": "the bloom",
-            "caption_right": "halftone, 1 colour"
+            "image": "shopify://shop_images/label-print-detail-fray.jpg",
+            "caption": "the fray",
+            "caption_right": "printed, not sewn"
           }
         },
         "d2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/rose-store-print-detail-type.jpg",
+            "image": "shopify://shop_images/label-print-detail-words.jpg",
             "caption": "the words",
-            "caption_right": "white on black"
+            "caption_right": "set small, between frames"
           }
         }
       },
@@ -193,56 +285,31 @@
         "d2"
       ]
     },
-    "story": {
+    "about": {
       "type": "rs-story",
       "settings": {
-        "anchor": "story",
-        "mark": "shopify://shop_images/rose-store-rose-mark-bone.png",
+        "anchor": "about",
+        "mark": "shopify://shop_images/apparel-mark-paper.png",
         "color_scheme": "scheme-3"
       },
       "blocks": {
         "q": {
           "type": "quote",
           "settings": {
-            "text": "roses close at night\nand open again\nin the morning."
+            "text": "keep the frames.\nlose the rest."
           }
         },
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>we wanted something that says \"i'm still here\" without shouting it. a rose felt right: it's soft and it has thorns, it's given when words run out, and it comes back every year.</p><p>wear it as a reminder, a conversation starter, or just a good black long sleeve. any of those is enough.</p>"
-          }
-        },
-        "h": {
-          "type": "help",
-          "settings": {
-            "text": "<p><strong>if today is heavy:</strong> you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a>, or chat at <a href=\"https://988lifeline.org/chat\" target=\"_blank\" rel=\"noopener\">988lifeline.org</a> — the suicide &amp; crisis lifeline, free and confidential, 24/7. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country. if you or someone else is in immediate danger, call 911 or your local emergency number.</p>"
+            "text": "<p>the label works like a photographer's contact sheet: numbered frames, quiet type, nothing shouting. there's no name across the chest of anything we make. the mark only lives inside, on the neck label and the tag.</p><p>every piece is printed to order on a heavyweight blank, then shipped. what you wear says it for you.</p>"
           }
         }
       },
       "block_order": [
         "q",
-        "t",
-        "h"
+        "t"
       ]
-    },
-    "pair": {
-      "type": "rs-pair",
-      "settings": {
-        "anchor": "night-roses",
-        "image": "shopify://shop_images/rose-store-plate-night-roses-hoodie-print.jpg",
-        "flip": true,
-        "meta": "the companion piece · back print",
-        "title": "night roses",
-        "lines": "love it while it blooms.\nkeep it when it doesn't.",
-        "text": "<p>three strips of roses photographed after dark, printed large across the back of an oversized black hoodie. heavier, warmer, same mood.</p>",
-        "price_text": "$98",
-        "button_label": "see the hoodie",
-        "button_link": "/collections/all",
-        "color_scheme": "scheme-2",
-        "padding_top": 136,
-        "padding_bottom": 136
-      }
     },
     "notes": {
       "type": "ap-notes",
@@ -264,8 +331,8 @@
         "n2": {
           "type": "note",
           "settings": {
-            "title": "shipping, plainly",
-            "text": "<p>delivery options and costs are shown at checkout before you pay. tracking comes by email once it ships.</p>"
+            "title": "the fray is printed",
+            "text": "<p>the torn photo edges and loose threads are part of the artwork, printed flat onto the fabric.</p>"
           }
         },
         "n3": {
@@ -274,11 +341,19 @@
             "title": "care",
             "text": "<p>wash cold, inside out. tumble dry low or hang. don't iron over the print.</p>"
           }
+        },
+        "n4": {
+          "type": "note",
+          "settings": {
+            "title": "shipping, plainly",
+            "text": "<p>delivery options and costs are shown at checkout before you pay. tracking comes by email once it ships.</p>"
+          }
         }
       },
       "block_order": [
         "n1",
         "n2",
+        "n4",
         "n3"
       ]
     },
@@ -294,7 +369,7 @@
         "h": {
           "type": "heading",
           "settings": {
-            "heading": "hear when the next rose blooms",
+            "heading": "hear about the next drop",
             "heading_size": "h1"
           }
         },
@@ -318,11 +393,10 @@
   },
   "order": [
     "hero",
+    "sheet",
     "piece",
-    "words",
     "detail",
-    "story",
-    "pair",
+    "about",
     "notes",
     "newsletter"
   ]

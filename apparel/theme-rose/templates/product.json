@@ -6,7 +6,7 @@
         "label": {
           "type": "text",
           "settings": {
-            "text": "a rose for the ones still here",
+            "text": "contact sheet, vol. 01",
             "text_style": "uppercase"
           }
         },
@@ -49,7 +49,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "the print",
-            "content": "<p>printed directly into the fabric (direct-to-garment) after you order. the artwork for each piece is shown in the photos above.</p>",
+            "content": "<p>printed directly into the fabric (direct-to-garment) after you order. torn edges, loose threads and halftone dots are part of the artwork — printed flat, nothing to snag.</p>",
             "icon": "shirt"
           }
         },
@@ -134,7 +134,7 @@
     "related": {
       "type": "related-products",
       "settings": {
-        "heading": "also in the dark",
+        "heading": "more from the sheet",
         "heading_size": "h2",
         "products_to_show": 4,
         "columns_desktop": 4,

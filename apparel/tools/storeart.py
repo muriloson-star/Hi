@@ -115,6 +115,71 @@ def print_plate(src, dst, size=2000, fill=.82, bg=VELVET):
     base.convert('RGB').save(dst, quality=92)
 
 
+
+GARMENT = np.array([24, 24, 25], np.float32)          # the black blank, as printed in the art files
+SHEET = [('fog-mountains', 'fog mountains'), ('night-roses', 'night roses'), ('moon-tide', 'moon tide'),
+         ('salt-water', 'salt water'), ('open-country', 'open country'), ('flying-somewhere', 'flying somewhere'),
+         ('name-in-the-snow', 'name in the snow'), ('grew-wild', 'grew wild'), ('reach-out', 'reach out')]
+
+
+def design_art(key):
+    """Full print artwork for the black garment, as RGBA."""
+    if key == 'reach-out':
+        im = np.asarray(Image.open(os.path.join(ROOT, 'designs', 'png', 'reach-out-front-black-red-rose.png')).convert('RGB')).astype(np.float32)
+        a = np.clip((np.abs(im - GARMENT).max(-1) - 6) / 30, 0, 1)
+        return Image.fromarray(np.dstack([im, a * 255]).astype(np.uint8), 'RGBA')
+    return Image.open(os.path.join(ROOT, 'designs', 'png', f'{key}-black.png')).convert('RGBA')
+
+
+def design_plate(key, w=1200, h=1500, fill=.86):
+    """One design on garment black: the 'frame' used in the contact-sheet grid."""
+    art = design_art(key)
+    bb = art.getbbox(); art = art.crop(bb)
+    s = min(fill * w / art.width, fill * h / art.height)
+    art = art.resize((int(art.width * s), int(art.height * s)), Image.LANCZOS)
+    base = Image.fromarray(vignette(w, h, GARMENT, lift=10).clip(0, 255).astype(np.uint8)).convert('RGBA')
+    base.alpha_composite(art, ((w - art.width) // 2, (h - art.height) // 2))
+    return base.convert('RGB')
+
+
+def contact_sheet(dst, cols=3, fw=760, fh=950, gap=56, pad=110):
+    """Hero: the nine designs laid out like a photographer's contact sheet, numbered frames."""
+    from PIL import ImageDraw, ImageFont
+    rows = -(-len(SHEET) // cols)
+    W = pad * 2 + cols * fw + (cols - 1) * gap
+    H = pad * 2 + rows * (fh + 70) + (rows - 1) * gap
+    sheet = Image.fromarray(vignette(W, H, NOIR, lift=6).clip(0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(sheet)
+    mono = ImageFont.truetype('/usr/share/fonts/truetype/freefont/FreeSans.ttf', 26)
+    ital = ImageFont.truetype(os.path.join(ROOT, 'tools', 'fonts', 'ebg1.ttf'), 34)
+    for i, (key, name) in enumerate(SHEET):
+        r, c = divmod(i, cols)
+        x = pad + c * (fw + gap); y = pad + r * (fh + 70 + gap)
+        sheet.paste(design_plate(key, fw, fh, .88), (x, y))
+        d.rectangle([x - 1, y - 1, x + fw, y + fh], outline=(58, 55, 52), width=1)
+        d.text((x, y + fh + 22), f'{i + 1:02d}', font=mono, fill=(158, 149, 138))
+        d.text((x + fw, y + fh + 16), name, font=ital, fill=(237, 230, 220), anchor='ra')
+    sheet.save(dst, quality=92)
+
+
+def fray_detail(dst):
+    """Close crop of a torn photo edge from fog mountains (the fray is printed)."""
+    art = design_art('fog-mountains')
+    bg = Image.fromarray(vignette(art.width, art.height, GARMENT, lift=0).clip(0, 255).astype(np.uint8)).convert('RGBA')
+    bg.alpha_composite(art)
+    bb = art.getbbox()
+    x0 = bb[0] + int(.04 * (bb[2] - bb[0])); y0 = bb[1] - 40
+    bg.crop((x0, y0, x0 + 1600, y0 + 2000)).convert('RGB').save(dst, quality=92)
+
+
+def words_detail(dst):
+    """Close crop of the lines on flying somewhere: type set small between two torn frames."""
+    art = design_art('flying-somewhere')
+    bg = Image.fromarray(vignette(art.width, art.height, GARMENT, lift=0).clip(0, 255).astype(np.uint8)).convert('RGBA')
+    bg.alpha_composite(art)
+    bg.crop((520, 1730, 2040, 3630)).convert('RGB').save(dst, quality=92)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     hero(); detail(); mark()
@@ -124,4 +189,8 @@ if __name__ == '__main__':
                  ('night-roses-xl-hoodie-black-back.jpg', 'plate-night-roses-hoodie.jpg')]:
         plate(os.path.join(M, a), os.path.join(OUT, b))
     print_plate(os.path.join(ROOT, 'designs', 'png', 'night-roses-xl-black.png'), os.path.join(OUT, 'plate-night-roses-hoodie-print.jpg'))
+    contact_sheet(os.path.join(OUT, 'contact-sheet-hero.jpg'))
+    fray_detail(os.path.join(OUT, 'print-detail-fray.jpg'))
+    for key, _ in SHEET:
+        design_plate(key).save(os.path.join(OUT, f'design-{key}.jpg'), quality=90)
     print('\n'.join(sorted(os.listdir(OUT))))

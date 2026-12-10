@@ -6,9 +6,9 @@
       "type": "ar-footer",
       "settings": {
         "brand_name": "",
-        "logo": "shopify://shop_images/rose-store-rose-mark-bone.png",
-        "logo_width": 80,
-        "text": "<p>a rose for the ones still here. if today is heavy, call or text <a href=\"tel:988\">988</a> in the us, or find a free line near you at <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a>.</p>",
+        "logo": "shopify://shop_images/apparel-mark-paper.png",
+        "logo_width": 100,
+        "text": "<p>photographs and a few honest lines. no names across the chest.</p><p>if today is heavy, call or text <a href=\"tel:988\">988</a> in the us, or find a free line near you at <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a>.</p>",
         "show_newsletter": false,
         "newsletter_label": "new pieces",
         "newsletter_button": "sign up",
@@ -20,8 +20,8 @@
         "menu_1": {
           "type": "menu",
           "settings": {
-            "heading": "the rose",
-            "menu": "rose-main"
+            "heading": "the label",
+            "menu": "label-main"
           }
         },
         "menu_2": {

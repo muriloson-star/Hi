@@ -12,8 +12,8 @@
         "announcement_1": {
           "type": "announcement",
           "settings": {
-            "text": "the reach out long sleeve · printed to order",
-            "link": "/#piece",
+            "text": "contact sheet, vol. 01 · nine designs · printed to order",
+            "link": "/#designs",
             "color_scheme": "background-2"
           }
         }
@@ -33,7 +33,7 @@
         "color_scheme": "scheme-1",
         "logo_link": "/",
         "logo_position": "middle-center",
-        "menu": "rose-main",
+        "menu": "label-main",
         "menu_type_desktop": "dropdown",
         "highlight_active_link": false,
         "highlighted_link_color_scheme": "scheme-1",
