@@ -13,8 +13,8 @@ OUT = os.path.join(ROOT, 'designs', 'png')
 DPI = 300
 SANS = '/usr/share/fonts/truetype/freefont/FreeSans.ttf'          # Helvetica-style grotesk (GPL font exception: OK for printed output)
 
-TEXT_BIG = '280,000 suffer'
-TEXT_SMALL = ['from depression each year,', 'reach out.']
+TEXT_BIG = '280 million'
+TEXT_SMALL = ['people live with depression.', 'reach out.']
 
 COLOURWAYS = {
     'black-white-rose': dict(garment=(24, 24, 25), ink=(246, 246, 244), rose=(246, 246, 244)),

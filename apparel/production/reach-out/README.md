@@ -2,7 +2,7 @@
 
 > **Lead version (Dec 2026): black garment, white text + halftone long-stem rose (red or white), baggy fit.** Rose film: `separations/rose-front-ink2-flower.png`. Earlier text-only version: The signal arcs, pulse line and sleeve print are dropped. Files: `designs/png/reach-out-front-black-white.png`, `production/printify/reach-out-white-ink-for-black-garment.png`, film `separations/plain-front-ink1-white.png`.
 
-- **Text:** "280,000 suffer / from depression each year, / reach out.", as requested.
+- **Text:** "280 million / people live with depression. / reach out." (WHO estimate of people living with depression worldwide; changed from "280,000 suffer / from depression each year," on 2026-12-10).
 - **Type:** Helvetica-style grotesk, lowercase. A big light line over two small lines, left-aligned.
 - **Concept:** a signal radiates from "reach out." into a heartbeat line that flatlines and then comes back. No flowers.
 
