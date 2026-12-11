@@ -5,9 +5,9 @@
     "footer": {
       "type": "ar-footer",
       "settings": {
-        "brand_name": "",
-        "logo": "shopify://shop_images/apparel-mark-paper.png",
-        "logo_width": 100,
+        "brand_name": "halflight",
+        "logo": "shopify://shop_images/halflight-lockup-bone.png",
+        "logo_width": 220,
         "text": "<p>photographs and a few honest lines. no names across the chest.</p><p>if today is heavy, call or text <a href=\"tel:988\">988</a> in the us, or find a free line near you at <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a>.</p>",
         "show_newsletter": false,
         "newsletter_label": "new pieces",

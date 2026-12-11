@@ -7,7 +7,7 @@
         "image": "shopify://shop_images/label-contact-sheet-hero.jpg",
         "layout": "sheet",
         "button_link": "/#designs",
-        "foot_left": "contact sheet, vol. 01",
+        "foot_left": "halflight · contact sheet, vol. 01",
         "foot_right": "nine designs · printed to order",
         "color_scheme": "scheme-1"
       },
@@ -46,7 +46,7 @@
       "type": "rs-sheet",
       "settings": {
         "anchor": "designs",
-        "label": "contact sheet, vol. 01",
+        "label": "halflight · contact sheet, vol. 01",
         "heading": "nine frames, nine honest lines.",
         "text": "<p>each design pairs photographs with a few lines you'd only say late at night. the torn edges and loose threads are part of the print — nothing to snag, nothing to unravel.</p>",
         "color_scheme": "scheme-1"
@@ -305,7 +305,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>the label works like a photographer's contact sheet: numbered frames, quiet type, nothing shouting. there's no name across the chest of anything we make. the mark only lives inside, on the neck label and the tag.</p><p>every piece is printed to order on a heavyweight blank, then shipped. what you wear says it for you.</p>"
+            "text": "<p>halflight works like a photographer's contact sheet: numbered frames, quiet type, nothing shouting. there's no name across the chest of anything we make. the mark only lives inside, on the neck label and the tag.</p><p>every piece is printed to order on a heavyweight blank, then shipped. what you wear says it for you.</p>"
           }
         }
       },

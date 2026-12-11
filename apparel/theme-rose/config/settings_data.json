@@ -1,7 +1,7 @@
 {
   "current": {
-    "logo": "shopify://shop_images/apparel-mark-paper.png",
-    "logo_width": 90,
+    "logo": "shopify://shop_images/halflight-lockup-bone.png",
+    "logo_width": 190,
     "favicon": "shopify://shop_images/apparel-favicon.png",
     "colors_solid_button_labels": "#0C0B0B",
     "colors_accent_1": "#EDE6DC",
@@ -106,7 +106,7 @@
     "sale_badge_color_scheme": "scheme-4",
     "sale_badge_text": "sale",
     "sold_out_badge_color_scheme": "scheme-5",
-    "brand_headline": "the things we don't say out loud",
+    "brand_headline": "halflight — the things we don't say out loud",
     "brand_description": "<p>photographs and a few honest lines on heavyweight blanks. no names across the chest.</p>",
     "brand_image_width": 100,
     "social_facebook_link": "",
