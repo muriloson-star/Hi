@@ -392,6 +392,88 @@
         "p",
         "f"
       ]
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "settings": {
+        "caption": "before you order",
+        "heading": "questions",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-1",
+        "open_first_collapsible_row": false,
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "q0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "how long until it arrives?",
+            "icon": "none",
+            "row_content": "<p>every piece is printed after you order it. printing takes up to 10 business days, then it ships with tracking. delivery options, costs and estimated dates are shown at checkout before you pay.</p>"
+          }
+        },
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "how does it fit?",
+            "icon": "none",
+            "row_content": "<p>everything is cut oversized: dropped shoulders, a wide body and extra length. if you want the boxy, roomy look, take your usual size. for a closer fit, size down one.</p>"
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "can i return or exchange it?",
+            "icon": "none",
+            "row_content": "<p>because each piece is made to order, we can't take returns or exchanges for size or change of mind. if your order arrives misprinted, damaged or faulty, contact us within 30 days of delivery with a photo and we'll replace it or refund you, at no cost to you.</p>"
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "will the print crack or fade?",
+            "icon": "none",
+            "row_content": "<p>it's printed direct-to-garment, so the ink sits in the cotton rather than on top of it. wash cold and inside out, tumble dry low or hang dry, and don't iron directly on the print, and it will last.</p>"
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "are the torn edges and threads real?",
+            "icon": "none",
+            "row_content": "<p>no. the frayed edges, loose threads and halftone dots are all part of the printed artwork. there's nothing to snag or unravel.</p>"
+          }
+        },
+        "q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "where's your name on the clothes?",
+            "icon": "none",
+            "row_content": "<p>there isn't one on the outside. the halflight mark only lives inside the garment. what you wear says it for you.</p>"
+          }
+        },
+        "q6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "where do you ship?",
+            "icon": "none",
+            "row_content": "<p>available destinations, delivery options and costs appear at checkout once you enter your address, before you pay.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
     }
   },
   "order": [
@@ -401,6 +483,7 @@
     "detail",
     "about",
     "notes",
+    "faq",
     "newsletter"
   ]
 }

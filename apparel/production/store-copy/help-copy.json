@@ -1,0 +1,37 @@
+{
+  "FAQ": [
+    [
+      "how long until it arrives?",
+      "<p>every piece is printed after you order it. printing takes up to 10 business days, then it ships with tracking. delivery options, costs and estimated dates are shown at checkout before you pay.</p>"
+    ],
+    [
+      "how does it fit?",
+      "<p>everything is cut oversized: dropped shoulders, a wide body and extra length. if you want the boxy, roomy look, take your usual size. for a closer fit, size down one.</p>"
+    ],
+    [
+      "can i return or exchange it?",
+      "<p>because each piece is made to order, we can't take returns or exchanges for size or change of mind. if your order arrives misprinted, damaged or faulty, contact us within 30 days of delivery with a photo and we'll replace it or refund you, at no cost to you.</p>"
+    ],
+    [
+      "will the print crack or fade?",
+      "<p>it's printed direct-to-garment, so the ink sits in the cotton rather than on top of it. wash cold and inside out, tumble dry low or hang dry, and don't iron directly on the print, and it will last.</p>"
+    ],
+    [
+      "are the torn edges and threads real?",
+      "<p>no. the frayed edges, loose threads and halftone dots are all part of the printed artwork. there's nothing to snag or unravel.</p>"
+    ],
+    [
+      "where's your name on the clothes?",
+      "<p>there isn't one on the outside. the halflight mark only lives inside the garment. what you wear says it for you.</p>"
+    ],
+    [
+      "where do you ship?",
+      "<p>available destinations, delivery options and costs appear at checkout once you enter your address, before you pay.</p>"
+    ]
+  ],
+  "RET": "<p>every halflight piece is printed to order, just for you, so we don't accept returns or exchanges for sizing or change of mind. please check the size &amp; fit notes before ordering.</p><p><strong>if something's wrong</strong>: if your order arrives misprinted, damaged or faulty, contact us within 30 days of delivery with your order number and a photo. we'll send a replacement or refund you in full, at no cost to you.</p><p><strong>lost or not arrived</strong>: if tracking stops moving or your order hasn't arrived, contact us and we'll sort it out with the carrier.</p>",
+  "FIT": "<p>cut oversized, with dropped shoulders and a long body. take your usual size for the intended roomy look, or size down one for a closer fit.</p><p>long sleeve: s \u2013 2xl. hoodie: xs \u2013 3xl.</p>",
+  "SHIP": "<p>every piece is printed after you order. printing takes up to 10 business days, then it ships with tracking emailed to you. delivery options, costs and estimated dates are shown at checkout before you pay.</p>",
+  "ABOUT": "<p>halflight is a small clothing label built like a photographer's contact sheet: numbered frames, quiet type, nothing shouting.</p><p>each design pairs photographs, torn at the edges, with a few honest lines, the kind you'd only say late at night. there's no name across the chest of anything we make. the mark lives inside, on the neck label.</p><p>every piece is printed to order on a heavyweight blank and shipped to you, so nothing sits in a warehouse and nothing is made that isn't wanted.</p><p>contact sheet, vol. 01 is the first nine frames.</p>",
+  "CONTACT": "<p>questions about an order, sizing or anything else, send a message below. include your order number if you have one.</p>"
+}

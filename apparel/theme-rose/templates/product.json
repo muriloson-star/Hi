@@ -57,7 +57,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "size & fit",
-            "content": "<p>cut oversized, with a dropped shoulder and a long body. for a closer fit, size down one.</p>",
+            "content": "<p>cut oversized, with dropped shoulders and a long body. take your usual size for the intended roomy look, or size down one for a closer fit.</p><p>long sleeve: s – 2xl. hoodie: xs – 3xl.</p>",
             "icon": "ruler"
           }
         },
@@ -65,7 +65,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "shipping",
-            "content": "<p>every piece is printed to order. delivery options, costs and estimated dates are shown at checkout before you pay, and tracking is emailed once it ships.</p>",
+            "content": "<p>every piece is printed after you order. printing takes up to 10 business days, then it ships with tracking emailed to you. delivery options, costs and estimated dates are shown at checkout before you pay.</p>",
             "icon": "truck"
           }
         },
@@ -84,6 +84,14 @@
             "content": "<p>you don't have to wait until it gets worse. in the us, call or text <a href=\"tel:988\">988</a>, or chat at <a href=\"https://988lifeline.org/chat\" target=\"_blank\" rel=\"noopener\">988lifeline.org</a> — the suicide &amp; crisis lifeline, free and confidential, 24/7. anywhere else, <a href=\"https://findahelpline.com\" target=\"_blank\" rel=\"noopener\">findahelpline.com</a> lists free, confidential lines by country. if you or someone else is in immediate danger, call 911 or your local emergency number.</p>",
             "icon": "heart"
           }
+        },
+        "returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "returns",
+            "content": "<p>every halflight piece is printed to order, just for you, so we don't accept returns or exchanges for sizing or change of mind. please check the size &amp; fit notes before ordering.</p><p><strong>if something's wrong</strong>: if your order arrives misprinted, damaged or faulty, contact us within 30 days of delivery with your order number and a photo. we'll send a replacement or refund you in full, at no cost to you.</p><p><strong>lost or not arrived</strong>: if tracking stops moving or your order hasn't arrived, contact us and we'll sort it out with the carrier.</p>",
+            "icon": "return"
+          }
         }
       },
       "block_order": [
@@ -96,6 +104,7 @@
         "print",
         "fit",
         "shipping",
+        "returns",
         "care",
         "help"
       ],

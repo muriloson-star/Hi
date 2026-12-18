@@ -27,8 +27,8 @@
         "menu_2": {
           "type": "menu",
           "settings": {
-            "heading": "the fine print",
-            "menu": "apparel-footer"
+            "heading": "help",
+            "menu": "halflight-help"
           }
         }
       },
