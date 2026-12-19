@@ -474,11 +474,59 @@
         "q5",
         "q6"
       ]
+    },
+    "drop02": {
+      "type": "rs-sheet",
+      "settings": {
+        "anchor": "drop-02",
+        "label": "halflight · darkroom, vol. 02",
+        "heading": "what the darkroom kept.",
+        "text": "<p>three new frames, printed the way film fails: light leaks, a negative that never finished, a contact strip marked up in grease pencil. back prints for black, in development now.</p>",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "d2-keep": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-drop02-keep-the-frames.jpg",
+            "name": "keep the frames",
+            "quote": "keep the frames.\nlose the rest.",
+            "meta": "coming soon",
+            "link": ""
+          }
+        },
+        "d2-halfway": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-drop02-halfway.jpg",
+            "name": "halfway",
+            "quote": "some days the light\nonly gets in halfway.",
+            "meta": "coming soon",
+            "link": ""
+          }
+        },
+        "d2-still": {
+          "type": "design",
+          "settings": {
+            "image": "shopify://shop_images/label-design-drop02-still-developing.jpg",
+            "name": "still developing",
+            "quote": "still developing.",
+            "meta": "coming soon",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "d2-keep",
+        "d2-halfway",
+        "d2-still"
+      ]
     }
   },
   "order": [
     "hero",
     "sheet",
+    "drop02",
     "piece",
     "detail",
     "about",
